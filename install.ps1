@@ -6,10 +6,12 @@
   Downloads the latest official txiki.js release from GitHub for this
   architecture, extracts tjs.exe into ~/.txpm/bin and adds that folder to the
   user PATH. Then installs txpm: the compiled dist\txpm.exe when present,
-  otherwise a thin txpm.cmd wrapper around this checkout's src\cli.js.
+  a thin txpm.cmd wrapper around this checkout's src\cli.js, or downloads
+  the latest txpm-win32-x64.exe from GitHub Releases when run remotely (iex).
 .EXAMPLE
   powershell -ExecutionPolicy Bypass -File install.ps1
   powershell -ExecutionPolicy Bypass -File install.ps1 -Version v26.11.0
+  irm https://raw.githubusercontent.com/ainzowl/txpm/main/install.ps1 | iex
 #>
 param(
   [string]$Version = "latest",
@@ -20,7 +22,8 @@ param(
 
 $ErrorActionPreference = "Stop"
 $Repo = "saghul/txiki.js"
-$RepoRoot = Split-Path -Parent $MyInvocation.MyCommand.Path
+$TxpmRepo = "ainzowl/txpm"
+$RepoRoot = if ($MyInvocation.MyCommand.Path) { Split-Path -Parent $MyInvocation.MyCommand.Path } else { $null }
 $Headers = @{ "User-Agent" = "txpm-installer" }
 
 function Get-Arch {
@@ -77,13 +80,15 @@ try {
 }
 
 if (-not $NoTxpm) {
-  $distExe = Join-Path $RepoRoot "dist\txpm.exe"
-  $cli = Join-Path $RepoRoot "src\cli.js"
   $tjs = Join-Path $InstallDir "tjs.exe"
-  if (Test-Path $distExe) {
-    Copy-Item -Force $distExe (Join-Path $InstallDir "txpm.exe")
-    Write-Host "Installed $(Join-Path $InstallDir 'txpm.exe') (standalone)"
-  } elseif (Test-Path $cli) {
+  $targetTxpm = Join-Path $InstallDir "txpm.exe"
+  $distExe = if ($RepoRoot) { Join-Path $RepoRoot "dist\txpm.exe" } else { $null }
+  $cli = if ($RepoRoot) { Join-Path $RepoRoot "src\cli.js" } else { $null }
+
+  if ($distExe -and (Test-Path $distExe)) {
+    Copy-Item -Force $distExe $targetTxpm
+    Write-Host "Installed $targetTxpm (standalone, local)"
+  } elseif ($cli -and (Test-Path $cli)) {
     $cmd = @"
 @ECHO off
 "$tjs" run "$cli" %*
@@ -91,7 +96,18 @@ if (-not $NoTxpm) {
     Set-Content -Path (Join-Path $InstallDir "txpm.cmd") -Value $cmd -Encoding ASCII
     Write-Host "Installed $(Join-Path $InstallDir 'txpm.cmd') -> $cli"
   } else {
-    Write-Warning "Neither dist\txpm.exe nor src\cli.js found next to install.ps1; skipped txpm."
+    Write-Host "Downloading latest txpm binary from github.com/$TxpmRepo..."
+    try {
+      $txpmRel = Invoke-RestMethod -Headers $Headers -Uri "https://api.github.com/repos/$TxpmRepo/releases/latest"
+      $txpmAsset = $txpmRel.assets | Where-Object { $_.name -eq "txpm-win32-x64.exe" } | Select-Object -First 1
+      if (-not $txpmAsset) {
+        throw "txpm-win32-x64.exe not found in release $($txpmRel.tag_name)"
+      }
+      Invoke-WebRequest -Headers $Headers -Uri $txpmAsset.browser_download_url -OutFile $targetTxpm -UseBasicParsing
+      Write-Host "Installed $targetTxpm ($($txpmRel.tag_name))"
+    } catch {
+      Write-Warning "Could not download txpm release binary: $($_.Exception.Message)"
+    }
   }
 }
 
