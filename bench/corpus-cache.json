@@ -1,0 +1,8741 @@
+{
+  "updatedAt": "2026-12-31T20:00:26.504Z",
+  "npm": [
+    {
+      "name": "sharp",
+      "version": "0.35.6",
+      "source": "npm",
+      "seed": true
+    },
+    {
+      "name": "canvas",
+      "version": "3.2.5",
+      "source": "npm",
+      "seed": true
+    },
+    {
+      "name": "jimp",
+      "version": "2.4.0",
+      "source": "npm",
+      "seed": true
+    },
+    {
+      "name": "better-sqlite3",
+      "version": "13.2.0",
+      "source": "npm",
+      "seed": true
+    },
+    {
+      "name": "sqlite3",
+      "version": "6.0.1",
+      "source": "npm",
+      "seed": true
+    },
+    {
+      "name": "bcrypt",
+      "version": "6.0.0",
+      "source": "npm",
+      "seed": true
+    },
+    {
+      "name": "argon2",
+      "version": "0.45.3",
+      "source": "npm",
+      "seed": true
+    },
+    {
+      "name": "express",
+      "version": "5.3.0",
+      "source": "npm",
+      "seed": true
+    },
+    {
+      "name": "fastify",
+      "version": "5.12.10",
+      "source": "npm",
+      "seed": true
+    },
+    {
+      "name": "koa",
+      "version": "3.3.1",
+      "source": "npm",
+      "seed": true
+    },
+    {
+      "name": "ws",
+      "version": "8.23.4",
+      "source": "npm",
+      "seed": true
+    },
+    {
+      "name": "node-fetch",
+      "version": "3.3.2",
+      "source": "npm",
+      "seed": true
+    },
+    {
+      "name": "got",
+      "version": "16.3.2",
+      "source": "npm",
+      "seed": true
+    },
+    {
+      "name": "superagent",
+      "version": "10.4.2",
+      "source": "npm",
+      "seed": true
+    },
+    {
+      "name": "axios",
+      "version": "1.23.0",
+      "source": "npm",
+      "seed": true
+    },
+    {
+      "name": "dotenv",
+      "version": "18.0.10",
+      "source": "npm",
+      "seed": true
+    },
+    {
+      "name": "chalk",
+      "version": "6.0.1",
+      "source": "npm",
+      "seed": true
+    },
+    {
+      "name": "ora",
+      "version": "10.0.0",
+      "source": "npm",
+      "seed": true
+    },
+    {
+      "name": "puppeteer",
+      "version": "26.3.0",
+      "source": "npm",
+      "seed": true
+    },
+    {
+      "name": "playwright",
+      "version": "1.66.1",
+      "source": "npm",
+      "seed": true
+    },
+    {
+      "name": "zod",
+      "version": "4.6.7",
+      "source": "npm",
+      "seed": true
+    },
+    {
+      "name": "nanoid",
+      "version": "6.0.2",
+      "source": "npm",
+      "seed": true
+    },
+    {
+      "name": "lodash",
+      "version": "4.18.1",
+      "source": "npm",
+      "seed": true
+    },
+    {
+      "name": "react",
+      "version": "19.3.1",
+      "source": "npm",
+      "seed": true
+    },
+    {
+      "name": "vue",
+      "version": "3.5.48",
+      "source": "npm",
+      "seed": true
+    },
+    {
+      "name": "typescript",
+      "version": "7.1.2",
+      "source": "npm",
+      "seed": true
+    },
+    {
+      "name": "eslint",
+      "version": "10.17.0",
+      "source": "npm",
+      "seed": true
+    },
+    {
+      "name": "prettier",
+      "version": "3.10.3",
+      "source": "npm",
+      "seed": true
+    },
+    {
+      "name": "vitest",
+      "version": "5.1.2",
+      "source": "npm",
+      "seed": true
+    },
+    {
+      "name": "jest",
+      "version": "30.5.2",
+      "source": "npm",
+      "seed": true
+    },
+    {
+      "name": "vite",
+      "version": "8.4.6",
+      "source": "npm",
+      "seed": true
+    },
+    {
+      "name": "webpack",
+      "version": "5.114.5",
+      "source": "npm",
+      "seed": true
+    },
+    {
+      "name": "esbuild",
+      "version": "0.28.2",
+      "source": "npm",
+      "seed": true
+    },
+    {
+      "name": "rollup",
+      "version": "5.2.1",
+      "source": "npm",
+      "seed": true
+    },
+    {
+      "name": "commander",
+      "version": "15.1.0",
+      "source": "npm",
+      "seed": true
+    },
+    {
+      "name": "yargs",
+      "version": "18.2.1",
+      "source": "npm",
+      "seed": true
+    },
+    {
+      "name": "inquirer",
+      "version": "16.0.3",
+      "source": "npm",
+      "seed": true
+    },
+    {
+      "name": "chokidar",
+      "version": "6.0.1",
+      "source": "npm",
+      "seed": true
+    },
+    {
+      "name": "glob",
+      "version": "15.0.20",
+      "source": "npm",
+      "seed": true
+    },
+    {
+      "name": "rimraf",
+      "version": "6.1.7",
+      "source": "npm",
+      "seed": true
+    },
+    {
+      "name": "semver",
+      "version": "7.8.6",
+      "source": "npm",
+      "seed": true
+    },
+    {
+      "name": "debug",
+      "version": "4.4.3",
+      "source": "npm",
+      "seed": true
+    },
+    {
+      "name": "uuid",
+      "version": "14.0.3",
+      "source": "npm",
+      "seed": true
+    },
+    {
+      "name": "ms",
+      "version": "2.1.3",
+      "source": "npm",
+      "seed": true
+    },
+    {
+      "name": "ansi-styles",
+      "version": "7.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "argparse",
+      "version": "3.0.5",
+      "source": "npm"
+    },
+    {
+      "name": "yargs-parser",
+      "version": "22.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "string-width",
+      "version": "9.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "cliui",
+      "version": "9.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "ansi-regex",
+      "version": "6.6.0",
+      "source": "npm"
+    },
+    {
+      "name": "supports-color",
+      "version": "11.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "wrap-ansi",
+      "version": "11.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "picocolors",
+      "version": "1.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "optionator",
+      "version": "0.9.4",
+      "source": "npm"
+    },
+    {
+      "name": "cli-cursor",
+      "version": "5.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "has-flag",
+      "version": "5.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "ansi-escapes",
+      "version": "7.3.0",
+      "source": "npm"
+    },
+    {
+      "name": "slice-ansi",
+      "version": "10.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "@inquirer/type",
+      "version": "5.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "restore-cursor",
+      "version": "5.1.0",
+      "source": "npm"
+    },
+    {
+      "name": "npm-run-path",
+      "version": "6.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "figures",
+      "version": "6.1.0",
+      "source": "npm"
+    },
+    {
+      "name": "@inquirer/confirm",
+      "version": "8.0.3",
+      "source": "npm"
+    },
+    {
+      "name": "@inquirer/figures",
+      "version": "3.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "next",
+      "version": "16.5.3",
+      "source": "npm"
+    },
+    {
+      "name": "@inquirer/core",
+      "version": "14.1.0",
+      "source": "npm"
+    },
+    {
+      "name": "kleur",
+      "version": "4.1.5",
+      "source": "npm"
+    },
+    {
+      "name": "jackspeak",
+      "version": "4.2.3",
+      "source": "npm"
+    },
+    {
+      "name": "@isaacs/cliui",
+      "version": "9.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "log-symbols",
+      "version": "7.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "fast-string-width",
+      "version": "3.0.2",
+      "source": "npm"
+    },
+    {
+      "name": "tsx",
+      "version": "4.23.18",
+      "source": "npm"
+    },
+    {
+      "name": "fast-string-truncated-width",
+      "version": "3.0.3",
+      "source": "npm"
+    },
+    {
+      "name": "yoctocolors",
+      "version": "2.2.0",
+      "source": "npm"
+    },
+    {
+      "name": "@inquirer/editor",
+      "version": "7.0.3",
+      "source": "npm"
+    },
+    {
+      "name": "supports-hyperlinks",
+      "version": "5.1.0",
+      "source": "npm"
+    },
+    {
+      "name": "@inquirer/ansi",
+      "version": "3.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "@inquirer/select",
+      "version": "7.1.0",
+      "source": "npm"
+    },
+    {
+      "name": "@clack/prompts",
+      "version": "1.9.1",
+      "source": "npm"
+    },
+    {
+      "name": "@clack/core",
+      "version": "1.6.1",
+      "source": "npm"
+    },
+    {
+      "name": "cli-spinners",
+      "version": "3.4.0",
+      "source": "npm"
+    },
+    {
+      "name": "@inquirer/expand",
+      "version": "7.0.3",
+      "source": "npm"
+    },
+    {
+      "name": "yn",
+      "version": "5.1.0",
+      "source": "npm"
+    },
+    {
+      "name": "meow",
+      "version": "14.1.0",
+      "source": "npm"
+    },
+    {
+      "name": "wrangler",
+      "version": "4.177.0",
+      "source": "npm"
+    },
+    {
+      "name": "prompts",
+      "version": "2.4.2",
+      "source": "npm"
+    },
+    {
+      "name": "enquirer",
+      "version": "2.4.1",
+      "source": "npm"
+    },
+    {
+      "name": "@inquirer/input",
+      "version": "7.0.3",
+      "source": "npm"
+    },
+    {
+      "name": "progress",
+      "version": "2.0.3",
+      "source": "npm"
+    },
+    {
+      "name": "ansi-colors",
+      "version": "4.1.3",
+      "source": "npm"
+    },
+    {
+      "name": "is-installed-globally",
+      "version": "1.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "cli-truncate",
+      "version": "6.2.1",
+      "source": "npm"
+    },
+    {
+      "name": "@inquirer/prompts",
+      "version": "10.0.3",
+      "source": "npm"
+    },
+    {
+      "name": "knip",
+      "version": "6.59.0",
+      "source": "npm"
+    },
+    {
+      "name": "@inquirer/external-editor",
+      "version": "5.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "powershell-utils",
+      "version": "0.2.1",
+      "source": "npm"
+    },
+    {
+      "name": "import-local",
+      "version": "3.2.0",
+      "source": "npm"
+    },
+    {
+      "name": "@inquirer/search",
+      "version": "6.1.0",
+      "source": "npm"
+    },
+    {
+      "name": "@inquirer/rawlist",
+      "version": "7.0.3",
+      "source": "npm"
+    },
+    {
+      "name": "@inquirer/number",
+      "version": "6.0.3",
+      "source": "npm"
+    },
+    {
+      "name": "ansis",
+      "version": "4.6.2",
+      "source": "npm"
+    },
+    {
+      "name": "log-update",
+      "version": "8.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "consola",
+      "version": "3.4.2",
+      "source": "npm"
+    },
+    {
+      "name": "jake",
+      "version": "13.0.3",
+      "source": "npm"
+    },
+    {
+      "name": "@inquirer/checkbox",
+      "version": "7.1.0",
+      "source": "npm"
+    },
+    {
+      "name": "@inquirer/password",
+      "version": "7.0.3",
+      "source": "npm"
+    },
+    {
+      "name": "uglify-js",
+      "version": "3.19.3",
+      "source": "npm"
+    },
+    {
+      "name": "widest-line",
+      "version": "6.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "ansi-align",
+      "version": "3.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "mri",
+      "version": "1.2.0",
+      "source": "npm"
+    },
+    {
+      "name": "listr2",
+      "version": "12.1.0",
+      "source": "npm"
+    },
+    {
+      "name": "prisma",
+      "version": "8.0.2",
+      "source": "npm"
+    },
+    {
+      "name": "html-minifier-terser",
+      "version": "8.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "cli-table3",
+      "version": "0.6.5",
+      "source": "npm"
+    },
+    {
+      "name": "yoctocolors-cjs",
+      "version": "2.1.3",
+      "source": "npm"
+    },
+    {
+      "name": "cli-boxes",
+      "version": "4.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "@oclif/core",
+      "version": "5.1.20",
+      "source": "npm"
+    },
+    {
+      "name": "boxen",
+      "version": "9.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "@expo/cli",
+      "version": "58.1.27",
+      "source": "npm"
+    },
+    {
+      "name": "sade",
+      "version": "1.8.1",
+      "source": "npm"
+    },
+    {
+      "name": "sandbox-cli-detector",
+      "version": "0.2.0",
+      "source": "npm"
+    },
+    {
+      "name": "agent-cli-detector",
+      "version": "0.1.8",
+      "source": "npm"
+    },
+    {
+      "name": "cli-highlight",
+      "version": "2.1.11",
+      "source": "npm"
+    },
+    {
+      "name": "dashdash",
+      "version": "2.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "cli-progress",
+      "version": "3.12.0",
+      "source": "npm"
+    },
+    {
+      "name": "webpack-cli",
+      "version": "8.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "yocto-spinner",
+      "version": "1.2.2",
+      "source": "npm"
+    },
+    {
+      "name": "@xterm/xterm",
+      "version": "6.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "piccolore",
+      "version": "0.1.3",
+      "source": "npm"
+    },
+    {
+      "name": "direction",
+      "version": "2.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "wait-on",
+      "version": "9.5.1",
+      "source": "npm"
+    },
+    {
+      "name": "@earendil-works/pi-tui",
+      "version": "1.12.0",
+      "source": "npm"
+    },
+    {
+      "name": "@earendil-works/pi-coding-agent",
+      "version": "1.12.0",
+      "source": "npm"
+    },
+    {
+      "name": "command-line-args",
+      "version": "6.0.2",
+      "source": "npm"
+    },
+    {
+      "name": "update-notifier",
+      "version": "7.3.1",
+      "source": "npm"
+    },
+    {
+      "name": "@swc/cli",
+      "version": "0.8.2",
+      "source": "npm"
+    },
+    {
+      "name": "jscpd",
+      "version": "5.5.0",
+      "source": "npm"
+    },
+    {
+      "name": "@commitlint/cli",
+      "version": "21.3.0",
+      "source": "npm"
+    },
+    {
+      "name": "which-command",
+      "version": "0.1.0",
+      "source": "npm"
+    },
+    {
+      "name": "parse-standard-args",
+      "version": "0.7.0",
+      "source": "npm"
+    },
+    {
+      "name": "nodemon",
+      "version": "3.1.15",
+      "source": "npm"
+    },
+    {
+      "name": "@npmcli/node-gyp",
+      "version": "6.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "ncp",
+      "version": "2.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "dargs",
+      "version": "8.1.0",
+      "source": "npm"
+    },
+    {
+      "name": "@nestjs/schematics",
+      "version": "12.1.0",
+      "source": "npm"
+    },
+    {
+      "name": "ink",
+      "version": "8.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "easy-table",
+      "version": "1.2.0",
+      "source": "npm"
+    },
+    {
+      "name": "json-to-pretty-yaml",
+      "version": "1.2.2",
+      "source": "npm"
+    },
+    {
+      "name": "getopts",
+      "version": "2.3.0",
+      "source": "npm"
+    },
+    {
+      "name": "readline-sync",
+      "version": "1.4.10",
+      "source": "npm"
+    },
+    {
+      "name": "@nestjs/cli",
+      "version": "12.1.0",
+      "source": "npm"
+    },
+    {
+      "name": "clipanion",
+      "version": "4.0.0-rc.4",
+      "source": "npm"
+    },
+    {
+      "name": "agent-install",
+      "version": "0.0.8",
+      "source": "npm"
+    },
+    {
+      "name": "is-in-ci",
+      "version": "2.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "native-run",
+      "version": "3.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "@xterm/headless",
+      "version": "6.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "binary-version",
+      "version": "7.1.0",
+      "source": "npm"
+    },
+    {
+      "name": "cli-table",
+      "version": "0.3.11",
+      "source": "npm"
+    },
+    {
+      "name": "hyperlinker",
+      "version": "1.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "command-exists",
+      "version": "1.2.10",
+      "source": "npm"
+    },
+    {
+      "name": "@npmcli/map-workspaces",
+      "version": "6.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "expo-modules-cli",
+      "version": "0.5.0",
+      "source": "npm"
+    },
+    {
+      "name": "cli-color",
+      "version": "2.0.4",
+      "source": "npm"
+    },
+    {
+      "name": "binary-version-check",
+      "version": "6.1.0",
+      "source": "npm"
+    },
+    {
+      "name": "argue-cli",
+      "version": "3.2.1",
+      "source": "npm"
+    },
+    {
+      "name": "http-server",
+      "version": "14.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "skills",
+      "version": "1.13.1",
+      "source": "npm"
+    },
+    {
+      "name": "npm-run-all",
+      "version": "4.1.5",
+      "source": "npm"
+    },
+    {
+      "name": "update-notifier-cjs",
+      "version": "5.1.7",
+      "source": "npm"
+    },
+    {
+      "name": "picospinner",
+      "version": "3.1.2",
+      "source": "npm"
+    },
+    {
+      "name": "@listr2/prompt-adapter-inquirer",
+      "version": "5.0.3",
+      "source": "npm"
+    },
+    {
+      "name": "lsofi",
+      "version": "2.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "electron-vite",
+      "version": "6.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "minimisted",
+      "version": "2.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "html-minifier",
+      "version": "5.8.5",
+      "source": "npm"
+    },
+    {
+      "name": "npm-run-all2",
+      "version": "9.1.0",
+      "source": "npm"
+    },
+    {
+      "name": "svelte-check",
+      "version": "4.8.2",
+      "source": "npm"
+    },
+    {
+      "name": "pm2",
+      "version": "7.1.4",
+      "source": "npm"
+    },
+    {
+      "name": "firebase-tools",
+      "version": "16.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "@assistant-ui/react",
+      "version": "0.16.1",
+      "source": "npm"
+    },
+    {
+      "name": "markdownlint-cli2",
+      "version": "0.25.0",
+      "source": "npm"
+    },
+    {
+      "name": "logkitty",
+      "version": "0.7.1",
+      "source": "npm"
+    },
+    {
+      "name": "password-prompt",
+      "version": "1.1.3",
+      "source": "npm"
+    },
+    {
+      "name": "listr",
+      "version": "0.14.3",
+      "source": "npm"
+    },
+    {
+      "name": "@alchemy.run/sigil",
+      "version": "0.1.0-alpha.6",
+      "source": "npm"
+    },
+    {
+      "name": "nanospinner",
+      "version": "1.2.2",
+      "source": "npm"
+    },
+    {
+      "name": "ansi-gray",
+      "version": "0.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "tokenx",
+      "version": "2.4.0",
+      "source": "npm"
+    },
+    {
+      "name": "agent-browser",
+      "version": "0.45.1",
+      "source": "npm"
+    },
+    {
+      "name": "@lingui/cli",
+      "version": "6.13.0",
+      "source": "npm"
+    },
+    {
+      "name": "subarg",
+      "version": "1.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "json-schema-to-zod",
+      "version": "2.8.1",
+      "source": "npm"
+    },
+    {
+      "name": "size-limit",
+      "version": "14.3.0",
+      "source": "npm"
+    },
+    {
+      "name": "@sentry/expo-upload-sourcemaps",
+      "version": "8.41.0",
+      "source": "npm"
+    },
+    {
+      "name": "cf",
+      "version": "1.4.0",
+      "source": "npm"
+    },
+    {
+      "name": "@fission-ai/openspec",
+      "version": "2.5.0",
+      "source": "npm"
+    },
+    {
+      "name": "env-cmd",
+      "version": "11.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "optimist",
+      "version": "0.6.1",
+      "source": "npm"
+    },
+    {
+      "name": "agent-device",
+      "version": "0.22.21",
+      "source": "npm"
+    },
+    {
+      "name": "conventional-changelog",
+      "version": "8.1.3",
+      "source": "npm"
+    },
+    {
+      "name": "args",
+      "version": "5.0.3",
+      "source": "npm"
+    },
+    {
+      "name": "prettyjson",
+      "version": "1.2.5",
+      "source": "npm"
+    },
+    {
+      "name": "@sanity/cli",
+      "version": "8.45.4",
+      "source": "npm"
+    },
+    {
+      "name": "ansi-fragments",
+      "version": "0.2.1",
+      "source": "npm"
+    },
+    {
+      "name": "elegant-spinner",
+      "version": "3.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "i18next-cli",
+      "version": "1.100.1",
+      "source": "npm"
+    },
+    {
+      "name": "sandbox",
+      "version": "5.4.1",
+      "source": "npm"
+    },
+    {
+      "name": "eas-cli",
+      "version": "28.5.0",
+      "source": "npm"
+    },
+    {
+      "name": "@napi-rs/cli",
+      "version": "3.13.0",
+      "source": "npm"
+    },
+    {
+      "name": "cli-sprintf-format",
+      "version": "1.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "mastra",
+      "version": "1.44.1",
+      "source": "npm"
+    },
+    {
+      "name": "ansi-red",
+      "version": "0.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "@stdlib/assert-has-symbol-support",
+      "version": "0.2.3",
+      "source": "npm"
+    },
+    {
+      "name": "@storybook/cli",
+      "version": "11.1.2",
+      "source": "npm"
+    },
+    {
+      "name": "json-2-csv",
+      "version": "5.8.1",
+      "source": "npm"
+    },
+    {
+      "name": "@wdio/cli",
+      "version": "10.3.0",
+      "source": "npm"
+    },
+    {
+      "name": "inquirer-autocomplete-prompt",
+      "version": "3.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "postcss-cli",
+      "version": "12.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "array-treeify",
+      "version": "0.2.0",
+      "source": "npm"
+    },
+    {
+      "name": "ansi-cyan",
+      "version": "0.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "grunt",
+      "version": "1.6.3",
+      "source": "npm"
+    },
+    {
+      "name": "@stdlib/assert-is-big-endian",
+      "version": "0.2.3",
+      "source": "npm"
+    },
+    {
+      "name": "gradient-string",
+      "version": "3.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "@stdlib/assert-has-uint32array-support",
+      "version": "0.2.3",
+      "source": "npm"
+    },
+    {
+      "name": "markdownlint-cli",
+      "version": "0.50.1",
+      "source": "npm"
+    },
+    {
+      "name": "@sanity/cli-build",
+      "version": "7.9.0",
+      "source": "npm"
+    },
+    {
+      "name": "chokidar-cli",
+      "version": "3.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "secretlint",
+      "version": "15.5.0",
+      "source": "npm"
+    },
+    {
+      "name": "@svgr/cli",
+      "version": "8.1.0",
+      "source": "npm"
+    },
+    {
+      "name": "@formatjs/cli",
+      "version": "7.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "image-dimensions",
+      "version": "2.6.0",
+      "source": "npm"
+    },
+    {
+      "name": "sherif-linux-x64",
+      "version": "1.13.0",
+      "source": "npm"
+    },
+    {
+      "name": "@stdlib/assert-has-tostringtag-support",
+      "version": "0.2.3",
+      "source": "npm"
+    },
+    {
+      "name": "glslify",
+      "version": "7.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "shx",
+      "version": "0.4.0",
+      "source": "npm"
+    },
+    {
+      "name": "simple-bin-help",
+      "version": "1.8.0",
+      "source": "npm"
+    },
+    {
+      "name": "yeoman-environment",
+      "version": "8.12.0",
+      "source": "npm"
+    },
+    {
+      "name": "promptly",
+      "version": "3.2.0",
+      "source": "npm"
+    },
+    {
+      "name": "yeoman-generator",
+      "version": "10.6.0",
+      "source": "npm"
+    },
+    {
+      "name": "nest-commander",
+      "version": "3.21.0",
+      "source": "npm"
+    },
+    {
+      "name": "@topcli/prompts",
+      "version": "4.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "remark-cli",
+      "version": "12.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "config-file-ts",
+      "version": "0.2.8-rc1",
+      "source": "npm"
+    },
+    {
+      "name": "@stdlib/assert-has-float32array-support",
+      "version": "0.2.3",
+      "source": "npm"
+    },
+    {
+      "name": "readline2",
+      "version": "1.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "sequelize-cli",
+      "version": "6.6.5",
+      "source": "npm"
+    },
+    {
+      "name": "commitlint",
+      "version": "21.3.0",
+      "source": "npm"
+    },
+    {
+      "name": "cleye",
+      "version": "2.7.0",
+      "source": "npm"
+    },
+    {
+      "name": "cli-tableau",
+      "version": "2.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "inquirer-checkbox-plus-prompt",
+      "version": "1.4.2",
+      "source": "npm"
+    },
+    {
+      "name": "libnpmfund",
+      "version": "8.0.5",
+      "source": "npm"
+    },
+    {
+      "name": "libnpmdiff",
+      "version": "9.0.5",
+      "source": "npm"
+    },
+    {
+      "name": "ink-testing-library",
+      "version": "4.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "sherif",
+      "version": "1.13.0",
+      "source": "npm"
+    },
+    {
+      "name": "@sanity/cli-core",
+      "version": "3.21.1",
+      "source": "npm"
+    },
+    {
+      "name": "@laravel/multiplex",
+      "version": "0.4.6",
+      "source": "npm"
+    },
+    {
+      "name": "cypress-terminal-report",
+      "version": "7.5.0",
+      "source": "npm"
+    },
+    {
+      "name": "auth",
+      "version": "1.7.32",
+      "source": "npm"
+    },
+    {
+      "name": "cli",
+      "version": "1.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "beeper",
+      "version": "3.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "@semantic-release/exec",
+      "version": "8.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "libnpmexec",
+      "version": "11.0.6",
+      "source": "npm"
+    },
+    {
+      "name": "tasuku",
+      "version": "2.3.0",
+      "source": "npm"
+    },
+    {
+      "name": "@vue/cli-shared-utils",
+      "version": "5.0.9",
+      "source": "npm"
+    },
+    {
+      "name": "bun-pty",
+      "version": "0.6.3",
+      "source": "npm"
+    },
+    {
+      "name": "cpy-cli",
+      "version": "7.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "@stdlib/assert-has-float64array-support",
+      "version": "0.2.3",
+      "source": "npm"
+    },
+    {
+      "name": "@stdlib/assert-has-uint16array-support",
+      "version": "0.2.3",
+      "source": "npm"
+    },
+    {
+      "name": "@stdlib/assert-has-uint8array-support",
+      "version": "0.2.3",
+      "source": "npm"
+    },
+    {
+      "name": "@stdlib/assert-is-little-endian",
+      "version": "0.2.3",
+      "source": "npm"
+    },
+    {
+      "name": "@formatjs/cli-lib",
+      "version": "11.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "@minimistjs/subarg",
+      "version": "1.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "pdf2json",
+      "version": "4.1.2",
+      "source": "npm"
+    },
+    {
+      "name": "fx-runner",
+      "version": "1.8.0",
+      "source": "npm"
+    },
+    {
+      "name": "unicode-animations",
+      "version": "1.0.3",
+      "source": "npm"
+    },
+    {
+      "name": "@vue/cli-plugin-vuex",
+      "version": "5.0.9",
+      "source": "npm"
+    },
+    {
+      "name": "emf-converter",
+      "version": "5.1.3",
+      "source": "npm"
+    },
+    {
+      "name": "neonctl",
+      "version": "9.26.0",
+      "source": "npm"
+    },
+    {
+      "name": "@netlify/zip-it-and-ship-it",
+      "version": "16.9.2",
+      "source": "npm"
+    },
+    {
+      "name": "shlex",
+      "version": "3.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "@vue/cli-overlay",
+      "version": "5.0.9",
+      "source": "npm"
+    },
+    {
+      "name": "@jercle/yargonaut",
+      "version": "1.1.5",
+      "source": "npm"
+    },
+    {
+      "name": "md-to-pdf",
+      "version": "5.2.5",
+      "source": "npm"
+    },
+    {
+      "name": "@stdlib/assert-has-node-buffer-support",
+      "version": "0.2.3",
+      "source": "npm"
+    },
+    {
+      "name": "gt",
+      "version": "12.2.1",
+      "source": "npm"
+    },
+    {
+      "name": "@oh-my-pi/pi-utils",
+      "version": "19.9.1",
+      "source": "npm"
+    },
+    {
+      "name": "kysely-ctl",
+      "version": "0.22.0",
+      "source": "npm"
+    },
+    {
+      "name": "ava",
+      "version": "8.6.1",
+      "source": "npm"
+    },
+    {
+      "name": "cli-columns",
+      "version": "4.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "@vue/cli-plugin-babel",
+      "version": "5.0.9",
+      "source": "npm"
+    },
+    {
+      "name": "@vue/cli-plugin-router",
+      "version": "5.0.9",
+      "source": "npm"
+    },
+    {
+      "name": "@usebruno/cli",
+      "version": "4.4.0",
+      "source": "npm"
+    },
+    {
+      "name": "@allurereport/plugin-log",
+      "version": "3.34.1",
+      "source": "npm"
+    },
+    {
+      "name": "@allurereport/plugin-progress",
+      "version": "3.34.1",
+      "source": "npm"
+    },
+    {
+      "name": "type-flag",
+      "version": "4.5.2",
+      "source": "npm"
+    },
+    {
+      "name": "@oclif/table",
+      "version": "1.0.8",
+      "source": "npm"
+    },
+    {
+      "name": "flow-bin",
+      "version": "0.354.0",
+      "source": "npm"
+    },
+    {
+      "name": "@aglit-ai/cli",
+      "version": "1.0.54640",
+      "source": "npm"
+    },
+    {
+      "name": "tap",
+      "version": "21.8.2",
+      "source": "npm"
+    },
+    {
+      "name": "@kubb/cli",
+      "version": "5.45.7",
+      "source": "npm"
+    },
+    {
+      "name": "@terrazzo/token-tools",
+      "version": "2.11.1",
+      "source": "npm"
+    },
+    {
+      "name": "unified-args",
+      "version": "12.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "inquirer-autocomplete-standalone",
+      "version": "0.8.1",
+      "source": "npm"
+    },
+    {
+      "name": "@astryxdesign/cli",
+      "version": "0.7.36",
+      "source": "npm"
+    },
+    {
+      "name": "sherif-linux-x64-musl",
+      "version": "1.13.0",
+      "source": "npm"
+    },
+    {
+      "name": "@sanity/workflow-cli",
+      "version": "0.38.0",
+      "source": "npm"
+    },
+    {
+      "name": "@vue/cli-plugin-eslint",
+      "version": "5.0.9",
+      "source": "npm"
+    },
+    {
+      "name": "@terrazzo/cli",
+      "version": "2.11.1",
+      "source": "npm"
+    },
+    {
+      "name": "del-cli",
+      "version": "8.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "@angular-builders/custom-webpack",
+      "version": "22.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "@typespec/compiler",
+      "version": "1.19.0",
+      "source": "npm"
+    },
+    {
+      "name": "clap",
+      "version": "3.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "@oh-my-pi/pi-tui",
+      "version": "19.9.1",
+      "source": "npm"
+    },
+    {
+      "name": "@stdlib/cli-ctor",
+      "version": "0.2.3",
+      "source": "npm"
+    },
+    {
+      "name": "strip-color",
+      "version": "0.1.0",
+      "source": "npm"
+    },
+    {
+      "name": "terminal-columns",
+      "version": "2.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "@mintlify/cli",
+      "version": "4.1.206",
+      "source": "npm"
+    },
+    {
+      "name": "arrgv",
+      "version": "1.0.2",
+      "source": "npm"
+    },
+    {
+      "name": "hugo-extended",
+      "version": "0.172.2",
+      "source": "npm"
+    },
+    {
+      "name": "disk",
+      "version": "1.22.0",
+      "source": "npm"
+    },
+    {
+      "name": "cli-spinner",
+      "version": "0.2.10",
+      "source": "npm"
+    },
+    {
+      "name": "terminal-kit",
+      "version": "3.1.4",
+      "source": "npm"
+    },
+    {
+      "name": "babar",
+      "version": "1.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "@vue/cli-service",
+      "version": "5.0.9",
+      "source": "npm"
+    },
+    {
+      "name": "@vue/babel-preset-app",
+      "version": "5.0.9",
+      "source": "npm"
+    },
+    {
+      "name": "retire",
+      "version": "6.1.3",
+      "source": "npm"
+    },
+    {
+      "name": "neon",
+      "version": "9.26.0",
+      "source": "npm"
+    },
+    {
+      "name": "@graphql-inspector/cli",
+      "version": "8.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "ansi-green",
+      "version": "0.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "ink-table",
+      "version": "3.1.0",
+      "source": "npm"
+    },
+    {
+      "name": "ipull",
+      "version": "4.0.4",
+      "source": "npm"
+    },
+    {
+      "name": "add-mcp",
+      "version": "2.8.0",
+      "source": "npm"
+    },
+    {
+      "name": "cpx2",
+      "version": "9.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "@moonshot-ai/kimi-code",
+      "version": "2.12.0",
+      "source": "npm"
+    },
+    {
+      "name": "sugar-high",
+      "version": "2.9.1",
+      "source": "npm"
+    },
+    {
+      "name": "levenshtein-edit-distance",
+      "version": "3.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "acpx",
+      "version": "0.28.0",
+      "source": "npm"
+    },
+    {
+      "name": "oclif",
+      "version": "6.0.22",
+      "source": "npm"
+    },
+    {
+      "name": "ansi-grey",
+      "version": "0.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "@moonrepo/cli",
+      "version": "2.6.10",
+      "source": "npm"
+    },
+    {
+      "name": "cliff",
+      "version": "0.1.10",
+      "source": "npm"
+    },
+    {
+      "name": "yosay",
+      "version": "3.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "mcporter",
+      "version": "0.20.1",
+      "source": "npm"
+    },
+    {
+      "name": "ansi-dim",
+      "version": "0.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "@compodoc/live-server",
+      "version": "1.2.3",
+      "source": "npm"
+    },
+    {
+      "name": "@vscode/test-cli",
+      "version": "0.0.16",
+      "source": "npm"
+    },
+    {
+      "name": "@11ty/eleventy-dev-server",
+      "version": "2.1.2",
+      "source": "npm"
+    },
+    {
+      "name": "cpx",
+      "version": "1.5.0",
+      "source": "npm"
+    },
+    {
+      "name": "gunshi",
+      "version": "1.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "create-storybook",
+      "version": "11.1.2",
+      "source": "npm"
+    },
+    {
+      "name": "error-symbol",
+      "version": "0.1.0",
+      "source": "npm"
+    },
+    {
+      "name": "ansi-bgmagenta",
+      "version": "0.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "exeunt",
+      "version": "1.1.2",
+      "source": "npm"
+    },
+    {
+      "name": "trpc-cli",
+      "version": "0.17.1",
+      "source": "npm"
+    },
+    {
+      "name": "hog",
+      "version": "1.3.4",
+      "source": "npm"
+    },
+    {
+      "name": "ansi-blue",
+      "version": "0.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "double-metaphone",
+      "version": "2.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "@adonisjs/ace",
+      "version": "14.1.3",
+      "source": "npm"
+    },
+    {
+      "name": "@terrazzo/parser",
+      "version": "2.11.1",
+      "source": "npm"
+    },
+    {
+      "name": "ansi-bgcyan",
+      "version": "0.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "yeoman-doctor",
+      "version": "6.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "stemmer",
+      "version": "2.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "yargonaut",
+      "version": "1.1.4",
+      "source": "npm"
+    },
+    {
+      "name": "parse-help",
+      "version": "2.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "@visulima/boxen",
+      "version": "6.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "open-cli",
+      "version": "9.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "ember-cli",
+      "version": "7.5.0",
+      "source": "npm"
+    },
+    {
+      "name": "netlify-cli",
+      "version": "27.33.0",
+      "source": "npm"
+    },
+    {
+      "name": "@grafana/e2e-selectors",
+      "version": "13.4.1",
+      "source": "npm"
+    },
+    {
+      "name": "ansi-underline",
+      "version": "0.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "ansi-hidden",
+      "version": "0.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "ansi-bggreen",
+      "version": "0.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "typeorm-extension",
+      "version": "4.10.0",
+      "source": "npm"
+    },
+    {
+      "name": "log-utils",
+      "version": "1.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "opentui-spinner",
+      "version": "0.0.7",
+      "source": "npm"
+    },
+    {
+      "name": "rea-agents",
+      "version": "7.2.0",
+      "source": "npm"
+    },
+    {
+      "name": "ts-command-line-args",
+      "version": "2.5.1",
+      "source": "npm"
+    },
+    {
+      "name": "@oh-my-pi/pi-coding-agent",
+      "version": "19.9.1",
+      "source": "npm"
+    },
+    {
+      "name": "@stdlib/utils-eval",
+      "version": "0.2.3",
+      "source": "npm"
+    },
+    {
+      "name": "yo",
+      "version": "8.1.0",
+      "source": "npm"
+    },
+    {
+      "name": "@memlab/cli",
+      "version": "2.0.7",
+      "source": "npm"
+    },
+    {
+      "name": "@currents/commit-info",
+      "version": "3.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "idna-uts46-hx",
+      "version": "6.2.4",
+      "source": "npm"
+    },
+    {
+      "name": "@quasar/app-vite",
+      "version": "3.11.0",
+      "source": "npm"
+    },
+    {
+      "name": "single-line-log",
+      "version": "1.1.2",
+      "source": "npm"
+    },
+    {
+      "name": "@web/dev-server",
+      "version": "1.0.2",
+      "source": "npm"
+    },
+    {
+      "name": "taketalk",
+      "version": "1.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "evmole",
+      "version": "0.10.3",
+      "source": "npm"
+    },
+    {
+      "name": "oauth2-mock-server",
+      "version": "9.5.0",
+      "source": "npm"
+    },
+    {
+      "name": "rulesync",
+      "version": "59.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "@strapi/cloud-cli",
+      "version": "5.68.0",
+      "source": "npm"
+    },
+    {
+      "name": "swagger-cli",
+      "version": "4.0.4",
+      "source": "npm"
+    },
+    {
+      "name": "@genspark/cli",
+      "version": "1.16.11",
+      "source": "npm"
+    },
+    {
+      "name": "cypress-parallel",
+      "version": "0.18.0",
+      "source": "npm"
+    },
+    {
+      "name": "@sanity/workflows-cli",
+      "version": "0.42.0",
+      "source": "npm"
+    },
+    {
+      "name": "npm-check",
+      "version": "6.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "stdout-update",
+      "version": "5.1.0",
+      "source": "npm"
+    },
+    {
+      "name": "@catladder/cli",
+      "version": "5.24.0",
+      "source": "npm"
+    },
+    {
+      "name": "@wdio/session",
+      "version": "10.3.0",
+      "source": "npm"
+    },
+    {
+      "name": "yaml-lint",
+      "version": "1.7.0",
+      "source": "npm"
+    },
+    {
+      "name": "tinyspawn",
+      "version": "1.5.12",
+      "source": "npm"
+    },
+    {
+      "name": "disparity",
+      "version": "3.2.0",
+      "source": "npm"
+    },
+    {
+      "name": "cos-fast-xml-parser",
+      "version": "1.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "success-symbol",
+      "version": "0.1.0",
+      "source": "npm"
+    },
+    {
+      "name": "@jsdevtools/ez-spawn",
+      "version": "3.0.4",
+      "source": "npm"
+    },
+    {
+      "name": "nanocolors",
+      "version": "0.2.13",
+      "source": "npm"
+    },
+    {
+      "name": "mint",
+      "version": "4.3.206",
+      "source": "npm"
+    },
+    {
+      "name": "director",
+      "version": "1.2.8",
+      "source": "npm"
+    },
+    {
+      "name": "docopt",
+      "version": "0.6.2",
+      "source": "npm"
+    },
+    {
+      "name": "@stdlib/assert-has-to-primitive-symbol-support",
+      "version": "0.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "ansi-yellow",
+      "version": "0.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "bump-cli",
+      "version": "2.12.0",
+      "source": "npm"
+    },
+    {
+      "name": "openapi-merge-cli",
+      "version": "2.0.4",
+      "source": "npm"
+    },
+    {
+      "name": "netlify",
+      "version": "27.33.0",
+      "source": "npm"
+    },
+    {
+      "name": "ansi-bgred",
+      "version": "0.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "ansi-inverse",
+      "version": "0.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "@stdlib/assert-has-generator-support",
+      "version": "0.2.3",
+      "source": "npm"
+    },
+    {
+      "name": "warning-symbol",
+      "version": "0.1.0",
+      "source": "npm"
+    },
+    {
+      "name": "ansi-bgwhite",
+      "version": "0.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "console-clear",
+      "version": "1.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "momentic",
+      "version": "3.78.1",
+      "source": "npm"
+    },
+    {
+      "name": "clerk",
+      "version": "4.8.0",
+      "source": "npm"
+    },
+    {
+      "name": "yesno",
+      "version": "0.4.0",
+      "source": "npm"
+    },
+    {
+      "name": "@cargo-ai/cli",
+      "version": "1.0.171",
+      "source": "npm"
+    },
+    {
+      "name": "live-server",
+      "version": "1.2.2",
+      "source": "npm"
+    },
+    {
+      "name": "xo",
+      "version": "5.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "@argos-ci/cli",
+      "version": "7.5.0",
+      "source": "npm"
+    },
+    {
+      "name": "ovsx",
+      "version": "1.5.1",
+      "source": "npm"
+    },
+    {
+      "name": "get-port-cli",
+      "version": "3.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "ansi-bold",
+      "version": "0.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "ansi-reset",
+      "version": "0.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "ansi-white",
+      "version": "0.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "ansi-magenta",
+      "version": "0.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "ansi-strikethrough",
+      "version": "0.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "ansi-bgblack",
+      "version": "0.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "ansi-black",
+      "version": "0.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "colors-option",
+      "version": "6.1.2",
+      "source": "npm"
+    },
+    {
+      "name": "ansi-italic",
+      "version": "0.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "ansi-bgyellow",
+      "version": "0.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "ansi-bgblue",
+      "version": "0.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "info-symbol",
+      "version": "0.1.0",
+      "source": "npm"
+    },
+    {
+      "name": "magicli",
+      "version": "0.2.1",
+      "source": "npm"
+    },
+    {
+      "name": "log-update-async-hook",
+      "version": "2.0.7",
+      "source": "npm"
+    },
+    {
+      "name": "@donmccurdy/caporal",
+      "version": "0.0.10",
+      "source": "npm"
+    },
+    {
+      "name": "@ai-hero/sandcastle",
+      "version": "0.21.0",
+      "source": "npm"
+    },
+    {
+      "name": "@oclif/multi-stage-output",
+      "version": "1.0.15",
+      "source": "npm"
+    },
+    {
+      "name": "ora-classic",
+      "version": "5.4.2",
+      "source": "npm"
+    },
+    {
+      "name": "pa11y",
+      "version": "10.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "@evenrealities/evenhub-cli",
+      "version": "0.3.2",
+      "source": "npm"
+    },
+    {
+      "name": "osc-progress",
+      "version": "0.3.5",
+      "source": "npm"
+    },
+    {
+      "name": "tokenjuice",
+      "version": "0.12.2",
+      "source": "npm"
+    },
+    {
+      "name": "forever",
+      "version": "4.0.3",
+      "source": "npm"
+    },
+    {
+      "name": "yeoman-character",
+      "version": "2.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "@angular-builders/jest",
+      "version": "22.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "@amplitude/ampli",
+      "version": "1.36.11",
+      "source": "npm"
+    },
+    {
+      "name": "pacwich",
+      "version": "0.7.4",
+      "source": "npm"
+    },
+    {
+      "name": "@clerc/utils",
+      "version": "1.3.1",
+      "source": "npm"
+    },
+    {
+      "name": "recursive-fs",
+      "version": "2.1.0",
+      "source": "npm"
+    },
+    {
+      "name": "@hey-api/codegen-cli",
+      "version": "0.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "command-exists-promise",
+      "version": "2.0.2",
+      "source": "npm"
+    },
+    {
+      "name": "cdk8s-cli",
+      "version": "2.207.108",
+      "source": "npm"
+    },
+    {
+      "name": "np",
+      "version": "12.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "rozenite",
+      "version": "2.8.1",
+      "source": "npm"
+    },
+    {
+      "name": "ink-scroll-view",
+      "version": "0.4.1",
+      "source": "npm"
+    },
+    {
+      "name": "humanish",
+      "version": "0.164.1",
+      "source": "npm"
+    },
+    {
+      "name": "wgc",
+      "version": "0.137.2",
+      "source": "npm"
+    },
+    {
+      "name": "@graphql-inspector/ci",
+      "version": "7.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "@clerc/core",
+      "version": "1.3.1",
+      "source": "npm"
+    },
+    {
+      "name": "ip6",
+      "version": "0.2.13",
+      "source": "npm"
+    },
+    {
+      "name": "testerarmy",
+      "version": "0.10.2",
+      "source": "npm"
+    },
+    {
+      "name": "clickhouse-migrations",
+      "version": "1.7.0",
+      "source": "npm"
+    },
+    {
+      "name": "@clerc/plugin-completions",
+      "version": "2.0.0-beta.7",
+      "source": "npm"
+    },
+    {
+      "name": "ansicolor",
+      "version": "2.0.3",
+      "source": "npm"
+    },
+    {
+      "name": "@web/test-runner",
+      "version": "1.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "colors-cli",
+      "version": "1.0.33",
+      "source": "npm"
+    },
+    {
+      "name": "deglob",
+      "version": "4.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "mprocs",
+      "version": "0.9.6",
+      "source": "npm"
+    },
+    {
+      "name": "agent-reviews",
+      "version": "1.3.0",
+      "source": "npm"
+    },
+    {
+      "name": "@infisical/cli",
+      "version": "0.46.5",
+      "source": "npm"
+    },
+    {
+      "name": "@brillout/picocolors",
+      "version": "1.0.31",
+      "source": "npm"
+    },
+    {
+      "name": "whatshell",
+      "version": "0.1.2",
+      "source": "npm"
+    },
+    {
+      "name": "@tinybirdco/sdk",
+      "version": "0.0.84",
+      "source": "npm"
+    },
+    {
+      "name": "@gunshi/plugin-dryrun",
+      "version": "1.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "@gunshi/plugin",
+      "version": "1.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "auth0-deploy-cli",
+      "version": "9.6.0",
+      "source": "npm"
+    },
+    {
+      "name": "lmnr-cli",
+      "version": "0.6.1",
+      "source": "npm"
+    },
+    {
+      "name": "elm-test",
+      "version": "0.19.3-0",
+      "source": "npm"
+    },
+    {
+      "name": "backport",
+      "version": "14.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "@vue/cli-plugin-typescript",
+      "version": "5.0.9",
+      "source": "npm"
+    },
+    {
+      "name": "@tapjs/run",
+      "version": "4.5.12",
+      "source": "npm"
+    },
+    {
+      "name": "prismjs-terminal",
+      "version": "1.2.4",
+      "source": "npm"
+    },
+    {
+      "name": "pi-subagents",
+      "version": "0.91.0",
+      "source": "npm"
+    },
+    {
+      "name": "@socketsecurity/socket-patch",
+      "version": "5.2.0",
+      "source": "npm"
+    },
+    {
+      "name": "openapi-format",
+      "version": "1.34.2",
+      "source": "npm"
+    },
+    {
+      "name": "dns-zonefile",
+      "version": "0.3.3",
+      "source": "npm"
+    },
+    {
+      "name": "mintlify",
+      "version": "4.3.207",
+      "source": "npm"
+    },
+    {
+      "name": "xslt3",
+      "version": "2.7.0",
+      "source": "npm"
+    },
+    {
+      "name": "@capgo/cli",
+      "version": "8.132.7",
+      "source": "npm"
+    },
+    {
+      "name": "cli-box",
+      "version": "6.0.12",
+      "source": "npm"
+    },
+    {
+      "name": "bugsnag-build-reporter",
+      "version": "2.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "@legioncli/cli-linux-x64-baseline",
+      "version": "2.7.0",
+      "source": "npm"
+    },
+    {
+      "name": "@legioncli/cli-linux-x64",
+      "version": "2.7.0",
+      "source": "npm"
+    },
+    {
+      "name": "wasm-pack",
+      "version": "0.15.2",
+      "source": "npm"
+    },
+    {
+      "name": "storyblok",
+      "version": "4.35.1",
+      "source": "npm"
+    },
+    {
+      "name": "@serwist/cli",
+      "version": "9.6.0",
+      "source": "npm"
+    },
+    {
+      "name": "cloudflared",
+      "version": "0.9.0",
+      "source": "npm"
+    },
+    {
+      "name": "@factory/droid-sdk",
+      "version": "0.12.0",
+      "source": "npm"
+    },
+    {
+      "name": "@tencent-ai/codebuddy-code",
+      "version": "2.192.0",
+      "source": "npm"
+    },
+    {
+      "name": "@shikijs/cli",
+      "version": "4.8.3",
+      "source": "npm"
+    },
+    {
+      "name": "nestjs-command",
+      "version": "3.1.5",
+      "source": "npm"
+    },
+    {
+      "name": "grunt-shell",
+      "version": "4.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "@vue/cli-plugin-unit-jest",
+      "version": "5.0.9",
+      "source": "npm"
+    },
+    {
+      "name": "cz-git",
+      "version": "1.14.2",
+      "source": "npm"
+    },
+    {
+      "name": "workbox-cli",
+      "version": "7.4.1",
+      "source": "npm"
+    },
+    {
+      "name": "paperclipai",
+      "version": "2026.1221.0",
+      "source": "npm"
+    },
+    {
+      "name": "@wagmi/cli",
+      "version": "2.10.1",
+      "source": "npm"
+    },
+    {
+      "name": "bpmnlint",
+      "version": "12.2.0",
+      "source": "npm"
+    },
+    {
+      "name": "gh-pr-attach-screenshots",
+      "version": "0.2.0",
+      "source": "npm"
+    },
+    {
+      "name": "tfunk",
+      "version": "4.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "delivery-intel",
+      "version": "1.8.6",
+      "source": "npm"
+    },
+    {
+      "name": "@clerc/plugin-help",
+      "version": "1.3.1",
+      "source": "npm"
+    },
+    {
+      "name": "stably",
+      "version": "4.12.32",
+      "source": "npm"
+    },
+    {
+      "name": "geojson-validation",
+      "version": "1.0.2",
+      "source": "npm"
+    },
+    {
+      "name": "@mark1russell7/text",
+      "version": "0.2.0",
+      "source": "npm"
+    },
+    {
+      "name": "detect-file-encoding-and-language",
+      "version": "2.4.0",
+      "source": "npm"
+    },
+    {
+      "name": "czg",
+      "version": "1.14.2",
+      "source": "npm"
+    },
+    {
+      "name": "json-to-zod",
+      "version": "1.1.2",
+      "source": "npm"
+    },
+    {
+      "name": "fetch-node-website",
+      "version": "9.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "@clerc/plugin-version",
+      "version": "1.3.1",
+      "source": "npm"
+    },
+    {
+      "name": "ervy",
+      "version": "1.0.7",
+      "source": "npm"
+    },
+    {
+      "name": "generate-changelog",
+      "version": "1.8.0",
+      "source": "npm"
+    },
+    {
+      "name": "pa11y-ci",
+      "version": "5.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "pmx",
+      "version": "1.6.8",
+      "source": "npm"
+    },
+    {
+      "name": "locize-cli",
+      "version": "12.15.0",
+      "source": "npm"
+    },
+    {
+      "name": "fastify-cli",
+      "version": "8.0.4",
+      "source": "npm"
+    },
+    {
+      "name": "normalize-node-version",
+      "version": "14.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "supports-terminal-graphics",
+      "version": "0.1.0",
+      "source": "npm"
+    },
+    {
+      "name": "velite",
+      "version": "0.4.0",
+      "source": "npm"
+    },
+    {
+      "name": "blessed-tab-container",
+      "version": "1.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "biome",
+      "version": "0.3.3",
+      "source": "npm"
+    },
+    {
+      "name": "@marp-team/marp-cli",
+      "version": "4.5.2",
+      "source": "npm"
+    },
+    {
+      "name": "choices-separator",
+      "version": "2.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "gtx-cli",
+      "version": "12.2.1",
+      "source": "npm"
+    },
+    {
+      "name": "langfuse-cli",
+      "version": "1.4.0",
+      "source": "npm"
+    },
+    {
+      "name": "indexifier",
+      "version": "3.3.0",
+      "source": "npm"
+    },
+    {
+      "name": "@clerc/parser",
+      "version": "1.3.1",
+      "source": "npm"
+    },
+    {
+      "name": "axi-sdk-js",
+      "version": "0.1.15",
+      "source": "npm"
+    },
+    {
+      "name": "@stdlib/assert-has-iterator-symbol-support",
+      "version": "0.2.3",
+      "source": "npm"
+    },
+    {
+      "name": "@ampcode/sdk",
+      "version": "0.1.0-20261231161358-gfcbaad2",
+      "source": "npm"
+    },
+    {
+      "name": "@bastani/atomic",
+      "version": "0.12.12",
+      "source": "npm"
+    },
+    {
+      "name": "instar",
+      "version": "1.3.3072",
+      "source": "npm"
+    },
+    {
+      "name": "@aws-amplify/cli-extensibility-helper",
+      "version": "3.0.44",
+      "source": "npm"
+    },
+    {
+      "name": "@stdlib/assert-has-int16array-support",
+      "version": "0.2.3",
+      "source": "npm"
+    },
+    {
+      "name": "interactive-commander",
+      "version": "0.6.0",
+      "source": "npm"
+    },
+    {
+      "name": "@hasna/events",
+      "version": "0.2.3",
+      "source": "npm"
+    },
+    {
+      "name": "@stdlib/assert-has-int32array-support",
+      "version": "0.2.3",
+      "source": "npm"
+    },
+    {
+      "name": "prompts-ncu",
+      "version": "3.0.4",
+      "source": "npm"
+    },
+    {
+      "name": "node-fzf",
+      "version": "0.14.0",
+      "source": "npm"
+    },
+    {
+      "name": "spinnies",
+      "version": "0.5.1",
+      "source": "npm"
+    },
+    {
+      "name": "generate-license-file",
+      "version": "4.2.5",
+      "source": "npm"
+    },
+    {
+      "name": "radio-symbol",
+      "version": "2.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "terminal-paginator",
+      "version": "2.0.2",
+      "source": "npm"
+    },
+    {
+      "name": "auto",
+      "version": "11.3.6",
+      "source": "npm"
+    },
+    {
+      "name": "typed-scss-modules",
+      "version": "8.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "@generaltranslation/auth",
+      "version": "12.2.1",
+      "source": "npm"
+    },
+    {
+      "name": "ai-sdk-provider-claude-code",
+      "version": "4.7.0",
+      "source": "npm"
+    },
+    {
+      "name": "sherif-linux-arm64",
+      "version": "1.13.0",
+      "source": "npm"
+    },
+    {
+      "name": "sharp-cli",
+      "version": "6.1.2",
+      "source": "npm"
+    },
+    {
+      "name": "@vue/cli-plugin-pwa",
+      "version": "5.0.9",
+      "source": "npm"
+    },
+    {
+      "name": "docsify-cli",
+      "version": "5.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "prettyoutput",
+      "version": "1.2.0",
+      "source": "npm"
+    },
+    {
+      "name": "@bastani/atomic-tui",
+      "version": "0.12.12",
+      "source": "npm"
+    },
+    {
+      "name": "@stdlib/assert-has-uint8clampedarray-support",
+      "version": "0.2.3",
+      "source": "npm"
+    },
+    {
+      "name": "@agents-dev/cli",
+      "version": "0.9.4",
+      "source": "npm"
+    },
+    {
+      "name": "@stdlib/assert-has-int8array-support",
+      "version": "0.2.3",
+      "source": "npm"
+    },
+    {
+      "name": "metaharness",
+      "version": "0.4.28",
+      "source": "npm"
+    },
+    {
+      "name": "ai-sdk-provider-codex-cli",
+      "version": "2.4.0",
+      "source": "npm"
+    },
+    {
+      "name": "@stdlib/assert-has-function-name-support",
+      "version": "0.2.3",
+      "source": "npm"
+    },
+    {
+      "name": "elm-review",
+      "version": "2.13.5",
+      "source": "npm"
+    },
+    {
+      "name": "@e2b/cli",
+      "version": "2.26.2",
+      "source": "npm"
+    },
+    {
+      "name": "lvcn-ui",
+      "version": "0.2.0",
+      "source": "npm"
+    },
+    {
+      "name": "strip-json-comments-cli",
+      "version": "3.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "@code-yeongyu/senpi",
+      "version": "2026.12.31-4",
+      "source": "npm"
+    },
+    {
+      "name": "block-no-verify",
+      "version": "1.4.10",
+      "source": "npm"
+    },
+    {
+      "name": "pretty-repl",
+      "version": "4.0.2",
+      "source": "npm"
+    },
+    {
+      "name": "@legioncli/cli-linux-x64-musl",
+      "version": "2.7.0",
+      "source": "npm"
+    },
+    {
+      "name": "@legioncli/cli-linux-x64-baseline-musl",
+      "version": "2.7.0",
+      "source": "npm"
+    },
+    {
+      "name": "@n8n/json-schema-to-zod",
+      "version": "2.5.0",
+      "source": "npm"
+    },
+    {
+      "name": "@sma1lboy/rove",
+      "version": "0.9.360",
+      "source": "npm"
+    },
+    {
+      "name": "ruflo",
+      "version": "3.88.11",
+      "source": "npm"
+    },
+    {
+      "name": "phantomwright-cli",
+      "version": "2.3.0",
+      "source": "npm"
+    },
+    {
+      "name": "@kilocode/cli-linux-x64-baseline",
+      "version": "7.11.3",
+      "source": "npm"
+    },
+    {
+      "name": "all-node-versions",
+      "version": "13.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "ts-syntax-highlighter",
+      "version": "0.2.23",
+      "source": "npm"
+    },
+    {
+      "name": "z-ai-web-dev-sdk",
+      "version": "0.0.18",
+      "source": "npm"
+    },
+    {
+      "name": "cordova",
+      "version": "13.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "@aws-amplify/amplify-prompts",
+      "version": "2.8.8",
+      "source": "npm"
+    },
+    {
+      "name": "executioner",
+      "version": "2.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "@auto-it/bot-list",
+      "version": "11.3.6",
+      "source": "npm"
+    },
+    {
+      "name": "rust-just",
+      "version": "1.60.0",
+      "source": "npm"
+    },
+    {
+      "name": "nemar-cli",
+      "version": "0.10.82",
+      "source": "npm"
+    },
+    {
+      "name": "@gitkraken/gk",
+      "version": "3.1.77",
+      "source": "npm"
+    },
+    {
+      "name": "transloadit",
+      "version": "6.17.0",
+      "source": "npm"
+    },
+    {
+      "name": "ultra-runner",
+      "version": "3.10.5",
+      "source": "npm"
+    },
+    {
+      "name": "process.argv",
+      "version": "1.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "tiny-bin",
+      "version": "2.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "stop-only",
+      "version": "3.4.4",
+      "source": "npm"
+    },
+    {
+      "name": "@intlayer/cli",
+      "version": "10.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "effect-solutions",
+      "version": "0.5.3",
+      "source": "npm"
+    },
+    {
+      "name": "inline-source-map-comment",
+      "version": "1.0.5",
+      "source": "npm"
+    },
+    {
+      "name": "@antora/cli",
+      "version": "3.2.3",
+      "source": "npm"
+    },
+    {
+      "name": "nest-commander-testing",
+      "version": "3.6.0",
+      "source": "npm"
+    },
+    {
+      "name": "@claude-flow/cli",
+      "version": "3.88.11",
+      "source": "npm"
+    },
+    {
+      "name": "@ankhorage/project-detector",
+      "version": "0.3.7",
+      "source": "npm"
+    },
+    {
+      "name": "node-version-alias",
+      "version": "5.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "ink-scroll-list",
+      "version": "0.5.0",
+      "source": "npm"
+    },
+    {
+      "name": "syllable",
+      "version": "5.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "alex",
+      "version": "11.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "@mizchi/mutator",
+      "version": "0.5.15",
+      "source": "npm"
+    },
+    {
+      "name": "pkg-install",
+      "version": "1.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "cli-table2",
+      "version": "0.2.0",
+      "source": "npm"
+    },
+    {
+      "name": "@asyncapi/modelina-cli",
+      "version": "5.10.1",
+      "source": "npm"
+    },
+    {
+      "name": "generate-react-cli",
+      "version": "11.0.6",
+      "source": "npm"
+    },
+    {
+      "name": "@metamask/client-mcp-core",
+      "version": "0.18.0",
+      "source": "npm"
+    },
+    {
+      "name": "@vuepress/cli",
+      "version": "2.0.0-rc.2",
+      "source": "npm"
+    },
+    {
+      "name": "run-pty",
+      "version": "7.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "@bitwarden/cli",
+      "version": "2026.11.2",
+      "source": "npm"
+    },
+    {
+      "name": "prompt-choices",
+      "version": "5.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "prompt-question",
+      "version": "5.0.2",
+      "source": "npm"
+    },
+    {
+      "name": "agent-desktop",
+      "version": "1.4.1",
+      "source": "npm"
+    },
+    {
+      "name": "@scalar/cli",
+      "version": "2.32.2",
+      "source": "npm"
+    },
+    {
+      "name": "postman-cli",
+      "version": "1.104.0",
+      "source": "npm"
+    },
+    {
+      "name": "@claude-flow/cli-core",
+      "version": "3.7.10",
+      "source": "npm"
+    },
+    {
+      "name": "@vue/cli-plugin-e2e-cypress",
+      "version": "5.0.9",
+      "source": "npm"
+    },
+    {
+      "name": "hardhat-deploy",
+      "version": "2.9.5",
+      "source": "npm"
+    },
+    {
+      "name": "@unlighthouse/cli",
+      "version": "0.20.0",
+      "source": "npm"
+    },
+    {
+      "name": "openwiki",
+      "version": "0.11.0",
+      "source": "npm"
+    },
+    {
+      "name": "@stacksjs/clapp",
+      "version": "0.2.17",
+      "source": "npm"
+    },
+    {
+      "name": "chrome-webstore-upload-cli",
+      "version": "4.0.2",
+      "source": "npm"
+    },
+    {
+      "name": "@ankhorage/ankh",
+      "version": "0.13.70",
+      "source": "npm"
+    },
+    {
+      "name": "rust-just-linux-x64",
+      "version": "1.60.0",
+      "source": "npm"
+    },
+    {
+      "name": "@mcp-use/cli",
+      "version": "5.7.1",
+      "source": "npm"
+    },
+    {
+      "name": "stdin-blocker",
+      "version": "2.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "@kilocode/cli",
+      "version": "7.11.3",
+      "source": "npm"
+    },
+    {
+      "name": "@oasdiff-js/oasdiff-js",
+      "version": "1.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "@axe-core/cli",
+      "version": "4.14.1",
+      "source": "npm"
+    },
+    {
+      "name": "backlog.md",
+      "version": "2.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "emojic",
+      "version": "1.1.20",
+      "source": "npm"
+    },
+    {
+      "name": "readline-ui",
+      "version": "2.2.3",
+      "source": "npm"
+    },
+    {
+      "name": "fix-esm-import-path",
+      "version": "1.10.3",
+      "source": "npm"
+    },
+    {
+      "name": "@jsverse/transloco-keys-manager",
+      "version": "8.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "@testdino/playwright",
+      "version": "2.13.2",
+      "source": "npm"
+    },
+    {
+      "name": "tiny-cursor",
+      "version": "2.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "tiny-spinner",
+      "version": "2.0.5",
+      "source": "npm"
+    },
+    {
+      "name": "cliss",
+      "version": "0.0.9",
+      "source": "npm"
+    },
+    {
+      "name": "@wix/himalaya-cli",
+      "version": "0.2913.0",
+      "source": "npm"
+    },
+    {
+      "name": "goke",
+      "version": "6.20.0",
+      "source": "npm"
+    },
+    {
+      "name": "@stacksjs/bunpress",
+      "version": "0.2.43",
+      "source": "npm"
+    },
+    {
+      "name": "tiny-colors",
+      "version": "2.2.2",
+      "source": "npm"
+    },
+    {
+      "name": "@dotenv-run/core",
+      "version": "1.3.10",
+      "source": "npm"
+    },
+    {
+      "name": "question-cache",
+      "version": "0.7.0",
+      "source": "npm"
+    },
+    {
+      "name": "@zkochan/boxen",
+      "version": "5.1.2",
+      "source": "npm"
+    },
+    {
+      "name": "chalk-animation",
+      "version": "2.0.3",
+      "source": "npm"
+    },
+    {
+      "name": "prompt-base",
+      "version": "5.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "eslint-watch",
+      "version": "8.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "getopts-compat",
+      "version": "2.2.6",
+      "source": "npm"
+    },
+    {
+      "name": "caporal",
+      "version": "1.4.0",
+      "source": "npm"
+    },
+    {
+      "name": "arkenv",
+      "version": "1.0.9",
+      "source": "npm"
+    },
+    {
+      "name": "@sourcemeta/jsonschema",
+      "version": "17.3.4",
+      "source": "npm"
+    },
+    {
+      "name": "@code-yeongyu/senpi-tui",
+      "version": "2026.12.31-4",
+      "source": "npm"
+    },
+    {
+      "name": "micromist",
+      "version": "1.1.0",
+      "source": "npm"
+    },
+    {
+      "name": "@json-render/ink",
+      "version": "0.24.0",
+      "source": "npm"
+    },
+    {
+      "name": "whelk",
+      "version": "6.0.2",
+      "source": "npm"
+    },
+    {
+      "name": "@infimind/image-mcp-cli",
+      "version": "1.0.9",
+      "source": "npm"
+    },
+    {
+      "name": "@slack/cli-hooks",
+      "version": "2.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "specialist",
+      "version": "2.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "qa",
+      "version": "0.49.4",
+      "source": "npm"
+    },
+    {
+      "name": "@x18n/cli",
+      "version": "0.3.4",
+      "source": "npm"
+    },
+    {
+      "name": "genversion",
+      "version": "3.2.0",
+      "source": "npm"
+    },
+    {
+      "name": "utils-is-little-endian",
+      "version": "1.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "@augmentcode/auggie",
+      "version": "1.3.1",
+      "source": "npm"
+    },
+    {
+      "name": "nopt-defaults",
+      "version": "0.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "@googleworkspace/cli",
+      "version": "0.22.5",
+      "source": "npm"
+    },
+    {
+      "name": "@evlog/cli",
+      "version": "0.15.0",
+      "source": "npm"
+    },
+    {
+      "name": "cline",
+      "version": "3.0.77",
+      "source": "npm"
+    },
+    {
+      "name": "@salesforce/cli-plugins-testkit",
+      "version": "5.3.103",
+      "source": "npm"
+    },
+    {
+      "name": "@kilocode/cli-linux-x64",
+      "version": "7.11.3",
+      "source": "npm"
+    },
+    {
+      "name": "xterm-readline",
+      "version": "2.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "@codama/cli",
+      "version": "1.6.4",
+      "source": "npm"
+    },
+    {
+      "name": "langium-cli",
+      "version": "4.5.0",
+      "source": "npm"
+    },
+    {
+      "name": "@onecli-sh/sdk",
+      "version": "4.13.0",
+      "source": "npm"
+    },
+    {
+      "name": "carrot-scan",
+      "version": "6.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "@factory/cli",
+      "version": "1.44.1",
+      "source": "npm"
+    },
+    {
+      "name": "tree-sorter-ts",
+      "version": "1.3.4",
+      "source": "npm"
+    },
+    {
+      "name": "opt-cli",
+      "version": "1.6.0",
+      "source": "npm"
+    },
+    {
+      "name": "@listr2/prompt-adapter-enquirer",
+      "version": "5.0.2",
+      "source": "npm"
+    },
+    {
+      "name": "dotenv-mono",
+      "version": "1.5.1",
+      "source": "npm"
+    },
+    {
+      "name": "nash",
+      "version": "3.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "@scalar/mock-server",
+      "version": "0.22.3",
+      "source": "npm"
+    },
+    {
+      "name": "replicas-cli",
+      "version": "0.3.7912",
+      "source": "npm"
+    },
+    {
+      "name": "pangu",
+      "version": "11.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "@auto-it/package-json-utils",
+      "version": "11.3.6",
+      "source": "npm"
+    },
+    {
+      "name": "@maiaos/agent",
+      "version": "0.1.0-canary.768",
+      "source": "npm"
+    },
+    {
+      "name": "morpheus4j",
+      "version": "4.5.2",
+      "source": "npm"
+    },
+    {
+      "name": "tasks-axi",
+      "version": "0.2.6",
+      "source": "npm"
+    },
+    {
+      "name": "stdio",
+      "version": "2.2.0",
+      "source": "npm"
+    },
+    {
+      "name": "base44",
+      "version": "0.3.17",
+      "source": "npm"
+    },
+    {
+      "name": "@hapi/bossy",
+      "version": "6.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "@mahdiarjangi/phetch-cli",
+      "version": "1.1.2",
+      "source": "npm"
+    },
+    {
+      "name": "@remix-run/terminal",
+      "version": "1.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "ngx-deploy-npm",
+      "version": "9.2.1",
+      "source": "npm"
+    },
+    {
+      "name": "vize",
+      "version": "1.0.0-alpha.4",
+      "source": "npm"
+    },
+    {
+      "name": "json-mask",
+      "version": "2.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "surge",
+      "version": "0.59.0",
+      "source": "npm"
+    },
+    {
+      "name": "ts-pantry",
+      "version": "0.11.240",
+      "source": "npm"
+    },
+    {
+      "name": "tokscale",
+      "version": "4.30.0",
+      "source": "npm"
+    },
+    {
+      "name": "@cnbcool/cnb-cli",
+      "version": "1.26.33",
+      "source": "npm"
+    },
+    {
+      "name": "amplify-prompts",
+      "version": "2.6.8",
+      "source": "npm"
+    },
+    {
+      "name": "@aws-amplify/amplify-cli-shared-interfaces",
+      "version": "1.2.6",
+      "source": "npm"
+    },
+    {
+      "name": "@ankhorage/repository",
+      "version": "0.15.43",
+      "source": "npm"
+    },
+    {
+      "name": "passoff",
+      "version": "0.1.0",
+      "source": "npm"
+    },
+    {
+      "name": "nlf",
+      "version": "2.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "prompt-checkbox",
+      "version": "2.2.0",
+      "source": "npm"
+    },
+    {
+      "name": "json2yaml",
+      "version": "1.1.0",
+      "source": "npm"
+    },
+    {
+      "name": "readerly",
+      "version": "0.3.0",
+      "source": "npm"
+    },
+    {
+      "name": "@hailer/cli",
+      "version": "1.2.5",
+      "source": "npm"
+    },
+    {
+      "name": "get-current-package",
+      "version": "1.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "sails-stringfile",
+      "version": "0.3.3",
+      "source": "npm"
+    },
+    {
+      "name": "progress-estimator",
+      "version": "0.3.1",
+      "source": "npm"
+    },
+    {
+      "name": "@ankhorage/apm",
+      "version": "0.8.130",
+      "source": "npm"
+    },
+    {
+      "name": "@visulima/is-ansi-color-supported",
+      "version": "5.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "@liustack/modlens",
+      "version": "3.28.1",
+      "source": "npm"
+    },
+    {
+      "name": "@melkeydev/go-blueprint",
+      "version": "0.10.11",
+      "source": "npm"
+    },
+    {
+      "name": "cli-table-redemption",
+      "version": "1.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "@angular-builders/custom-esbuild",
+      "version": "22.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "@quasar/babel-preset-app",
+      "version": "2.0.4",
+      "source": "npm"
+    },
+    {
+      "name": "chartscii",
+      "version": "4.0.5",
+      "source": "npm"
+    },
+    {
+      "name": "@vue/cli",
+      "version": "5.0.9",
+      "source": "npm"
+    },
+    {
+      "name": "@clifn/core",
+      "version": "0.15.0",
+      "source": "npm"
+    },
+    {
+      "name": "@remix-run/cli",
+      "version": "1.0.5",
+      "source": "npm"
+    },
+    {
+      "name": "create-launch",
+      "version": "0.4.1",
+      "source": "npm"
+    },
+    {
+      "name": "cypress-repeat",
+      "version": "2.3.10",
+      "source": "npm"
+    },
+    {
+      "name": "prompt-list",
+      "version": "3.2.0",
+      "source": "npm"
+    },
+    {
+      "name": "prompt-confirm",
+      "version": "2.0.4",
+      "source": "npm"
+    },
+    {
+      "name": "@stacksjs/dnsx",
+      "version": "0.2.3",
+      "source": "npm"
+    },
+    {
+      "name": "bb-app",
+      "version": "0.52.1",
+      "source": "npm"
+    },
+    {
+      "name": "@inquirer/testing",
+      "version": "4.0.5",
+      "source": "npm"
+    },
+    {
+      "name": "cli-select",
+      "version": "1.1.2",
+      "source": "npm"
+    },
+    {
+      "name": "serverless-scriptable-plugin",
+      "version": "1.3.1",
+      "source": "npm"
+    },
+    {
+      "name": "git-branch-is",
+      "version": "5.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "@controlplane/cli",
+      "version": "3.20.0",
+      "source": "npm"
+    },
+    {
+      "name": "@esm2cjs/npm-run-path",
+      "version": "5.1.1-cjs.0",
+      "source": "npm"
+    },
+    {
+      "name": "@quasar/cli",
+      "version": "5.0.10",
+      "source": "npm"
+    },
+    {
+      "name": "@stacksjs/bumpx",
+      "version": "0.2.37",
+      "source": "npm"
+    },
+    {
+      "name": "prompt-radio",
+      "version": "1.2.1",
+      "source": "npm"
+    },
+    {
+      "name": "agent-yes",
+      "version": "1.366.0",
+      "source": "npm"
+    },
+    {
+      "name": "@ai-sdk/tui",
+      "version": "1.0.214",
+      "source": "npm"
+    },
+    {
+      "name": "sherif-linux-arm64-musl",
+      "version": "1.13.0",
+      "source": "npm"
+    },
+    {
+      "name": "codesandbox",
+      "version": "2.2.3",
+      "source": "npm"
+    },
+    {
+      "name": "clockgrove",
+      "version": "0.631.0",
+      "source": "npm"
+    },
+    {
+      "name": "taskr",
+      "version": "1.1.0",
+      "source": "npm"
+    },
+    {
+      "name": "@whop/cli",
+      "version": "1.9.0",
+      "source": "npm"
+    },
+    {
+      "name": "@hasna/todos",
+      "version": "0.18.0",
+      "source": "npm"
+    },
+    {
+      "name": "@atlassian/cloudflared",
+      "version": "0.9.0",
+      "source": "npm"
+    },
+    {
+      "name": "minargs",
+      "version": "2.1.0",
+      "source": "npm"
+    },
+    {
+      "name": "ansispeck",
+      "version": "0.4.3",
+      "source": "npm"
+    },
+    {
+      "name": "@playcanvas/splat-transform",
+      "version": "3.13.1",
+      "source": "npm"
+    },
+    {
+      "name": "@elgato/cli",
+      "version": "1.10.8",
+      "source": "npm"
+    },
+    {
+      "name": "argh",
+      "version": "1.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "claude-code-lint",
+      "version": "1.1.2",
+      "source": "npm"
+    },
+    {
+      "name": "is-ci-cli",
+      "version": "2.2.0",
+      "source": "npm"
+    },
+    {
+      "name": "@bike4mind/cli",
+      "version": "5.13.0",
+      "source": "npm"
+    },
+    {
+      "name": "9router",
+      "version": "0.6.13",
+      "source": "npm"
+    },
+    {
+      "name": "ctx7",
+      "version": "0.13.10",
+      "source": "npm"
+    },
+    {
+      "name": "@dotenv-run/webpack",
+      "version": "1.5.2",
+      "source": "npm"
+    },
+    {
+      "name": "@tokscale/cli",
+      "version": "4.30.0",
+      "source": "npm"
+    },
+    {
+      "name": "csso-cli",
+      "version": "4.0.2",
+      "source": "npm"
+    },
+    {
+      "name": "dice-coefficient",
+      "version": "2.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "vorpal",
+      "version": "1.12.0",
+      "source": "npm"
+    },
+    {
+      "name": "jscrambler",
+      "version": "8.22.3",
+      "source": "npm"
+    },
+    {
+      "name": "hexo-cli",
+      "version": "4.3.2",
+      "source": "npm"
+    },
+    {
+      "name": "server-cli-only",
+      "version": "0.3.2",
+      "source": "npm"
+    },
+    {
+      "name": "@quasar/app-webpack",
+      "version": "4.4.5",
+      "source": "npm"
+    },
+    {
+      "name": "icoa-cli",
+      "version": "2.19.721",
+      "source": "npm"
+    },
+    {
+      "name": "@stacksjs/cli",
+      "version": "0.76.50",
+      "source": "npm"
+    },
+    {
+      "name": "@quantco/pnpm-licenses",
+      "version": "2.4.2",
+      "source": "npm"
+    },
+    {
+      "name": "@launchdarkly/ldcli",
+      "version": "4.0.2",
+      "source": "npm"
+    },
+    {
+      "name": "@tgcloud/cli",
+      "version": "0.3.0",
+      "source": "npm"
+    },
+    {
+      "name": "markdansi",
+      "version": "0.4.0",
+      "source": "npm"
+    },
+    {
+      "name": "@sanity/cli-test",
+      "version": "31.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "sywac",
+      "version": "1.3.0",
+      "source": "npm"
+    },
+    {
+      "name": "@maiaos/cli",
+      "version": "0.1.0-canary.768",
+      "source": "npm"
+    },
+    {
+      "name": "circular-dependency-scanner",
+      "version": "3.1.0",
+      "source": "npm"
+    },
+    {
+      "name": "nestjs-console",
+      "version": "12.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "greptile",
+      "version": "4.1.0",
+      "source": "npm"
+    },
+    {
+      "name": "nm-prune",
+      "version": "5.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "yaml-cli",
+      "version": "1.1.8",
+      "source": "npm"
+    },
+    {
+      "name": "imagemin-cli",
+      "version": "8.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "@aikidosec/ci-api-client",
+      "version": "1.0.28",
+      "source": "npm"
+    },
+    {
+      "name": "@open-dy/interest-card-cli",
+      "version": "0.1.29",
+      "source": "npm"
+    },
+    {
+      "name": "installed-check",
+      "version": "11.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "webfont",
+      "version": "12.7.0",
+      "source": "npm"
+    },
+    {
+      "name": "growthbook",
+      "version": "5.1.0",
+      "source": "npm"
+    },
+    {
+      "name": "tree-node-cli",
+      "version": "3.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "csv-streamify",
+      "version": "4.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "@magidoc/cli",
+      "version": "9.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "@hasna/skills",
+      "version": "1.4.0",
+      "source": "npm"
+    },
+    {
+      "name": "@openuidev/cli",
+      "version": "0.6.7",
+      "source": "npm"
+    },
+    {
+      "name": "claude-dev-env",
+      "version": "8.241.6",
+      "source": "npm"
+    },
+    {
+      "name": "license-compliance",
+      "version": "4.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "agent-inspect",
+      "version": "7.0.2",
+      "source": "npm"
+    },
+    {
+      "name": "npm-dts",
+      "version": "1.3.13",
+      "source": "npm"
+    },
+    {
+      "name": "chkit",
+      "version": "0.2.0-beta.29",
+      "source": "npm"
+    },
+    {
+      "name": "@contentstack/cli-command",
+      "version": "2.0.3",
+      "source": "npm"
+    },
+    {
+      "name": "@mark1russell7/site-pages",
+      "version": "0.14.5",
+      "source": "npm"
+    },
+    {
+      "name": "@figma-export/cli",
+      "version": "6.4.1",
+      "source": "npm"
+    },
+    {
+      "name": "open-tag-staging",
+      "version": "0.1.24-staging.10.1",
+      "source": "npm"
+    },
+    {
+      "name": "node-cmd",
+      "version": "6.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "skills-ref",
+      "version": "0.1.5",
+      "source": "npm"
+    },
+    {
+      "name": "momentic-mobile",
+      "version": "1.53.1",
+      "source": "npm"
+    },
+    {
+      "name": "@confect/cli",
+      "version": "12.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "@evlog/telemetry",
+      "version": "0.4.0",
+      "source": "npm"
+    },
+    {
+      "name": "@ant-design/cli",
+      "version": "6.7.5",
+      "source": "npm"
+    },
+    {
+      "name": "ember-cli-deploy-progress",
+      "version": "1.3.0",
+      "source": "npm"
+    },
+    {
+      "name": "@naturali/cli",
+      "version": "0.558.2",
+      "source": "npm"
+    },
+    {
+      "name": "argv-tools",
+      "version": "0.1.2",
+      "source": "npm"
+    },
+    {
+      "name": "aislop",
+      "version": "0.27.0",
+      "source": "npm"
+    },
+    {
+      "name": "jsrepo",
+      "version": "3.8.5",
+      "source": "npm"
+    },
+    {
+      "name": "ttab",
+      "version": "0.9.0",
+      "source": "npm"
+    },
+    {
+      "name": "@soda-gql/cli",
+      "version": "0.12.6",
+      "source": "npm"
+    },
+    {
+      "name": "@computesdk/cmd",
+      "version": "0.4.3",
+      "source": "npm"
+    },
+    {
+      "name": "bin-v8-flags-filter",
+      "version": "1.2.0",
+      "source": "npm"
+    },
+    {
+      "name": "@mark1russell7/cue",
+      "version": "9.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "@visulima/tabular",
+      "version": "4.1.0",
+      "source": "npm"
+    },
+    {
+      "name": "tidewave",
+      "version": "0.10.0",
+      "source": "npm"
+    },
+    {
+      "name": "@inference/cli",
+      "version": "0.0.865",
+      "source": "npm"
+    },
+    {
+      "name": "@visulima/tui-kit",
+      "version": "1.0.36",
+      "source": "npm"
+    },
+    {
+      "name": "innosetup",
+      "version": "6.4.1",
+      "source": "npm"
+    },
+    {
+      "name": "meshy-cli",
+      "version": "1.2.0",
+      "source": "npm"
+    },
+    {
+      "name": "swagger-to-mock",
+      "version": "0.1.12",
+      "source": "npm"
+    },
+    {
+      "name": "coffee",
+      "version": "5.5.1",
+      "source": "npm"
+    },
+    {
+      "name": "@officecli/officecli",
+      "version": "1.0.169",
+      "source": "npm"
+    },
+    {
+      "name": "toastify-react-native",
+      "version": "7.2.3",
+      "source": "npm"
+    },
+    {
+      "name": "@contentstack/cli-cm-import",
+      "version": "2.0.3",
+      "source": "npm"
+    },
+    {
+      "name": "@graphql-markdown/cli",
+      "version": "1.4.0",
+      "source": "npm"
+    },
+    {
+      "name": "executor",
+      "version": "1.6.14",
+      "source": "npm"
+    },
+    {
+      "name": "rmx-cli",
+      "version": "0.4.16",
+      "source": "npm"
+    },
+    {
+      "name": "@taigrr/gitward",
+      "version": "0.1.3",
+      "source": "npm"
+    },
+    {
+      "name": "devmoji",
+      "version": "2.3.0",
+      "source": "npm"
+    },
+    {
+      "name": "dot-json",
+      "version": "1.3.0",
+      "source": "npm"
+    },
+    {
+      "name": "@visulima/colorize",
+      "version": "3.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "@rsvelte/svelte-check",
+      "version": "0.5.34",
+      "source": "npm"
+    },
+    {
+      "name": "webpack-dashboard",
+      "version": "3.3.8",
+      "source": "npm"
+    },
+    {
+      "name": "@visulima/pail",
+      "version": "6.0.6",
+      "source": "npm"
+    },
+    {
+      "name": "@tencent-qqmail/agently-cli",
+      "version": "1.0.19",
+      "source": "npm"
+    },
+    {
+      "name": "cron-fast",
+      "version": "3.18.0",
+      "source": "npm"
+    },
+    {
+      "name": "base-questions",
+      "version": "0.9.1",
+      "source": "npm"
+    },
+    {
+      "name": "@shadscan/cli",
+      "version": "0.17.0",
+      "source": "npm"
+    },
+    {
+      "name": "clerc",
+      "version": "2.0.0-beta.7",
+      "source": "npm"
+    },
+    {
+      "name": "node-scp",
+      "version": "1.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "@qoder-ai/qodercli",
+      "version": "1.2.9",
+      "source": "npm"
+    },
+    {
+      "name": "pastel",
+      "version": "4.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "chalk-cli",
+      "version": "6.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "@stdlib/assert-has-has-instance-symbol-support",
+      "version": "0.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "deepline",
+      "version": "0.4.251",
+      "source": "npm"
+    },
+    {
+      "name": "pm-detect",
+      "version": "0.6.0",
+      "source": "npm"
+    },
+    {
+      "name": "webpack-addons",
+      "version": "1.1.5",
+      "source": "npm"
+    },
+    {
+      "name": "@trufflesuite/chromafi",
+      "version": "3.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "aiwg",
+      "version": "2026.12.8",
+      "source": "npm"
+    },
+    {
+      "name": "tsnite",
+      "version": "0.9.2",
+      "source": "npm"
+    },
+    {
+      "name": "opensrc",
+      "version": "0.7.3",
+      "source": "npm"
+    },
+    {
+      "name": "aidevops",
+      "version": "3.39.498",
+      "source": "npm"
+    },
+    {
+      "name": "trash-cli",
+      "version": "7.2.0",
+      "source": "npm"
+    },
+    {
+      "name": "@rizom/brain",
+      "version": "0.2.0-alpha.1310",
+      "source": "npm"
+    },
+    {
+      "name": "@inkeep/open-knowledge",
+      "version": "0.89.23",
+      "source": "npm"
+    },
+    {
+      "name": "ts",
+      "version": "0.2.2",
+      "source": "npm"
+    },
+    {
+      "name": "@tangle-network/sandbox-cli",
+      "version": "0.23.559",
+      "source": "npm"
+    },
+    {
+      "name": "@jackwener/opencli",
+      "version": "2.2.0",
+      "source": "npm"
+    },
+    {
+      "name": "@bobsled-inc/dogsled",
+      "version": "0.27.0",
+      "source": "npm"
+    },
+    {
+      "name": "jpeg-autorotate",
+      "version": "9.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "toolport",
+      "version": "0.4.7",
+      "source": "npm"
+    },
+    {
+      "name": "ccstatusline",
+      "version": "2.2.34",
+      "source": "npm"
+    },
+    {
+      "name": "path-exists-cli",
+      "version": "2.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "@visulima/ansi",
+      "version": "5.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "vite-doctor",
+      "version": "0.9.6",
+      "source": "npm"
+    },
+    {
+      "name": "merge-drivers",
+      "version": "1.0.4",
+      "source": "npm"
+    },
+    {
+      "name": "@indigoai-us/hq-cli",
+      "version": "5.345.411",
+      "source": "npm"
+    },
+    {
+      "name": "to-choices",
+      "version": "0.2.0",
+      "source": "npm"
+    },
+    {
+      "name": "lavish-axi",
+      "version": "0.1.104",
+      "source": "npm"
+    },
+    {
+      "name": "@stacksjs/ts-faker",
+      "version": "0.1.8",
+      "source": "npm"
+    },
+    {
+      "name": "@probelabs/maid",
+      "version": "0.0.29",
+      "source": "npm"
+    },
+    {
+      "name": "pintor",
+      "version": "0.3.3",
+      "source": "npm"
+    },
+    {
+      "name": "next-issue",
+      "version": "29.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "@bomb.sh/args",
+      "version": "0.3.1",
+      "source": "npm"
+    },
+    {
+      "name": "bun-git-hooks",
+      "version": "0.3.3",
+      "source": "npm"
+    },
+    {
+      "name": "@zukhruf/keyring",
+      "version": "0.8.903",
+      "source": "npm"
+    },
+    {
+      "name": "npmrc-replace-env",
+      "version": "1.2.1",
+      "source": "npm"
+    },
+    {
+      "name": "command-join",
+      "version": "3.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "@xarc/run",
+      "version": "2.3.0",
+      "source": "npm"
+    },
+    {
+      "name": "@hasna/files",
+      "version": "0.5.2",
+      "source": "npm"
+    },
+    {
+      "name": "@archlinter/cli",
+      "version": "0.17.1",
+      "source": "npm"
+    },
+    {
+      "name": "nix-clap",
+      "version": "1.3.13",
+      "source": "npm"
+    },
+    {
+      "name": "@alint-js/cli",
+      "version": "0.12.1",
+      "source": "npm"
+    },
+    {
+      "name": "@rizom/ops",
+      "version": "0.2.0-alpha.1310",
+      "source": "npm"
+    },
+    {
+      "name": "@hasna/projects",
+      "version": "1.3.3",
+      "source": "npm"
+    },
+    {
+      "name": "assemble-loader",
+      "version": "1.0.5",
+      "source": "npm"
+    },
+    {
+      "name": "poku",
+      "version": "4.6.1",
+      "source": "npm"
+    },
+    {
+      "name": "expand-args",
+      "version": "0.4.3",
+      "source": "npm"
+    },
+    {
+      "name": "@deepraxis/cli",
+      "version": "0.10.1",
+      "source": "npm"
+    },
+    {
+      "name": "linearis",
+      "version": "2026.8.0",
+      "source": "npm"
+    },
+    {
+      "name": "@hasna/mementos",
+      "version": "0.17.11",
+      "source": "npm"
+    },
+    {
+      "name": "sherif-darwin-arm64",
+      "version": "1.13.0",
+      "source": "npm"
+    },
+    {
+      "name": "eslint-cli",
+      "version": "1.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "@callstack/brownfield-cli",
+      "version": "6.2.0",
+      "source": "npm"
+    },
+    {
+      "name": "graphqurl",
+      "version": "2.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "freellmapi",
+      "version": "0.10.0",
+      "source": "npm"
+    },
+    {
+      "name": "@docmd/plugin-installer",
+      "version": "0.11.2",
+      "source": "npm"
+    },
+    {
+      "name": "question-store",
+      "version": "0.13.1",
+      "source": "npm"
+    },
+    {
+      "name": "@ankhorage/doctor",
+      "version": "0.16.80",
+      "source": "npm"
+    },
+    {
+      "name": "@cloudflare/cli-shared-helpers",
+      "version": "0.4.9",
+      "source": "npm"
+    },
+    {
+      "name": "cli-high",
+      "version": "0.4.3",
+      "source": "npm"
+    },
+    {
+      "name": "bailian-cli",
+      "version": "2.33.0",
+      "source": "npm"
+    },
+    {
+      "name": "inquirer2",
+      "version": "0.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "base-cli-schema",
+      "version": "0.1.19",
+      "source": "npm"
+    },
+    {
+      "name": "@dotenv-run/cli",
+      "version": "1.3.6",
+      "source": "npm"
+    },
+    {
+      "name": "snipe-port",
+      "version": "1.0.2",
+      "source": "npm"
+    },
+    {
+      "name": "json-sort-cli",
+      "version": "5.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "@contentstack/cli",
+      "version": "2.0.3",
+      "source": "npm"
+    },
+    {
+      "name": "@visulima/tui",
+      "version": "5.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "straightforward",
+      "version": "4.2.2",
+      "source": "npm"
+    },
+    {
+      "name": "@sentropic/track",
+      "version": "0.98.12",
+      "source": "npm"
+    },
+    {
+      "name": "assemble-fs",
+      "version": "2.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "strip-ansi-cli",
+      "version": "5.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "assemble-handle",
+      "version": "1.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "@zendesk/zcli-apps",
+      "version": "2.1.0",
+      "source": "npm"
+    },
+    {
+      "name": "@zendesk/zcli-core",
+      "version": "2.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "base-argv",
+      "version": "0.5.0",
+      "source": "npm"
+    },
+    {
+      "name": "clear-npx-cache",
+      "version": "1.1.2",
+      "source": "npm"
+    },
+    {
+      "name": "assemble-core",
+      "version": "0.31.0",
+      "source": "npm"
+    },
+    {
+      "name": "@metaplex-foundation/rustbin",
+      "version": "0.3.5",
+      "source": "npm"
+    },
+    {
+      "name": "inquirer-select-pro",
+      "version": "1.0.0-alpha.9",
+      "source": "npm"
+    },
+    {
+      "name": "codeowners-audit",
+      "version": "2.9.0",
+      "source": "npm"
+    },
+    {
+      "name": "@email-lint/core",
+      "version": "0.3.0",
+      "source": "npm"
+    },
+    {
+      "name": "freebuff",
+      "version": "0.2.40",
+      "source": "npm"
+    },
+    {
+      "name": "devextreme-cli",
+      "version": "2.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "ara3d",
+      "version": "0.34.0",
+      "source": "npm"
+    },
+    {
+      "name": "vibe-agent-toolkit",
+      "version": "0.1.42",
+      "source": "npm"
+    },
+    {
+      "name": "@kayvan/markdown-tree-parser",
+      "version": "1.6.1",
+      "source": "npm"
+    },
+    {
+      "name": "@visulima/cerebro",
+      "version": "4.0.8",
+      "source": "npm"
+    },
+    {
+      "name": "@commitlint/travis-cli",
+      "version": "21.3.0",
+      "source": "npm"
+    },
+    {
+      "name": "password-hash",
+      "version": "1.2.2",
+      "source": "npm"
+    },
+    {
+      "name": "sherif-windows-x64",
+      "version": "1.13.0",
+      "source": "npm"
+    },
+    {
+      "name": "simple-ascii-chart",
+      "version": "6.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "poof",
+      "version": "3.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "cli-testing-library",
+      "version": "4.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "bash-color",
+      "version": "0.0.4",
+      "source": "npm"
+    },
+    {
+      "name": "dingtalk-workspace-cli",
+      "version": "1.0.74",
+      "source": "npm"
+    },
+    {
+      "name": "@clerc/plugin-strict-flags",
+      "version": "1.3.1",
+      "source": "npm"
+    },
+    {
+      "name": "kylon-cli",
+      "version": "0.7.27",
+      "source": "npm"
+    },
+    {
+      "name": "@bunli/utils",
+      "version": "0.6.0",
+      "source": "npm"
+    },
+    {
+      "name": "cli-gh",
+      "version": "1.1.0",
+      "source": "npm"
+    },
+    {
+      "name": "prompt-promise",
+      "version": "1.0.3",
+      "source": "npm"
+    },
+    {
+      "name": "lat.md",
+      "version": "0.13.14",
+      "source": "npm"
+    },
+    {
+      "name": "@bunli/core",
+      "version": "0.9.1",
+      "source": "npm"
+    },
+    {
+      "name": "@dekit/cli",
+      "version": "0.12.1",
+      "source": "npm"
+    },
+    {
+      "name": "@telefonica/confluence-sync",
+      "version": "2.2.0",
+      "source": "npm"
+    },
+    {
+      "name": "codeowners-generator",
+      "version": "2.5.0",
+      "source": "npm"
+    },
+    {
+      "name": "typeorm-fixtures-cli",
+      "version": "4.1.0",
+      "source": "npm"
+    },
+    {
+      "name": "@shogo-ai/cli",
+      "version": "2.7.11",
+      "source": "npm"
+    },
+    {
+      "name": "@contentstack/cli-config",
+      "version": "2.0.3",
+      "source": "npm"
+    },
+    {
+      "name": "tree-cli",
+      "version": "0.6.7",
+      "source": "npm"
+    },
+    {
+      "name": "@zendesk/zcli",
+      "version": "2.5.0",
+      "source": "npm"
+    },
+    {
+      "name": "group-args",
+      "version": "0.1.0",
+      "source": "npm"
+    },
+    {
+      "name": "@sightmap/sightmap",
+      "version": "0.43.0",
+      "source": "npm"
+    },
+    {
+      "name": "@datocms/cli",
+      "version": "5.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "clang-format-node",
+      "version": "4.0.7",
+      "source": "npm"
+    },
+    {
+      "name": "@transifex/cli",
+      "version": "8.1.0",
+      "source": "npm"
+    },
+    {
+      "name": "dataforseo-mcp-server",
+      "version": "3.1.7",
+      "source": "npm"
+    },
+    {
+      "name": "@docmd/core",
+      "version": "0.11.2",
+      "source": "npm"
+    },
+    {
+      "name": "tui",
+      "version": "0.5.3",
+      "source": "npm"
+    },
+    {
+      "name": "attio",
+      "version": "1.1.15",
+      "source": "npm"
+    },
+    {
+      "name": "sherif-darwin-x64",
+      "version": "1.13.0",
+      "source": "npm"
+    },
+    {
+      "name": "@stdlib/cli",
+      "version": "0.4.1",
+      "source": "npm"
+    },
+    {
+      "name": "@jrichman/ink",
+      "version": "7.1.0",
+      "source": "npm"
+    },
+    {
+      "name": "@docmd/tui",
+      "version": "0.11.2",
+      "source": "npm"
+    },
+    {
+      "name": "@voltagent/cli",
+      "version": "0.1.21",
+      "source": "npm"
+    },
+    {
+      "name": "the-argv",
+      "version": "1.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "@capawesome/cli",
+      "version": "4.33.0",
+      "source": "npm"
+    },
+    {
+      "name": "@antelopejs/core",
+      "version": "1.27.2",
+      "source": "npm"
+    },
+    {
+      "name": "postmark-cli",
+      "version": "1.6.19",
+      "source": "npm"
+    },
+    {
+      "name": "@contentstack/cli-cm-clone",
+      "version": "2.0.3",
+      "source": "npm"
+    },
+    {
+      "name": "@contentstack/cli-cm-export-to-csv",
+      "version": "2.0.3",
+      "source": "npm"
+    },
+    {
+      "name": "firebase-tools-with-isolate",
+      "version": "15.40.0",
+      "source": "npm"
+    },
+    {
+      "name": "@contentstack/cli-cm-import-setup",
+      "version": "2.0.3",
+      "source": "npm"
+    },
+    {
+      "name": "@theholocron/kyber",
+      "version": "6.38.0",
+      "source": "npm"
+    },
+    {
+      "name": "fontello-cli",
+      "version": "0.6.2",
+      "source": "npm"
+    },
+    {
+      "name": "@lotics/cli",
+      "version": "0.325.236",
+      "source": "npm"
+    },
+    {
+      "name": "sherif-windows-arm64",
+      "version": "1.13.0",
+      "source": "npm"
+    },
+    {
+      "name": "@kjanat/actionlint",
+      "version": "1.17.1",
+      "source": "npm"
+    },
+    {
+      "name": "@xopcai/xopc",
+      "version": "0.1.0",
+      "source": "npm"
+    },
+    {
+      "name": "base-config-process",
+      "version": "0.1.9",
+      "source": "npm"
+    },
+    {
+      "name": "loki-mode",
+      "version": "13.148.0",
+      "source": "npm"
+    },
+    {
+      "name": "@dittowords/cli",
+      "version": "5.14.0",
+      "source": "npm"
+    },
+    {
+      "name": "@deepseek-harness-tui/dsh-tui",
+      "version": "0.22.2",
+      "source": "npm"
+    },
+    {
+      "name": "postgrator-cli",
+      "version": "10.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "@angular-builders/dev-server",
+      "version": "7.3.1",
+      "source": "npm"
+    },
+    {
+      "name": "gulp-spawn",
+      "version": "2.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "args-tokens",
+      "version": "2.1.1",
+      "source": "npm"
+    },
+    {
+      "name": "@salesforce/b2c-cli",
+      "version": "2.19.0",
+      "source": "npm"
+    },
+    {
+      "name": "create-mercato-app",
+      "version": "0.11.0",
+      "source": "npm"
+    },
+    {
+      "name": "module",
+      "version": "2.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "firecrawl-cli",
+      "version": "1.32.0",
+      "source": "npm"
+    },
+    {
+      "name": "@kitelev/exocortex-cli",
+      "version": "17.78.1",
+      "source": "npm"
+    },
+    {
+      "name": "@qoder-ai/qoder-agent-sdk",
+      "version": "1.0.63",
+      "source": "npm"
+    },
+    {
+      "name": "@contentstack/cli-bulk-operations",
+      "version": "2.1.2",
+      "source": "npm"
+    },
+    {
+      "name": "oh-my-codex",
+      "version": "0.35.1",
+      "source": "npm"
+    },
+    {
+      "name": "rust-just-linux-arm64",
+      "version": "1.60.0",
+      "source": "npm"
+    },
+    {
+      "name": "move-file-cli",
+      "version": "3.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "types-installer",
+      "version": "1.6.3",
+      "source": "npm"
+    },
+    {
+      "name": "make-dir-cli",
+      "version": "4.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "mrm",
+      "version": "4.1.22",
+      "source": "npm"
+    },
+    {
+      "name": "yargs-interactive",
+      "version": "3.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "zodline",
+      "version": "0.4.1",
+      "source": "npm"
+    },
+    {
+      "name": "@einride/csp-evaluator-cli",
+      "version": "1.0.1",
+      "source": "npm"
+    },
+    {
+      "name": "@politty/zod",
+      "version": "0.11.2",
+      "source": "npm"
+    },
+    {
+      "name": "@contentstack/cli-cm-seed",
+      "version": "2.0.3",
+      "source": "npm"
+    },
+    {
+      "name": "@emailens/cli",
+      "version": "0.14.15",
+      "source": "npm"
+    },
+    {
+      "name": "extension",
+      "version": "4.6.0",
+      "source": "npm"
+    },
+    {
+      "name": "@lcov-viewer/cli",
+      "version": "1.3.0",
+      "source": "npm"
+    },
+    {
+      "name": "nestia",
+      "version": "14.6.0",
+      "source": "npm"
+    },
+    {
+      "name": "console-log-colors",
+      "version": "0.5.0",
+      "source": "npm"
+    },
+    {
+      "name": "phone-cli",
+      "version": "0.7.6",
+      "source": "npm"
+    },
+    {
+      "name": "ts-migrate-mongoose",
+      "version": "5.5.1",
+      "source": "npm"
+    },
+    {
+      "name": "@ngockhoale/ukit",
+      "version": "5.3.3",
+      "source": "npm"
+    },
+    {
+      "name": "vibes-diy",
+      "version": "14.3.639",
+      "source": "npm"
+    },
+    {
+      "name": "@farmfe/cli",
+      "version": "2.0.0",
+      "source": "npm"
+    },
+    {
+      "name": "@caporal/core",
+      "version": "2.0.7",
+      "source": "npm"
+    },
+    {
+      "name": "sequelize-mig",
+      "version": "3.1.3",
+      "source": "npm"
+    }
+  ],
+  "jsr": [
+    {
+      "name": "@mary/7zip",
+      "spec": "jsr:@mary/7zip",
+      "version": "0.1.1",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@sondr3/a11y-color-contrast",
+      "spec": "jsr:@sondr3/a11y-color-contrast",
+      "version": "0.2.0",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@shogo82148/a1notation",
+      "spec": "jsr:@shogo82148/a1notation",
+      "version": "0.2.3",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@rullama/a2a",
+      "spec": "jsr:@rullama/a2a",
+      "version": "0.12.1",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@rtemis/a3",
+      "spec": "jsr:@rtemis/a3",
+      "version": "0.3.2",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@a4banana/a4b-shuffler",
+      "spec": "jsr:@a4banana/a4b-shuffler",
+      "version": "1.0.14",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@qnighy/absop",
+      "spec": "jsr:@qnighy/absop",
+      "version": "0.1.2",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@wildboar/acbio",
+      "spec": "jsr:@wildboar/acbio",
+      "version": "2.0.2",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@joyful/access",
+      "spec": "jsr:@joyful/access",
+      "version": "0.0.2",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@meshql/access",
+      "spec": "jsr:@meshql/access",
+      "version": "0.2.15",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@tillsanders/access-key-label-polyfill",
+      "spec": "jsr:@tillsanders/access-key-label-polyfill",
+      "version": "1.0.1",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@luca/acme",
+      "spec": "jsr:@luca/acme",
+      "version": "0.2.5",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@rabbit-company/acme",
+      "spec": "jsr:@rabbit-company/acme",
+      "version": "1.0.1",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@mcpc/acp-ai-provider",
+      "spec": "jsr:@mcpc/acp-ai-provider",
+      "version": "0.3.9",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@wildboar/acse",
+      "spec": "jsr:@wildboar/acse",
+      "version": "3.0.0",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@act/act",
+      "spec": "jsr:@act/act",
+      "version": "0.1.3",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@clickscript/actions",
+      "spec": "jsr:@clickscript/actions",
+      "version": "0.0.2",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@pietro/actions",
+      "spec": "jsr:@pietro/actions",
+      "version": "0.2.0",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@luxass/actions-kit",
+      "spec": "jsr:@luxass/actions-kit",
+      "version": "0.1.0",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@marianmeres/actor",
+      "spec": "jsr:@marianmeres/actor",
+      "version": "1.6.2",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@sovereignbase/actor-channel",
+      "spec": "jsr:@sovereignbase/actor-channel",
+      "version": "1.7.0",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@tijs/actor-typeahead",
+      "spec": "jsr:@tijs/actor-typeahead",
+      "version": "0.2.2",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@deno-plc/adapter-osc",
+      "spec": "jsr:@deno-plc/adapter-osc",
+      "version": "1.1.1",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@s20e/adapters",
+      "spec": "jsr:@s20e/adapters",
+      "version": "0.2.1",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@deno-plc/adapter-tcp",
+      "spec": "jsr:@deno-plc/adapter-tcp",
+      "version": "1.1.0",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@logtape/adaptor-bunyan",
+      "spec": "jsr:@logtape/adaptor-bunyan",
+      "version": "2.4.3",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@logtape/adaptor-log4js",
+      "spec": "jsr:@logtape/adaptor-log4js",
+      "version": "2.4.3",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@logtape/adaptor-pino",
+      "spec": "jsr:@logtape/adaptor-pino",
+      "version": "2.4.3",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@logtape/adaptor-winston",
+      "spec": "jsr:@logtape/adaptor-winston",
+      "version": "2.4.3",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@galhardoalex/add-agent-skills",
+      "spec": "jsr:@galhardoalex/add-agent-skills",
+      "version": "1.1.0",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@shoehorn-dev/addon-sdk",
+      "spec": "jsr:@shoehorn-dev/addon-sdk",
+      "version": "0.8.0-preview.2",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@netsi/address-component",
+      "spec": "jsr:@netsi/address-component",
+      "version": "1.0.3",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@agentforce/adk",
+      "spec": "jsr:@agentforce/adk",
+      "version": "0.12.1",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@adllang/adl-runtime",
+      "spec": "jsr:@adllang/adl-runtime",
+      "version": "0.1.2",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@conduit/admin",
+      "spec": "jsr:@conduit/admin",
+      "version": "3.2.5",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@tstack/admin",
+      "spec": "jsr:@tstack/admin",
+      "version": "2.2.1",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@zanix/admin",
+      "spec": "jsr:@zanix/admin",
+      "version": "2.5.0",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@exdbots/admin-panel",
+      "spec": "jsr:@exdbots/admin-panel",
+      "version": "0.3.1",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@exdbots/ads",
+      "spec": "jsr:@exdbots/ads",
+      "version": "0.6.0",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@exdbots/ads-sdk",
+      "spec": "jsr:@exdbots/ads-sdk",
+      "version": "0.1.0",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@gimme/adt",
+      "spec": "jsr:@gimme/adt",
+      "version": "0.0.5",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@korkje/adt",
+      "spec": "jsr:@korkje/adt",
+      "version": "0.7.0",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@adtp/adtp",
+      "spec": "jsr:@adtp/adtp",
+      "version": "1.0.1",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@mikehw/advent-of-code",
+      "spec": "jsr:@mikehw/advent-of-code",
+      "version": "0.1.9",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@mmastrac/adventure",
+      "spec": "jsr:@mmastrac/adventure",
+      "version": "0.1.5",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@tls/aead",
+      "spec": "jsr:@tls/aead",
+      "version": "0.0.3",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@mogeko/aes-gcm",
+      "spec": "jsr:@mogeko/aes-gcm",
+      "version": "0.1.1",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@tundraconnect/affonso",
+      "spec": "jsr:@tundraconnect/affonso",
+      "version": "0.1.1",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@spawn/age",
+      "spec": "jsr:@spawn/age",
+      "version": "0.0.1",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@tarasglek/age-armored-decrypt",
+      "spec": "jsr:@tarasglek/age-armored-decrypt",
+      "version": "1.0.7",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@age/age-encryption",
+      "spec": "jsr:@age/age-encryption",
+      "version": "0.4.0",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@rullama/agent",
+      "spec": "jsr:@rullama/agent",
+      "version": "0.12.1",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@kanchingyg/agent-cassette",
+      "spec": "jsr:@kanchingyg/agent-cassette",
+      "version": "0.1.1",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@rjocoleman/agent-feeds",
+      "spec": "jsr:@rjocoleman/agent-feeds",
+      "version": "0.1.2",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@rjocoleman/agent-mail",
+      "spec": "jsr:@rjocoleman/agent-mail",
+      "version": "0.1.1",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@ktamas77/agentop",
+      "spec": "jsr:@ktamas77/agentop",
+      "version": "0.5.8",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@e8g/agent-perms",
+      "spec": "jsr:@e8g/agent-perms",
+      "version": "0.4.0",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@chances/agents",
+      "spec": "jsr:@chances/agents",
+      "version": "0.3.2",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@theoremai/agents",
+      "spec": "jsr:@theoremai/agents",
+      "version": "2.0.1",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@theoremjs/agents",
+      "spec": "jsr:@theoremjs/agents",
+      "version": "0.3.6",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@brickstechnology/agent-sandbox-typescript-sdk",
+      "spec": "jsr:@brickstechnology/agent-sandbox-typescript-sdk",
+      "version": "0.0.2",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@e8g/agents-md",
+      "spec": "jsr:@e8g/agents-md",
+      "version": "0.2.0",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@nextpay-ai/agent-translation",
+      "spec": "jsr:@nextpay-ai/agent-translation",
+      "version": "0.1.5",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@fartlabs/agx",
+      "spec": "jsr:@fartlabs/agx",
+      "version": "0.0.1",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@esroyo/ahp-cli",
+      "spec": "jsr:@esroyo/ahp-cli",
+      "version": "0.1.2",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@esroyo/ahp-lib",
+      "spec": "jsr:@esroyo/ahp-lib",
+      "version": "0.1.2",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@huuma/ai",
+      "spec": "jsr:@huuma/ai",
+      "version": "0.9.0",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@netscript/ai",
+      "spec": "jsr:@netscript/ai",
+      "version": "0.0.12",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@preact-icons/ai",
+      "spec": "jsr:@preact-icons/ai",
+      "version": "1.0.13",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@zuke/ai",
+      "spec": "jsr:@zuke/ai",
+      "version": "2.19.1",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@kodular/aia-kit",
+      "spec": "jsr:@kodular/aia-kit",
+      "version": "1.1.2",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@rick/aichaku",
+      "spec": "jsr:@rick/aichaku",
+      "version": "0.48.2",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@stanguc/ai-clef",
+      "spec": "jsr:@stanguc/ai-clef",
+      "version": "0.1.0",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@ns/ai-fallback",
+      "spec": "jsr:@ns/ai-fallback",
+      "version": "0.2.0",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@isaced/ai-router",
+      "spec": "jsr:@isaced/ai-router",
+      "version": "1.0.2",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@munimh/airspool",
+      "spec": "jsr:@munimh/airspool",
+      "version": "0.1.2",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@palladio/ai-sdk",
+      "spec": "jsr:@palladio/ai-sdk",
+      "version": "0.2.0",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@aisensei/aisensei",
+      "spec": "jsr:@aisensei/aisensei",
+      "version": "1.0.1",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@ns/ai-to-openai-hono",
+      "spec": "jsr:@ns/ai-to-openai-hono",
+      "version": "0.1.2",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@hono/ajv-validator",
+      "spec": "jsr:@hono/ajv-validator",
+      "version": "0.0.3",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@altq/akarisub",
+      "spec": "jsr:@altq/akarisub",
+      "version": "2.0.2",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@tichopad/alacritty-theme-switch",
+      "spec": "jsr:@tichopad/alacritty-theme-switch",
+      "version": "3.1.0",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@iv/alea",
+      "spec": "jsr:@iv/alea",
+      "version": "1.1.0",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@git-stunts/alfred",
+      "spec": "jsr:@git-stunts/alfred",
+      "version": "0.10.4",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@git-stunts/alfred-live",
+      "spec": "jsr:@git-stunts/alfred-live",
+      "version": "0.10.4",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@ca-ts/algo",
+      "spec": "jsr:@ca-ts/algo",
+      "version": "0.14.1",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@tundraconnect/algolia",
+      "spec": "jsr:@tundraconnect/algolia",
+      "version": "0.2.1",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@xtool/algorithm",
+      "spec": "jsr:@xtool/algorithm",
+      "version": "0.1.0",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@kwj/algorithm-x",
+      "spec": "jsr:@kwj/algorithm-x",
+      "version": "0.3.3",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@moishy/algsets",
+      "spec": "jsr:@moishy/algsets",
+      "version": "1.2.0",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@yaks/alias",
+      "spec": "jsr:@yaks/alias",
+      "version": "0.2.43",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@zsqk/aliyun-sdk",
+      "spec": "jsr:@zsqk/aliyun-sdk",
+      "version": "0.1.4",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@observable/all",
+      "spec": "jsr:@observable/all",
+      "version": "0.22.0",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@isfopo/allflow",
+      "spec": "jsr:@isfopo/allflow",
+      "version": "0.11.0",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@cosmon/allpm",
+      "spec": "jsr:@cosmon/allpm",
+      "version": "1.1.4",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@albedosehen/alpaca-markets-client",
+      "spec": "jsr:@albedosehen/alpaca-markets-client",
+      "version": "0.1.2",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@dx/alpine-server",
+      "spec": "jsr:@dx/alpine-server",
+      "version": "0.3.2",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@happytoolin/alur",
+      "spec": "jsr:@happytoolin/alur",
+      "version": "0.0.7",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@tundralibs/ambient",
+      "spec": "jsr:@tundralibs/ambient",
+      "version": "0.2.9",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@sabilmurti/amneshia",
+      "spec": "jsr:@sabilmurti/amneshia",
+      "version": "3.3.0",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@denorid/amqp",
+      "spec": "jsr:@denorid/amqp",
+      "version": "1.0.0-beta7",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@fedify/amqp",
+      "spec": "jsr:@fedify/amqp",
+      "version": "2.4.7",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@nashaddams/amqp",
+      "spec": "jsr:@nashaddams/amqp",
+      "version": "1.1.1",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@jobin/amruth",
+      "spec": "jsr:@jobin/amruth",
+      "version": "1.0.14",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@anabranch/anabranch",
+      "spec": "jsr:@anabranch/anabranch",
+      "version": "0.11.0",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@capture/analytics",
+      "spec": "jsr:@capture/analytics",
+      "version": "0.3.1",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@logix/analyzers",
+      "spec": "jsr:@logix/analyzers",
+      "version": "0.0.4",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@jd1378/anamnesql",
+      "spec": "jsr:@jd1378/anamnesql",
+      "version": "0.1.8",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@bounded-systems/anchored-chain",
+      "spec": "jsr:@bounded-systems/anchored-chain",
+      "version": "0.2.2",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@bounded-systems/anchored-chain-sqlite",
+      "spec": "jsr:@bounded-systems/anchored-chain-sqlite",
+      "version": "0.2.2",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@mosphere/anemia",
+      "spec": "jsr:@mosphere/anemia",
+      "version": "0.1.2",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@phughesmcr/anglicana",
+      "spec": "jsr:@phughesmcr/anglicana",
+      "version": "0.1.1",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@taisan11/angou",
+      "spec": "jsr:@taisan11/angou",
+      "version": "0.1.2",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@li0ard/angstrem3",
+      "spec": "jsr:@li0ard/angstrem3",
+      "version": "0.3.0",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@nahara/animation",
+      "spec": "jsr:@nahara/animation",
+      "version": "1.0.0",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@bearz/ansi",
+      "spec": "jsr:@bearz/ansi",
+      "version": "0.1.0",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@braebo/ansi",
+      "spec": "jsr:@braebo/ansi",
+      "version": "0.2.0",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@cliffy/ansi",
+      "spec": "jsr:@cliffy/ansi",
+      "version": "1.3.1",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@frostyeti/ansi",
+      "spec": "jsr:@frostyeti/ansi",
+      "version": "0.0.0-alpha.0.1.0",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@gnome/ansi",
+      "spec": "jsr:@gnome/ansi",
+      "version": "0.2.0",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@sauber/ansi-draw",
+      "spec": "jsr:@sauber/ansi-draw",
+      "version": "0.1.6",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@kjanat/ansispeck",
+      "spec": "jsr:@kjanat/ansispeck",
+      "version": "0.4.3",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@wildboar/ansi-x9-42",
+      "spec": "jsr:@wildboar/ansi-x9-42",
+      "version": "2.0.3",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@wildboar/ansi-x9-62",
+      "spec": "jsr:@wildboar/ansi-x9-62",
+      "version": "2.0.2",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@akuad/antenna",
+      "spec": "jsr:@akuad/antenna",
+      "version": "2.3.1",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@yaks/anthropic",
+      "spec": "jsr:@yaks/anthropic",
+      "version": "0.2.43",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@dannyphan190/anti-rea",
+      "spec": "jsr:@dannyphan190/anti-rea",
+      "version": "3.7.0",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@deno-forge/anvil",
+      "spec": "jsr:@deno-forge/anvil",
+      "version": "0.1.6",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@typed-sigterm/any",
+      "spec": "jsr:@typed-sigterm/any",
+      "version": "1.0.1",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@kirilinsky/anymany",
+      "spec": "jsr:@kirilinsky/anymany",
+      "version": "1.0.1",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@d8b/anysay",
+      "spec": "jsr:@d8b/anysay",
+      "version": "0.2.0",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@kirilinsky/anywhen",
+      "spec": "jsr:@kirilinsky/anywhen",
+      "version": "1.0.4",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@asantos/aoc",
+      "spec": "jsr:@asantos/aoc",
+      "version": "0.0.2",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@xja77/ap2-lib",
+      "spec": "jsr:@xja77/ap2-lib",
+      "version": "1.3.3",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@moishy/apb",
+      "spec": "jsr:@moishy/apb",
+      "version": "2.0.2",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@ca-ts/apgcode",
+      "spec": "jsr:@ca-ts/apgcode",
+      "version": "0.4.1",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@elycart/api",
+      "spec": "jsr:@elycart/api",
+      "version": "0.0.1",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@meowpanel/api",
+      "spec": "jsr:@meowpanel/api",
+      "version": "0.25.0",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@piecemotooccasion/api",
+      "spec": "jsr:@piecemotooccasion/api",
+      "version": "1.0.0",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@safelyx/api",
+      "spec": "jsr:@safelyx/api",
+      "version": "0.1.0",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@targetd/api",
+      "spec": "jsr:@targetd/api",
+      "version": "10.1.0",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@trakt/api",
+      "spec": "jsr:@trakt/api",
+      "version": "0.13.0",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@01edu/api-client",
+      "spec": "jsr:@01edu/api-client",
+      "version": "0.2.6",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@napsdotsh/api-clients",
+      "spec": "jsr:@napsdotsh/api-clients",
+      "version": "0.1.4",
+      "score": 100,
+      "source": "jsr"
+    },
+    {
+      "name": "@aoc/2024",
+      "spec": "jsr:@aoc/2024",
+      "version": "1.11.0",
+      "score": 94,
+      "source": "jsr"
+    },
+    {
+      "name": "@glowcap/abi",
+      "spec": "jsr:@glowcap/abi",
+      "version": "0.1.9",
+      "score": 94,
+      "source": "jsr"
+    },
+    {
+      "name": "@ndh/accumulator",
+      "spec": "jsr:@ndh/accumulator",
+      "version": "1.0.2",
+      "score": 94,
+      "source": "jsr"
+    },
+    {
+      "name": "@okikio/activity",
+      "spec": "jsr:@okikio/activity",
+      "version": "0.1.4",
+      "score": 94,
+      "source": "jsr"
+    },
+    {
+      "name": "@yutro/adblock-detector",
+      "spec": "jsr:@yutro/adblock-detector",
+      "version": "2.1.0",
+      "score": 94,
+      "source": "jsr"
+    },
+    {
+      "name": "@dexlens/addressbook",
+      "spec": "jsr:@dexlens/addressbook",
+      "version": "0.0.3",
+      "score": 94,
+      "source": "jsr"
+    },
+    {
+      "name": "@hugoalh/adler32",
+      "spec": "jsr:@hugoalh/adler32",
+      "version": "0.8.1",
+      "score": 94,
+      "source": "jsr"
+    },
+    {
+      "name": "@sirolli/adodb",
+      "spec": "jsr:@sirolli/adodb",
+      "version": "1.0.2",
+      "score": 94,
+      "source": "jsr"
+    },
+    {
+      "name": "@advect/advect",
+      "spec": "jsr:@advect/advect",
+      "version": "0.1.6",
+      "score": 94,
+      "source": "jsr"
+    },
+    {
+      "name": "@dep/aes",
+      "spec": "jsr:@dep/aes",
+      "version": "1.0.0",
+      "score": 94,
+      "source": "jsr"
+    },
+    {
+      "name": "@crypto/aes-gcm",
+      "spec": "jsr:@crypto/aes-gcm",
+      "version": "1.0.0",
+      "score": 94,
+      "source": "jsr"
+    },
+    {
+      "name": "@yrrrrrf/aether",
+      "spec": "jsr:@yrrrrrf/aether",
+      "version": "0.2.0",
+      "score": 94,
+      "source": "jsr"
+    },
+    {
+      "name": "@char/aftercare",
+      "spec": "jsr:@char/aftercare",
+      "version": "0.7.0",
+      "score": 94,
+      "source": "jsr"
+    },
+    {
+      "name": "@darkhorseprojects/agent-connector",
+      "spec": "jsr:@darkhorseprojects/agent-connector",
+      "version": "0.1.5",
+      "score": 94,
+      "source": "jsr"
+    },
+    {
+      "name": "@ag0/agent-info",
+      "spec": "jsr:@ag0/agent-info",
+      "version": "0.1.0",
+      "score": 94,
+      "source": "jsr"
+    },
+    {
+      "name": "@cosmo/ai",
+      "spec": "jsr:@cosmo/ai",
+      "version": "0.2.3",
+      "score": 94,
+      "source": "jsr"
+    },
+    {
+      "name": "@gin-quin/ai-client",
+      "spec": "jsr:@gin-quin/ai-client",
+      "version": "1.0.4",
+      "score": 94,
+      "source": "jsr"
+    },
+    {
+      "name": "@imatic/ai-kit-tools",
+      "spec": "jsr:@imatic/ai-kit-tools",
+      "version": "0.6.0",
+      "score": 94,
+      "source": "jsr"
+    },
+    {
+      "name": "@riagentic/aio",
+      "spec": "jsr:@riagentic/aio",
+      "version": "1.0.0-alpha24",
+      "score": 94,
+      "source": "jsr"
+    },
+    {
+      "name": "@synapsekit/ai-provider",
+      "spec": "jsr:@synapsekit/ai-provider",
+      "version": "0.1.0",
+      "score": 94,
+      "source": "jsr"
+    },
+    {
+      "name": "@synapsekit/ai-provider-anthropic",
+      "spec": "jsr:@synapsekit/ai-provider-anthropic",
+      "version": "0.1.0",
+      "score": 94,
+      "source": "jsr"
+    },
+    {
+      "name": "@synapsekit/ai-provider-gemini",
+      "spec": "jsr:@synapsekit/ai-provider-gemini",
+      "version": "0.1.0",
+      "score": 94,
+      "source": "jsr"
+    },
+    {
+      "name": "@synapsekit/ai-provider-openai",
+      "spec": "jsr:@synapsekit/ai-provider-openai",
+      "version": "0.1.0",
+      "score": 94,
+      "source": "jsr"
+    },
+    {
+      "name": "@mugi-uno/airules",
+      "spec": "jsr:@mugi-uno/airules",
+      "version": "0.1.2",
+      "score": 94,
+      "source": "jsr"
+    },
+    {
+      "name": "@decorators/alias",
+      "spec": "jsr:@decorators/alias",
+      "version": "0.1.2",
+      "score": 94,
+      "source": "jsr"
+    },
+    {
+      "name": "@morish000/alpinejs-form-validate-plugin",
+      "spec": "jsr:@morish000/alpinejs-form-validate-plugin",
+      "version": "0.1.4",
+      "score": 94,
+      "source": "jsr"
+    },
+    {
+      "name": "@privatus-analytics/analytics",
+      "spec": "jsr:@privatus-analytics/analytics",
+      "version": "1.0.1",
+      "score": 94,
+      "source": "jsr"
+    },
+    {
+      "name": "@hiisi/ante",
+      "spec": "jsr:@hiisi/ante",
+      "version": "0.2.2",
+      "score": 94,
+      "source": "jsr"
+    },
+    {
+      "name": "@01edu/api",
+      "spec": "jsr:@01edu/api",
+      "version": "0.2.11",
+      "score": 94,
+      "source": "jsr"
+    },
+    {
+      "name": "@k3/api",
+      "spec": "jsr:@k3/api",
+      "version": "0.0.16",
+      "score": 94,
+      "source": "jsr"
+    },
+    {
+      "name": "@yaks/api",
+      "spec": "jsr:@yaks/api",
+      "version": "0.2.43",
+      "score": 94,
+      "source": "jsr"
+    },
+    {
+      "name": "@0xmax42/api-blueprint",
+      "spec": "jsr:@0xmax42/api-blueprint",
+      "version": "0.1.5",
+      "score": 94,
+      "source": "jsr"
+    },
+    {
+      "name": "@solid-primitives/a11y",
+      "spec": "jsr:@solid-primitives/a11y",
+      "version": "1.0.1",
+      "score": 88,
+      "source": "jsr"
+    },
+    {
+      "name": "@meshql/access-cache",
+      "spec": "jsr:@meshql/access-cache",
+      "version": "0.2.8",
+      "score": 88,
+      "source": "jsr"
+    },
+    {
+      "name": "@meddleware/access-gate-gateway-client",
+      "spec": "jsr:@meddleware/access-gate-gateway-client",
+      "version": "0.0.28",
+      "score": 88,
+      "source": "jsr"
+    },
+    {
+      "name": "@xtool/access-token",
+      "spec": "jsr:@xtool/access-token",
+      "version": "0.1.0",
+      "score": 88,
+      "source": "jsr"
+    },
+    {
+      "name": "@babla/ace",
+      "spec": "jsr:@babla/ace",
+      "version": "0.0.2",
+      "score": 88,
+      "source": "jsr"
+    },
+    {
+      "name": "@kehto/acl",
+      "spec": "jsr:@kehto/acl",
+      "version": "0.20.8",
+      "score": 88,
+      "source": "jsr"
+    },
+    {
+      "name": "@fishballpkg/acme",
+      "spec": "jsr:@fishballpkg/acme",
+      "version": "0.18.0",
+      "score": 88,
+      "source": "jsr"
+    },
+    {
+      "name": "@zypher/acp",
+      "spec": "jsr:@zypher/acp",
+      "version": "0.3.0",
+      "score": 88,
+      "source": "jsr"
+    },
+    {
+      "name": "@hafbit/acp-agent-host",
+      "spec": "jsr:@hafbit/acp-agent-host",
+      "version": "0.2.3",
+      "score": 88,
+      "source": "jsr"
+    },
+    {
+      "name": "@molt/action",
+      "spec": "jsr:@molt/action",
+      "version": "1.0.3",
+      "score": 88,
+      "source": "jsr"
+    },
+    {
+      "name": "@suzuki-shunsuke/actions-aws-oidc",
+      "spec": "jsr:@suzuki-shunsuke/actions-aws-oidc",
+      "version": "0.2.0",
+      "score": 88,
+      "source": "jsr"
+    },
+    {
+      "name": "@solid-primitives/active-element",
+      "spec": "jsr:@solid-primitives/active-element",
+      "version": "3.0.2",
+      "score": 88,
+      "source": "jsr"
+    },
+    {
+      "name": "@thai/address-utils",
+      "spec": "jsr:@thai/address-utils",
+      "version": "0.2.0",
+      "score": 88,
+      "source": "jsr"
+    },
+    {
+      "name": "@goodgosh/ad-margin",
+      "spec": "jsr:@goodgosh/ad-margin",
+      "version": "0.1.0",
+      "score": 88,
+      "source": "jsr"
+    },
+    {
+      "name": "@luism/adt-ts",
+      "spec": "jsr:@luism/adt-ts",
+      "version": "0.1.5",
+      "score": 88,
+      "source": "jsr"
+    },
+    {
+      "name": "@npupko/agency-mcp-server",
+      "spec": "jsr:@npupko/agency-mcp-server",
+      "version": "0.3.1",
+      "score": 88,
+      "source": "jsr"
+    },
+    {
+      "name": "@qcksys/agent-cli",
+      "spec": "jsr:@qcksys/agent-cli",
+      "version": "0.10.0",
+      "score": 88,
+      "source": "jsr"
+    },
+    {
+      "name": "@agent-qofeno/agentx-cli",
+      "spec": "jsr:@agent-qofeno/agentx-cli",
+      "version": "2.1.0",
+      "score": 88,
+      "source": "jsr"
+    },
+    {
+      "name": "@productdevbook/ahize",
+      "spec": "jsr:@productdevbook/ahize",
+      "version": "0.2.1",
+      "score": 88,
+      "source": "jsr"
+    },
+    {
+      "name": "@aigifmaker/aigifmaker",
+      "spec": "jsr:@aigifmaker/aigifmaker",
+      "version": "0.1.1",
+      "score": 88,
+      "source": "jsr"
+    },
+    {
+      "name": "@interfaze-ai/ai-sdk",
+      "spec": "jsr:@interfaze-ai/ai-sdk",
+      "version": "1.0.5",
+      "score": 88,
+      "source": "jsr"
+    },
+    {
+      "name": "@hongminhee/aitertools",
+      "spec": "jsr:@hongminhee/aitertools",
+      "version": "0.6.0",
+      "score": 88,
+      "source": "jsr"
+    },
+    {
+      "name": "@eser/ajan",
+      "spec": "jsr:@eser/ajan",
+      "version": "4.1.56",
+      "score": 88,
+      "source": "jsr"
+    },
+    {
+      "name": "@eserstack/ajan",
+      "spec": "jsr:@eserstack/ajan",
+      "version": "4.5.2",
+      "score": 88,
+      "source": "jsr"
+    },
+    {
+      "name": "@tuyuji/akojs",
+      "spec": "jsr:@tuyuji/akojs",
+      "version": "0.2.3",
+      "score": 88,
+      "source": "jsr"
+    },
+    {
+      "name": "@leavestylecode/alipay-sdk-deno",
+      "spec": "jsr:@leavestylecode/alipay-sdk-deno",
+      "version": "0.1.0",
+      "score": 88,
+      "source": "jsr"
+    },
+    {
+      "name": "@langpavel/amqp",
+      "spec": "jsr:@langpavel/amqp",
+      "version": "1.1.1",
+      "score": 88,
+      "source": "jsr"
+    },
+    {
+      "name": "@webkrnl/analytics",
+      "spec": "jsr:@webkrnl/analytics",
+      "version": "0.1.0-rc.2",
+      "score": 88,
+      "source": "jsr"
+    },
+    {
+      "name": "@antigro-sdk/antigro-sdk",
+      "spec": "jsr:@antigro-sdk/antigro-sdk",
+      "version": "0.1.0",
+      "score": 88,
+      "source": "jsr"
+    },
+    {
+      "name": "@dexlens/api",
+      "spec": "jsr:@dexlens/api",
+      "version": "0.0.1",
+      "score": 88,
+      "source": "jsr"
+    },
+    {
+      "name": "@unkey/api",
+      "spec": "jsr:@unkey/api",
+      "version": "2.0.6",
+      "score": 88,
+      "source": "jsr"
+    },
+    {
+      "name": "@valkyr/api",
+      "spec": "jsr:@valkyr/api",
+      "version": "1.5.1",
+      "score": 88,
+      "source": "jsr"
+    },
+    {
+      "name": "@tangerie/1password",
+      "spec": "jsr:@tangerie/1password",
+      "version": "1.2.1",
+      "score": 82,
+      "source": "jsr"
+    },
+    {
+      "name": "@zigginator/360-photo",
+      "spec": "jsr:@zigginator/360-photo",
+      "version": "1.0.6",
+      "score": 82,
+      "source": "jsr"
+    },
+    {
+      "name": "@brainwires/a2a",
+      "spec": "jsr:@brainwires/a2a",
+      "version": "0.11.0",
+      "score": 82,
+      "source": "jsr"
+    },
+    {
+      "name": "@ambrus-toth/abi-explorer-share-link",
+      "spec": "jsr:@ambrus-toth/abi-explorer-share-link",
+      "version": "0.1.1",
+      "score": 82,
+      "source": "jsr"
+    },
+    {
+      "name": "@meddleware/access-gate-client",
+      "spec": "jsr:@meddleware/access-gate-client",
+      "version": "0.0.20",
+      "score": 82,
+      "source": "jsr"
+    },
+    {
+      "name": "@licensedbets-open/accumulator-reality-check",
+      "spec": "jsr:@licensedbets-open/accumulator-reality-check",
+      "version": "1.0.0",
+      "score": 82,
+      "source": "jsr"
+    },
+    {
+      "name": "@deco/actors",
+      "spec": "jsr:@deco/actors",
+      "version": "0.35.1",
+      "score": 82,
+      "source": "jsr"
+    },
+    {
+      "name": "@mina-js/adapter",
+      "spec": "jsr:@mina-js/adapter",
+      "version": "0.0.1",
+      "score": 82,
+      "source": "jsr"
+    },
+    {
+      "name": "@lessjs/adapter-lit",
+      "spec": "jsr:@lessjs/adapter-lit",
+      "version": "0.30.0",
+      "score": 82,
+      "source": "jsr"
+    },
+    {
+      "name": "@marvinh/add",
+      "spec": "jsr:@marvinh/add",
+      "version": "1.0.3",
+      "score": 82,
+      "source": "jsr"
+    },
+    {
+      "name": "@ravvi/ad-formats",
+      "spec": "jsr:@ravvi/ad-formats",
+      "version": "0.2.0",
+      "score": 82,
+      "source": "jsr"
+    },
+    {
+      "name": "@alexi/admin",
+      "spec": "jsr:@alexi/admin",
+      "version": "0.53.6",
+      "score": 82,
+      "source": "jsr"
+    },
+    {
+      "name": "@looped/af",
+      "spec": "jsr:@looped/af",
+      "version": "0.12.0",
+      "score": 82,
+      "source": "jsr"
+    },
+    {
+      "name": "@hyperpolymath/affinescript",
+      "spec": "jsr:@hyperpolymath/affinescript",
+      "version": "0.1.2",
+      "score": 82,
+      "source": "jsr"
+    },
+    {
+      "name": "@brainwires/agent",
+      "spec": "jsr:@brainwires/agent",
+      "version": "0.11.0",
+      "score": 82,
+      "source": "jsr"
+    },
+    {
+      "name": "@ninjabuilder/agent-brief",
+      "spec": "jsr:@ninjabuilder/agent-brief",
+      "version": "0.1.0",
+      "score": 82,
+      "source": "jsr"
+    },
+    {
+      "name": "@brij-coda/agent-kit",
+      "spec": "jsr:@brij-coda/agent-kit",
+      "version": "0.1.0",
+      "score": 82,
+      "source": "jsr"
+    },
+    {
+      "name": "@alphaxiv/agents",
+      "spec": "jsr:@alphaxiv/agents",
+      "version": "0.7.14",
+      "score": 82,
+      "source": "jsr"
+    },
+    {
+      "name": "@brainwires/agents",
+      "spec": "jsr:@brainwires/agents",
+      "version": "0.10.1",
+      "score": 82,
+      "source": "jsr"
+    },
+    {
+      "name": "@zsl2006819/agenttrace-sdk",
+      "spec": "jsr:@zsl2006819/agenttrace-sdk",
+      "version": "0.1.1",
+      "score": 82,
+      "source": "jsr"
+    },
+    {
+      "name": "@hazelnut/ai",
+      "spec": "jsr:@hazelnut/ai",
+      "version": "0.92.0",
+      "score": 82,
+      "source": "jsr"
+    },
+    {
+      "name": "@vertex-motion-labs/aibbs",
+      "spec": "jsr:@vertex-motion-labs/aibbs",
+      "version": "0.0.2",
+      "score": 82,
+      "source": "jsr"
+    },
+    {
+      "name": "@ignitemarketing/ai-fallback",
+      "spec": "jsr:@ignitemarketing/ai-fallback",
+      "version": "0.10.2",
+      "score": 82,
+      "source": "jsr"
+    },
+    {
+      "name": "@korchasa/ai-ide-cli",
+      "spec": "jsr:@korchasa/ai-ide-cli",
+      "version": "3.0.4",
+      "score": 82,
+      "source": "jsr"
+    },
+    {
+      "name": "@korchasa/ai-skel-ts",
+      "spec": "jsr:@korchasa/ai-skel-ts",
+      "version": "0.8.10",
+      "score": 82,
+      "source": "jsr"
+    },
+    {
+      "name": "@kinngyo/aliyun-oss-uploader",
+      "spec": "jsr:@kinngyo/aliyun-oss-uploader",
+      "version": "0.0.4",
+      "score": 82,
+      "source": "jsr"
+    },
+    {
+      "name": "@gmvjs/all",
+      "spec": "jsr:@gmvjs/all",
+      "version": "0.1.12",
+      "score": 82,
+      "source": "jsr"
+    },
+    {
+      "name": "@mozey/alpine-validation",
+      "spec": "jsr:@mozey/alpine-validation",
+      "version": "0.1.0",
+      "score": 82,
+      "source": "jsr"
+    },
+    {
+      "name": "@ukstv/ampulla",
+      "spec": "jsr:@ukstv/ampulla",
+      "version": "0.0.3",
+      "score": 82,
+      "source": "jsr"
+    },
+    {
+      "name": "@quantumva23/analytics-sdk",
+      "spec": "jsr:@quantumva23/analytics-sdk",
+      "version": "0.1.1",
+      "score": 82,
+      "source": "jsr"
+    },
+    {
+      "name": "@solid-primitives/animation",
+      "spec": "jsr:@solid-primitives/animation",
+      "version": "1.0.2",
+      "score": 82,
+      "source": "jsr"
+    },
+    {
+      "name": "@bearmetal/anodized",
+      "spec": "jsr:@bearmetal/anodized",
+      "version": "0.2.1",
+      "score": 82,
+      "source": "jsr"
+    },
+    {
+      "name": "@lambdalisue/ansi-escape-code",
+      "spec": "jsr:@lambdalisue/ansi-escape-code",
+      "version": "1.0.4",
+      "score": 82,
+      "source": "jsr"
+    },
+    {
+      "name": "@riddlelist/answer-contracts",
+      "spec": "jsr:@riddlelist/answer-contracts",
+      "version": "0.1.0",
+      "score": 82,
+      "source": "jsr"
+    },
+    {
+      "name": "@kirilinsky/anyamount",
+      "spec": "jsr:@kirilinsky/anyamount",
+      "version": "1.1.0",
+      "score": 82,
+      "source": "jsr"
+    },
+    {
+      "name": "@kirilinsky/anyaround",
+      "spec": "jsr:@kirilinsky/anyaround",
+      "version": "1.0.0",
+      "score": 82,
+      "source": "jsr"
+    },
+    {
+      "name": "@lucaengelhard/ao3-toolkit",
+      "spec": "jsr:@lucaengelhard/ao3-toolkit",
+      "version": "2.1.8",
+      "score": 82,
+      "source": "jsr"
+    },
+    {
+      "name": "@authaas/api",
+      "spec": "jsr:@authaas/api",
+      "version": "0.9.1",
+      "score": 82,
+      "source": "jsr"
+    },
+    {
+      "name": "@kure/api",
+      "spec": "jsr:@kure/api",
+      "version": "1.30.0-beta.2",
+      "score": 82,
+      "source": "jsr"
+    },
+    {
+      "name": "@0lib/0lib",
+      "spec": "jsr:@0lib/0lib",
+      "version": "0.0.0",
+      "score": 76,
+      "source": "jsr"
+    },
+    {
+      "name": "@dao/aa-cli",
+      "spec": "jsr:@dao/aa-cli",
+      "version": "0.1.0",
+      "score": 76,
+      "source": "jsr"
+    },
+    {
+      "name": "@pascal/about",
+      "spec": "jsr:@pascal/about",
+      "version": "0.0.1",
+      "score": 76,
+      "source": "jsr"
+    },
+    {
+      "name": "@vanillaes/absurdum",
+      "spec": "jsr:@vanillaes/absurdum",
+      "version": "3.1.5",
+      "score": 76,
+      "source": "jsr"
+    },
+    {
+      "name": "@izelnakri/actorboy",
+      "spec": "jsr:@izelnakri/actorboy",
+      "version": "0.1.0",
+      "score": 76,
+      "source": "jsr"
+    },
+    {
+      "name": "@megakuul/adapter-battleshiper",
+      "spec": "jsr:@megakuul/adapter-battleshiper",
+      "version": "0.5.8",
+      "score": 76,
+      "source": "jsr"
+    },
+    {
+      "name": "@lessjs/adapter-vanilla",
+      "spec": "jsr:@lessjs/adapter-vanilla",
+      "version": "0.30.0",
+      "score": 76,
+      "source": "jsr"
+    },
+    {
+      "name": "@openelement/adapter-vanilla",
+      "spec": "jsr:@openelement/adapter-vanilla",
+      "version": "0.39.0",
+      "score": 76,
+      "source": "jsr"
+    },
+    {
+      "name": "@leex/add",
+      "spec": "jsr:@leex/add",
+      "version": "0.0.0",
+      "score": 76,
+      "source": "jsr"
+    },
+    {
+      "name": "@cmfx/admin",
+      "spec": "jsr:@cmfx/admin",
+      "version": "0.8.19",
+      "score": 76,
+      "source": "jsr"
+    },
+    {
+      "name": "@contrast/agent",
+      "spec": "jsr:@contrast/agent",
+      "version": "0.1.0",
+      "score": 76,
+      "source": "jsr"
+    },
+    {
+      "name": "@tikoly/agent",
+      "spec": "jsr:@tikoly/agent",
+      "version": "0.11.0",
+      "score": 76,
+      "source": "jsr"
+    },
+    {
+      "name": "@palladio/agent-collections",
+      "spec": "jsr:@palladio/agent-collections",
+      "version": "0.2.1",
+      "score": 76,
+      "source": "jsr"
+    },
+    {
+      "name": "@grind-t/agents-as-cli",
+      "spec": "jsr:@grind-t/agents-as-cli",
+      "version": "0.1.0",
+      "score": 76,
+      "source": "jsr"
+    },
+    {
+      "name": "@ad-rian-studio/ai-client",
+      "spec": "jsr:@ad-rian-studio/ai-client",
+      "version": "0.1.0",
+      "score": 76,
+      "source": "jsr"
+    },
+    {
+      "name": "@ponys/ai-resources",
+      "spec": "jsr:@ponys/ai-resources",
+      "version": "0.2.1",
+      "score": 76,
+      "source": "jsr"
+    },
+    {
+      "name": "@tanu1337/ai-service",
+      "spec": "jsr:@tanu1337/ai-service",
+      "version": "3.3.0",
+      "score": 76,
+      "source": "jsr"
+    },
+    {
+      "name": "@gamevault/ai-text-generator",
+      "spec": "jsr:@gamevault/ai-text-generator",
+      "version": "0.1.0",
+      "score": 76,
+      "source": "jsr"
+    },
+    {
+      "name": "@knowsuchagency/allauth-react",
+      "spec": "jsr:@knowsuchagency/allauth-react",
+      "version": "0.12.1",
+      "score": 76,
+      "source": "jsr"
+    },
+    {
+      "name": "@bearmetal/alloy",
+      "spec": "jsr:@bearmetal/alloy",
+      "version": "0.1.1",
+      "score": 76,
+      "source": "jsr"
+    },
+    {
+      "name": "@shevernitskiy/amo",
+      "spec": "jsr:@shevernitskiy/amo",
+      "version": "0.3.1",
+      "score": 76,
+      "source": "jsr"
+    },
+    {
+      "name": "@ultimate-js/analyzer",
+      "spec": "jsr:@ultimate-js/analyzer",
+      "version": "0.2.0",
+      "score": 76,
+      "source": "jsr"
+    },
+    {
+      "name": "@fluentci/android",
+      "spec": "jsr:@fluentci/android",
+      "version": "0.12.0",
+      "score": 76,
+      "source": "jsr"
+    },
+    {
+      "name": "@neotales/ansi",
+      "spec": "jsr:@neotales/ansi",
+      "version": "0.0.0",
+      "score": 76,
+      "source": "jsr"
+    },
+    {
+      "name": "@njgingrich/aocrunner",
+      "spec": "jsr:@njgingrich/aocrunner",
+      "version": "0.1.18",
+      "score": 76,
+      "source": "jsr"
+    },
+    {
+      "name": "@hiveops/apiary",
+      "spec": "jsr:@hiveops/apiary",
+      "version": "0.0.12",
+      "score": 76,
+      "source": "jsr"
+    },
+    {
+      "name": "@taisan11/2ch-purser",
+      "spec": "jsr:@taisan11/2ch-purser",
+      "version": "0.9.0",
+      "score": 70,
+      "source": "jsr"
+    },
+    {
+      "name": "@paladini/aa-daily-reflections",
+      "spec": "jsr:@paladini/aa-daily-reflections",
+      "version": "1.0.1",
+      "score": 70,
+      "source": "jsr"
+    },
+    {
+      "name": "@stump/adapter-filesystem",
+      "spec": "jsr:@stump/adapter-filesystem",
+      "version": "0.0.1",
+      "score": 70,
+      "source": "jsr"
+    },
+    {
+      "name": "@openelement/adapter-lit",
+      "spec": "jsr:@openelement/adapter-lit",
+      "version": "0.39.0",
+      "score": 70,
+      "source": "jsr"
+    },
+    {
+      "name": "@lessjs/adapter-react",
+      "spec": "jsr:@lessjs/adapter-react",
+      "version": "0.30.0",
+      "score": 70,
+      "source": "jsr"
+    },
+    {
+      "name": "@openelement/adapter-react",
+      "spec": "jsr:@openelement/adapter-react",
+      "version": "0.39.0",
+      "score": 70,
+      "source": "jsr"
+    },
+    {
+      "name": "@lessjs/adapter-vite",
+      "spec": "jsr:@lessjs/adapter-vite",
+      "version": "0.30.0",
+      "score": 70,
+      "source": "jsr"
+    },
+    {
+      "name": "@kampus/a-dark-world",
+      "spec": "jsr:@kampus/a-dark-world",
+      "version": "0.0.0",
+      "score": 70,
+      "source": "jsr"
+    },
+    {
+      "name": "@luca/add",
+      "spec": "jsr:@luca/add",
+      "version": "0.0.2",
+      "score": 70,
+      "source": "jsr"
+    },
+    {
+      "name": "@tomp/add",
+      "spec": "jsr:@tomp/add",
+      "version": "0.1.1",
+      "score": 70,
+      "source": "jsr"
+    },
+    {
+      "name": "@sunrain113/advent-ics-midnight-js",
+      "spec": "jsr:@sunrain113/advent-ics-midnight-js",
+      "version": "1.2.0",
+      "score": 70,
+      "source": "jsr"
+    },
+    {
+      "name": "@bop/adviz",
+      "spec": "jsr:@bop/adviz",
+      "version": "0.1.0",
+      "score": 70,
+      "source": "jsr"
+    },
+    {
+      "name": "@temboplus/afloat",
+      "spec": "jsr:@temboplus/afloat",
+      "version": "0.1.29",
+      "score": 70,
+      "source": "jsr"
+    },
+    {
+      "name": "@vclawhub/agent",
+      "spec": "jsr:@vclawhub/agent",
+      "version": "3.2.3",
+      "score": 70,
+      "source": "jsr"
+    },
+    {
+      "name": "@zypher/agent",
+      "spec": "jsr:@zypher/agent",
+      "version": "0.9.5",
+      "score": 70,
+      "source": "jsr"
+    },
+    {
+      "name": "@eserstack/agents",
+      "spec": "jsr:@eserstack/agents",
+      "version": "4.5.2",
+      "score": 70,
+      "source": "jsr"
+    },
+    {
+      "name": "@grind-t/agents-as-mcp",
+      "spec": "jsr:@grind-t/agents-as-mcp",
+      "version": "0.1.1",
+      "score": 70,
+      "source": "jsr"
+    },
+    {
+      "name": "@s0fractal/agentseal",
+      "spec": "jsr:@s0fractal/agentseal",
+      "version": "0.3.0",
+      "score": 70,
+      "source": "jsr"
+    },
+    {
+      "name": "@tribes/agframe-js",
+      "spec": "jsr:@tribes/agframe-js",
+      "version": "0.1.3",
+      "score": 70,
+      "source": "jsr"
+    },
+    {
+      "name": "@aethex/ai",
+      "spec": "jsr:@aethex/ai",
+      "version": "1.0.3",
+      "score": 70,
+      "source": "jsr"
+    },
+    {
+      "name": "@slpixe/ai-md",
+      "spec": "jsr:@slpixe/ai-md",
+      "version": "2.1.0",
+      "score": 70,
+      "source": "jsr"
+    },
+    {
+      "name": "@anspire/ai-search",
+      "spec": "jsr:@anspire/ai-search",
+      "version": "0.1.8",
+      "score": 70,
+      "source": "jsr"
+    },
+    {
+      "name": "@gray-adeyi/alatpay-sdk",
+      "spec": "jsr:@gray-adeyi/alatpay-sdk",
+      "version": "0.0.2",
+      "score": 70,
+      "source": "jsr"
+    },
+    {
+      "name": "@algo-lang/algo-compiler",
+      "spec": "jsr:@algo-lang/algo-compiler",
+      "version": "1.0.9",
+      "score": 70,
+      "source": "jsr"
+    },
+    {
+      "name": "@knowsuchagency/allauth-fetch",
+      "spec": "jsr:@knowsuchagency/allauth-fetch",
+      "version": "0.18.0",
+      "score": 70,
+      "source": "jsr"
+    },
+    {
+      "name": "@alteran/alteran",
+      "spec": "jsr:@alteran/alteran",
+      "version": "0.1.11",
+      "score": 70,
+      "source": "jsr"
+    },
+    {
+      "name": "@gsrjs/amnesia-amfp",
+      "spec": "jsr:@gsrjs/amnesia-amfp",
+      "version": "0.1.4",
+      "score": 70,
+      "source": "jsr"
+    },
+    {
+      "name": "@gsrjs/amnesia-tdd",
+      "spec": "jsr:@gsrjs/amnesia-tdd",
+      "version": "0.1.4",
+      "score": 70,
+      "source": "jsr"
+    },
+    {
+      "name": "@kamil-bartczak-dev/analytics-contract",
+      "spec": "jsr:@kamil-bartczak-dev/analytics-contract",
+      "version": "2.1.0",
+      "score": 70,
+      "source": "jsr"
+    },
+    {
+      "name": "@outercloud/animoo",
+      "spec": "jsr:@outercloud/animoo",
+      "version": "1.0.3",
+      "score": 70,
+      "source": "jsr"
+    },
+    {
+      "name": "@anshu-krishna/ansi-escape-codes",
+      "spec": "jsr:@anshu-krishna/ansi-escape-codes",
+      "version": "1.1.0",
+      "score": 70,
+      "source": "jsr"
+    },
+    {
+      "name": "@elr/antdt",
+      "spec": "jsr:@elr/antdt",
+      "version": "0.0.1",
+      "score": 70,
+      "source": "jsr"
+    },
+    {
+      "name": "@macil/aocd",
+      "spec": "jsr:@macil/aocd",
+      "version": "2.0.5",
+      "score": 70,
+      "source": "jsr"
+    },
+    {
+      "name": "@nikelborm/apache-superset-quick-init",
+      "spec": "jsr:@nikelborm/apache-superset-quick-init",
+      "version": "0.1.5",
+      "score": 70,
+      "source": "jsr"
+    },
+    {
+      "name": "@slack/api",
+      "spec": "jsr:@slack/api",
+      "version": "2.9.3",
+      "score": 70,
+      "source": "jsr"
+    },
+    {
+      "name": "@tapcolorapp/api",
+      "spec": "jsr:@tapcolorapp/api",
+      "version": "1.0.0",
+      "score": 70,
+      "source": "jsr"
+    },
+    {
+      "name": "@thinkroman/api",
+      "spec": "jsr:@thinkroman/api",
+      "version": "0.0.9",
+      "score": 70,
+      "source": "jsr"
+    },
+    {
+      "name": "@eai/api-client",
+      "spec": "jsr:@eai/api-client",
+      "version": "0.3.0",
+      "score": 70,
+      "source": "jsr"
+    },
+    {
+      "name": "@pup/api-client",
+      "spec": "jsr:@pup/api-client",
+      "version": "2.0.1",
+      "score": 70,
+      "source": "jsr"
+    },
+    {
+      "name": "@spectacular-voyage/accord",
+      "spec": "jsr:@spectacular-voyage/accord",
+      "version": "0.1.1",
+      "score": 64,
+      "source": "jsr"
+    },
+    {
+      "name": "@flashcard/adapters",
+      "spec": "jsr:@flashcard/adapters",
+      "version": "0.1.0",
+      "score": 64,
+      "source": "jsr"
+    },
+    {
+      "name": "@kotan-kndev/add-func",
+      "spec": "jsr:@kotan-kndev/add-func",
+      "version": "0.9.1",
+      "score": 64,
+      "source": "jsr"
+    },
+    {
+      "name": "@optolith/adventure-points",
+      "spec": "jsr:@optolith/adventure-points",
+      "version": "0.1.3",
+      "score": 64,
+      "source": "jsr"
+    },
+    {
+      "name": "@404/aether",
+      "spec": "jsr:@404/aether",
+      "version": "1.4.0",
+      "score": 64,
+      "source": "jsr"
+    },
+    {
+      "name": "@executablemd/agent",
+      "spec": "jsr:@executablemd/agent",
+      "version": "0.16.0",
+      "score": 64,
+      "source": "jsr"
+    },
+    {
+      "name": "@sumup/agent-toolkit",
+      "spec": "jsr:@sumup/agent-toolkit",
+      "version": "0.17.0",
+      "score": 64,
+      "source": "jsr"
+    },
+    {
+      "name": "@zypher/agui",
+      "spec": "jsr:@zypher/agui",
+      "version": "0.3.0",
+      "score": 64,
+      "source": "jsr"
+    },
+    {
+      "name": "@piyushgupta344/ai-sdk-rate-limiter",
+      "spec": "jsr:@piyushgupta344/ai-sdk-rate-limiter",
+      "version": "0.13.1",
+      "score": 64,
+      "source": "jsr"
+    },
+    {
+      "name": "@silverbucket/ajv-formats-draft2019",
+      "spec": "jsr:@silverbucket/ajv-formats-draft2019",
+      "version": "1.6.4",
+      "score": 64,
+      "source": "jsr"
+    },
+    {
+      "name": "@lift-html/alien",
+      "spec": "jsr:@lift-html/alien",
+      "version": "0.0.1",
+      "score": 64,
+      "source": "jsr"
+    },
+    {
+      "name": "@chiezo/amber",
+      "spec": "jsr:@chiezo/amber",
+      "version": "0.0.9",
+      "score": 64,
+      "source": "jsr"
+    },
+    {
+      "name": "@solid-primitives/analytics",
+      "spec": "jsr:@solid-primitives/analytics",
+      "version": "2.0.0",
+      "score": 64,
+      "source": "jsr"
+    },
+    {
+      "name": "@kamil-bartczak-dev/analytics-sdk",
+      "spec": "jsr:@kamil-bartczak-dev/analytics-sdk",
+      "version": "2.1.0",
+      "score": 64,
+      "source": "jsr"
+    },
+    {
+      "name": "@lambtron/andys-lint-rule",
+      "spec": "jsr:@lambtron/andys-lint-rule",
+      "version": "0.3.2",
+      "score": 64,
+      "source": "jsr"
+    },
+    {
+      "name": "@ptr/animated-cursor",
+      "spec": "jsr:@ptr/animated-cursor",
+      "version": "0.1.0",
+      "score": 64,
+      "source": "jsr"
+    },
+    {
+      "name": "@doro-hd/api-client",
+      "spec": "jsr:@doro-hd/api-client",
+      "version": "2.0.0",
+      "score": 64,
+      "source": "jsr"
+    },
+    {
+      "name": "@aoc/2025",
+      "spec": "jsr:@aoc/2025",
+      "version": "0.0.1",
+      "score": 58,
+      "source": "jsr"
+    },
+    {
+      "name": "@planetarium/9c-headless-provider",
+      "spec": "jsr:@planetarium/9c-headless-provider",
+      "version": "0.1.0",
+      "score": 58,
+      "source": "jsr"
+    },
+    {
+      "name": "@siit/access-control",
+      "spec": "jsr:@siit/access-control",
+      "version": "1.0.13",
+      "score": 58,
+      "source": "jsr"
+    },
+    {
+      "name": "@executablemd/acp",
+      "spec": "jsr:@executablemd/acp",
+      "version": "0.16.0",
+      "score": 58,
+      "source": "jsr"
+    },
+    {
+      "name": "@suren/adapter-deno",
+      "spec": "jsr:@suren/adapter-deno",
+      "version": "0.1.0",
+      "score": 58,
+      "source": "jsr"
+    },
+    {
+      "name": "@crowlkats/add",
+      "spec": "jsr:@crowlkats/add",
+      "version": "1.0.0",
+      "score": 58,
+      "source": "jsr"
+    },
+    {
+      "name": "@feiye/add",
+      "spec": "jsr:@feiye/add",
+      "version": "1.0.0",
+      "score": 58,
+      "source": "jsr"
+    },
+    {
+      "name": "@vighnesh153-lab/add",
+      "spec": "jsr:@vighnesh153-lab/add",
+      "version": "0.1.0",
+      "score": 58,
+      "source": "jsr"
+    },
+    {
+      "name": "@kondoumh/adder",
+      "spec": "jsr:@kondoumh/adder",
+      "version": "0.1.0",
+      "score": 58,
+      "source": "jsr"
+    },
+    {
+      "name": "@sigmasd/add-mcp-demo",
+      "spec": "jsr:@sigmasd/add-mcp-demo",
+      "version": "1.0.0",
+      "score": 58,
+      "source": "jsr"
+    },
+    {
+      "name": "@adllang/adlc-tools",
+      "spec": "jsr:@adllang/adlc-tools",
+      "version": "0.2.3",
+      "score": 58,
+      "source": "jsr"
+    },
+    {
+      "name": "@kairos/admin-schema",
+      "spec": "jsr:@kairos/admin-schema",
+      "version": "0.1.0",
+      "score": 58,
+      "source": "jsr"
+    },
+    {
+      "name": "@being/advanced-math",
+      "spec": "jsr:@being/advanced-math",
+      "version": "0.1.0",
+      "score": 58,
+      "source": "jsr"
+    },
+    {
+      "name": "@runforge/ai",
+      "spec": "jsr:@runforge/ai",
+      "version": "0.1.3",
+      "score": 58,
+      "source": "jsr"
+    },
+    {
+      "name": "@trellis2/ai",
+      "spec": "jsr:@trellis2/ai",
+      "version": "0.1.0",
+      "score": 58,
+      "source": "jsr"
+    },
+    {
+      "name": "@gamevault/ai-content-core",
+      "spec": "jsr:@gamevault/ai-content-core",
+      "version": "0.1.2",
+      "score": 58,
+      "source": "jsr"
+    },
+    {
+      "name": "@mydentify/ai-crawler-check",
+      "spec": "jsr:@mydentify/ai-crawler-check",
+      "version": "1.1.4",
+      "score": 58,
+      "source": "jsr"
+    },
+    {
+      "name": "@mcampa/ai-deno-search",
+      "spec": "jsr:@mcampa/ai-deno-search",
+      "version": "0.1.0",
+      "score": 58,
+      "source": "jsr"
+    },
+    {
+      "name": "@swcstudiospace/aimee",
+      "spec": "jsr:@swcstudiospace/aimee",
+      "version": "0.1.0",
+      "score": 58,
+      "source": "jsr"
+    },
+    {
+      "name": "@youram470-art/aistupidlevel-com",
+      "spec": "jsr:@youram470-art/aistupidlevel-com",
+      "version": "0.1.0",
+      "score": 58,
+      "source": "jsr"
+    },
+    {
+      "name": "@uri/ai-utils",
+      "spec": "jsr:@uri/ai-utils",
+      "version": "0.3.153",
+      "score": 58,
+      "source": "jsr"
+    },
+    {
+      "name": "@aleppojs/aleppojs",
+      "spec": "jsr:@aleppojs/aleppojs",
+      "version": "0.1.0",
+      "score": 58,
+      "source": "jsr"
+    },
+    {
+      "name": "@jps/all-true",
+      "spec": "jsr:@jps/all-true",
+      "version": "0.1.1",
+      "score": 58,
+      "source": "jsr"
+    },
+    {
+      "name": "@logbrew/amqplib",
+      "spec": "jsr:@logbrew/amqplib",
+      "version": "0.1.10",
+      "score": 58,
+      "source": "jsr"
+    },
+    {
+      "name": "@falentio/anaid",
+      "spec": "jsr:@falentio/anaid",
+      "version": "2.0.0",
+      "score": 58,
+      "source": "jsr"
+    },
+    {
+      "name": "@logbrew/angular",
+      "spec": "jsr:@logbrew/angular",
+      "version": "0.1.12",
+      "score": 58,
+      "source": "jsr"
+    },
+    {
+      "name": "@muratdemirci/anim8-grid",
+      "spec": "jsr:@muratdemirci/anim8-grid",
+      "version": "1.0.0",
+      "score": 58,
+      "source": "jsr"
+    },
+    {
+      "name": "@uri/anomalisa",
+      "spec": "jsr:@uri/anomalisa",
+      "version": "0.0.48",
+      "score": 58,
+      "source": "jsr"
+    },
+    {
+      "name": "@tstd/ansi",
+      "spec": "jsr:@tstd/ansi",
+      "version": "0.1.4",
+      "score": 58,
+      "source": "jsr"
+    },
+    {
+      "name": "@bureaudouble/antichamber",
+      "spec": "jsr:@bureaudouble/antichamber",
+      "version": "0.1.4",
+      "score": 58,
+      "source": "jsr"
+    },
+    {
+      "name": "@kirilinsky/anylocale",
+      "spec": "jsr:@kirilinsky/anylocale",
+      "version": "1.1.0",
+      "score": 58,
+      "source": "jsr"
+    },
+    {
+      "name": "@noidet/aoc",
+      "spec": "jsr:@noidet/aoc",
+      "version": "0.2.0",
+      "score": 58,
+      "source": "jsr"
+    },
+    {
+      "name": "@kiritaniayaka/aoc-toolkit",
+      "spec": "jsr:@kiritaniayaka/aoc-toolkit",
+      "version": "0.2.1",
+      "score": 58,
+      "source": "jsr"
+    },
+    {
+      "name": "@ashishdotme/ap",
+      "spec": "jsr:@ashishdotme/ap",
+      "version": "1.0.0",
+      "score": 58,
+      "source": "jsr"
+    },
+    {
+      "name": "@apexlang/apex",
+      "spec": "jsr:@apexlang/apex",
+      "version": "0.2.7",
+      "score": 58,
+      "source": "jsr"
+    },
+    {
+      "name": "@projects-manager/api",
+      "spec": "jsr:@projects-manager/api",
+      "version": "0.0.1",
+      "score": 58,
+      "source": "jsr"
+    },
+    {
+      "name": "@bob2402/api-client",
+      "spec": "jsr:@bob2402/api-client",
+      "version": "0.0.2",
+      "score": 58,
+      "source": "jsr"
+    },
+    {
+      "name": "@cloudydeno/api-client",
+      "spec": "jsr:@cloudydeno/api-client",
+      "version": "1.0.0",
+      "score": 58,
+      "source": "jsr"
+    },
+    {
+      "name": "@fusionstrings/1729",
+      "spec": "jsr:@fusionstrings/1729",
+      "version": "1.1.0",
+      "score": 52,
+      "source": "jsr"
+    },
+    {
+      "name": "@bengineering/502b2233b546b1f4d5906b78b7ca4850",
+      "spec": "jsr:@bengineering/502b2233b546b1f4d5906b78b7ca4850",
+      "version": "0.0.5",
+      "score": 52,
+      "source": "jsr"
+    },
+    {
+      "name": "@moreal/9c-headless-provider-test-nouse",
+      "spec": "jsr:@moreal/9c-headless-provider-test-nouse",
+      "version": "0.2.0",
+      "score": 52,
+      "source": "jsr"
+    },
+    {
+      "name": "@polyplug/abi",
+      "spec": "jsr:@polyplug/abi",
+      "version": "0.1.3",
+      "score": 52,
+      "source": "jsr"
+    },
+    {
+      "name": "@wevm/abitype",
+      "spec": "jsr:@wevm/abitype",
+      "version": "1.2.4",
+      "score": 52,
+      "source": "jsr"
+    },
+    {
+      "name": "@citeme/abnt-citation",
+      "spec": "jsr:@citeme/abnt-citation",
+      "version": "1.2.1",
+      "score": 52,
+      "source": "jsr"
+    },
+    {
+      "name": "@uri/abstract-bot-api",
+      "spec": "jsr:@uri/abstract-bot-api",
+      "version": "0.0.103",
+      "score": 52,
+      "source": "jsr"
+    },
+    {
+      "name": "@devcapsule/adapter",
+      "spec": "jsr:@devcapsule/adapter",
+      "version": "4.0.0",
+      "score": 52,
+      "source": "jsr"
+    },
+    {
+      "name": "@kairos/admin-ui",
+      "spec": "jsr:@kairos/admin-ui",
+      "version": "0.1.0",
+      "score": 52,
+      "source": "jsr"
+    },
+    {
+      "name": "@babajidemm/african-countries-api",
+      "spec": "jsr:@babajidemm/african-countries-api",
+      "version": "2.1.1",
+      "score": 52,
+      "source": "jsr"
+    },
+    {
+      "name": "@engage/afw",
+      "spec": "jsr:@engage/afw",
+      "version": "0.0.1",
+      "score": 52,
+      "source": "jsr"
+    },
+    {
+      "name": "@hasbati/age-calculator",
+      "spec": "jsr:@hasbati/age-calculator",
+      "version": "1.0.0",
+      "score": 52,
+      "source": "jsr"
+    },
+    {
+      "name": "@aprashnasuraj-dev/agent-blindspot",
+      "spec": "jsr:@aprashnasuraj-dev/agent-blindspot",
+      "version": "0.1.0",
+      "score": 52,
+      "source": "jsr"
+    },
+    {
+      "name": "@tangerie/agentbox",
+      "spec": "jsr:@tangerie/agentbox",
+      "version": "1.3.2",
+      "score": 52,
+      "source": "jsr"
+    },
+    {
+      "name": "@mukundakatta/agent-scorecard",
+      "spec": "jsr:@mukundakatta/agent-scorecard",
+      "version": "0.1.0",
+      "score": 52,
+      "source": "jsr"
+    },
+    {
+      "name": "@hallway/agent-stream",
+      "spec": "jsr:@hallway/agent-stream",
+      "version": "0.1.0",
+      "score": 52,
+      "source": "jsr"
+    },
+    {
+      "name": "@eser/ai",
+      "spec": "jsr:@eser/ai",
+      "version": "4.1.56",
+      "score": 52,
+      "source": "jsr"
+    },
+    {
+      "name": "@eserstack/ai",
+      "spec": "jsr:@eserstack/ai",
+      "version": "4.5.2",
+      "score": 52,
+      "source": "jsr"
+    },
+    {
+      "name": "@runt/ai",
+      "spec": "jsr:@runt/ai",
+      "version": "0.13.0",
+      "score": 52,
+      "source": "jsr"
+    },
+    {
+      "name": "@tela/aicost",
+      "spec": "jsr:@tela/aicost",
+      "version": "1.1.1",
+      "score": 52,
+      "source": "jsr"
+    },
+    {
+      "name": "@kyolt/ai-friendly-sdk",
+      "spec": "jsr:@kyolt/ai-friendly-sdk",
+      "version": "0.1.1",
+      "score": 52,
+      "source": "jsr"
+    },
+    {
+      "name": "@bbwdadfg/aitextcleaner-formatting-residue",
+      "spec": "jsr:@bbwdadfg/aitextcleaner-formatting-residue",
+      "version": "0.2.0",
+      "score": 52,
+      "source": "jsr"
+    },
+    {
+      "name": "@bbwdadfg/aitextwatermarkremover-tools",
+      "spec": "jsr:@bbwdadfg/aitextwatermarkremover-tools",
+      "version": "0.1.0",
+      "score": 52,
+      "source": "jsr"
+    },
+    {
+      "name": "@zlavigne/alexios",
+      "spec": "jsr:@zlavigne/alexios",
+      "version": "0.1.0",
+      "score": 52,
+      "source": "jsr"
+    },
+    {
+      "name": "@com/algorithms",
+      "spec": "jsr:@com/algorithms",
+      "version": "0.0.2",
+      "score": 52,
+      "source": "jsr"
+    },
+    {
+      "name": "@design-system/all",
+      "spec": "jsr:@design-system/all",
+      "version": "0.0.5",
+      "score": 52,
+      "source": "jsr"
+    },
+    {
+      "name": "@gsrjs/all",
+      "spec": "jsr:@gsrjs/all",
+      "version": "0.1.7",
+      "score": 52,
+      "source": "jsr"
+    },
+    {
+      "name": "@knowsuchagency/allauth-axios",
+      "spec": "jsr:@knowsuchagency/allauth-axios",
+      "version": "0.4.8",
+      "score": 52,
+      "source": "jsr"
+    },
+    {
+      "name": "@hmalinchock/alpaca",
+      "spec": "jsr:@hmalinchock/alpaca",
+      "version": "1.0.2",
+      "score": 52,
+      "source": "jsr"
+    },
+    {
+      "name": "@thatonejustin/alpine-globe",
+      "spec": "jsr:@thatonejustin/alpine-globe",
+      "version": "0.1.0",
+      "score": 52,
+      "source": "jsr"
+    },
+    {
+      "name": "@shapeit/always",
+      "spec": "jsr:@shapeit/always",
+      "version": "0.1.0",
+      "score": 52,
+      "source": "jsr"
+    },
+    {
+      "name": "@yenvanio/amadeus",
+      "spec": "jsr:@yenvanio/amadeus",
+      "version": "0.1.0",
+      "score": 52,
+      "source": "jsr"
+    },
+    {
+      "name": "@jd1378/another-cookiejar",
+      "spec": "jsr:@jd1378/another-cookiejar",
+      "version": "5.0.7",
+      "score": 52,
+      "source": "jsr"
+    },
+    {
+      "name": "@eda/api",
+      "spec": "jsr:@eda/api",
+      "version": "0.1.6",
+      "score": 52,
+      "source": "jsr"
+    },
+    {
+      "name": "@smallweb/api",
+      "spec": "jsr:@smallweb/api",
+      "version": "0.7.0",
+      "score": 52,
+      "source": "jsr"
+    },
+    {
+      "name": "@dduel/api-client",
+      "spec": "jsr:@dduel/api-client",
+      "version": "0.0.4",
+      "score": 52,
+      "source": "jsr"
+    },
+    {
+      "name": "@gmvjs/4a",
+      "spec": "jsr:@gmvjs/4a",
+      "version": "0.1.2",
+      "score": 47,
+      "source": "jsr"
+    },
+    {
+      "name": "@imdevil/77lotto",
+      "spec": "jsr:@imdevil/77lotto",
+      "version": "1.0.4",
+      "score": 47,
+      "source": "jsr"
+    },
+    {
+      "name": "@nullstyle/a5",
+      "spec": "jsr:@nullstyle/a5",
+      "version": "0.0.5",
+      "score": 47,
+      "source": "jsr"
+    },
+    {
+      "name": "@abi-js/abi",
+      "spec": "jsr:@abi-js/abi",
+      "version": "0.1.2",
+      "score": 47,
+      "source": "jsr"
+    },
+    {
+      "name": "@joinu/absolutely-useless",
+      "spec": "jsr:@joinu/absolutely-useless",
+      "version": "1.1.7",
+      "score": 47,
+      "source": "jsr"
+    },
+    {
+      "name": "@ahx/actions",
+      "spec": "jsr:@ahx/actions",
+      "version": "0.5.0-alpha.20",
+      "score": 47,
+      "source": "jsr"
+    },
+    {
+      "name": "@cedar/adds-stuff",
+      "spec": "jsr:@cedar/adds-stuff",
+      "version": "0.1.1",
+      "score": 47,
+      "source": "jsr"
+    },
+    {
+      "name": "@littleutilities/aes",
+      "spec": "jsr:@littleutilities/aes",
+      "version": "0.1.0",
+      "score": 47,
+      "source": "jsr"
+    },
+    {
+      "name": "@runtimed/agent-core",
+      "spec": "jsr:@runtimed/agent-core",
+      "version": "0.3.0",
+      "score": 47,
+      "source": "jsr"
+    },
+    {
+      "name": "@inngest/ai",
+      "spec": "jsr:@inngest/ai",
+      "version": "0.1.7",
+      "score": 47,
+      "source": "jsr"
+    },
+    {
+      "name": "@tuturuuu/ai",
+      "spec": "jsr:@tuturuuu/ai",
+      "version": "0.0.1",
+      "score": 47,
+      "source": "jsr"
+    },
+    {
+      "name": "@bbwdadfg/aiagentskills-site-kit",
+      "spec": "jsr:@bbwdadfg/aiagentskills-site-kit",
+      "version": "0.1.0",
+      "score": 47,
+      "source": "jsr"
+    },
+    {
+      "name": "@hunk/ai-tools",
+      "spec": "jsr:@hunk/ai-tools",
+      "version": "0.2.2",
+      "score": 47,
+      "source": "jsr"
+    },
+    {
+      "name": "@yananlee/aiwhiteboard-video-svg",
+      "spec": "jsr:@yananlee/aiwhiteboard-video-svg",
+      "version": "0.1.0",
+      "score": 47,
+      "source": "jsr"
+    },
+    {
+      "name": "@leavestylecode/alipay-sdk",
+      "spec": "jsr:@leavestylecode/alipay-sdk",
+      "version": "1.0.0",
+      "score": 47,
+      "source": "jsr"
+    },
+    {
+      "name": "@zeero-systems/anemics",
+      "spec": "jsr:@zeero-systems/anemics",
+      "version": "0.29.7",
+      "score": 47,
+      "source": "jsr"
+    },
+    {
+      "name": "@kwhinnery/animals",
+      "spec": "jsr:@kwhinnery/animals",
+      "version": "0.0.17",
+      "score": 47,
+      "source": "jsr"
+    },
+    {
+      "name": "@mizchi/anthropic-helper",
+      "spec": "jsr:@mizchi/anthropic-helper",
+      "version": "0.1.3",
+      "score": 47,
+      "source": "jsr"
+    },
+    {
+      "name": "@cto-af/aoc-lib",
+      "spec": "jsr:@cto-af/aoc-lib",
+      "version": "0.0.0",
+      "score": 47,
+      "source": "jsr"
+    },
+    {
+      "name": "@d8d-appcontainer/api",
+      "spec": "jsr:@d8d-appcontainer/api",
+      "version": "3.0.18",
+      "score": 47,
+      "source": "jsr"
+    },
+    {
+      "name": "@exantrix/api",
+      "spec": "jsr:@exantrix/api",
+      "version": "1.0.0",
+      "score": 47,
+      "source": "jsr"
+    },
+    {
+      "name": "@qvickly/api",
+      "spec": "jsr:@qvickly/api",
+      "version": "0.1.0",
+      "score": 47,
+      "source": "jsr"
+    },
+    {
+      "name": "@appinitdev/api-client",
+      "spec": "jsr:@appinitdev/api-client",
+      "version": "6.0.0",
+      "score": 47,
+      "source": "jsr"
+    },
+    {
+      "name": "@loading/3d",
+      "spec": "jsr:@loading/3d",
+      "version": "0.1.0",
+      "score": 41,
+      "source": "jsr"
+    },
+    {
+      "name": "@ballast/adb",
+      "spec": "jsr:@ballast/adb",
+      "version": "0.10.0",
+      "score": 41,
+      "source": "jsr"
+    },
+    {
+      "name": "@nuxt-atelier/admin",
+      "spec": "jsr:@nuxt-atelier/admin",
+      "version": "0.4.1",
+      "score": 41,
+      "source": "jsr"
+    },
+    {
+      "name": "@runelk/aft",
+      "spec": "jsr:@runelk/aft",
+      "version": "0.1.10",
+      "score": 41,
+      "source": "jsr"
+    },
+    {
+      "name": "@palladio/agent-telemetry",
+      "spec": "jsr:@palladio/agent-telemetry",
+      "version": "0.1.0",
+      "score": 41,
+      "source": "jsr"
+    },
+    {
+      "name": "@nuxt-atelier/ai",
+      "spec": "jsr:@nuxt-atelier/ai",
+      "version": "0.1.5",
+      "score": 41,
+      "source": "jsr"
+    },
+    {
+      "name": "@tensorust/ai-sdk",
+      "spec": "jsr:@tensorust/ai-sdk",
+      "version": "0.3.0",
+      "score": 41,
+      "source": "jsr"
+    },
+    {
+      "name": "@kotan-kndev/ap7-sv-project",
+      "spec": "jsr:@kotan-kndev/ap7-sv-project",
+      "version": "0.9.1",
+      "score": 41,
+      "source": "jsr"
+    },
+    {
+      "name": "@kotan-kndev/ap7-sv-project-create",
+      "spec": "jsr:@kotan-kndev/ap7-sv-project-create",
+      "version": "0.9.1",
+      "score": 41,
+      "source": "jsr"
+    },
+    {
+      "name": "@fred/a11y",
+      "spec": "jsr:@fred/a11y",
+      "version": "0.1.0",
+      "score": 35,
+      "source": "jsr"
+    },
+    {
+      "name": "@ababil/ababil",
+      "spec": "jsr:@ababil/ababil",
+      "version": "1.0.0",
+      "score": 35,
+      "source": "jsr"
+    },
+    {
+      "name": "@ridge-ui/accordion",
+      "spec": "jsr:@ridge-ui/accordion",
+      "version": "0.1.0",
+      "score": 35,
+      "source": "jsr"
+    },
+    {
+      "name": "@wangneo276-lgtm/aiautocropper-url-tools",
+      "spec": "jsr:@wangneo276-lgtm/aiautocropper-url-tools",
+      "version": "0.1.1",
+      "score": 35,
+      "source": "jsr"
+    },
+    {
+      "name": "@deeptutor/ai-sdk",
+      "spec": "jsr:@deeptutor/ai-sdk",
+      "version": "0.1.11",
+      "score": 35,
+      "source": "jsr"
+    },
+    {
+      "name": "@evan/ajar",
+      "spec": "jsr:@evan/ajar",
+      "version": "0.1.0",
+      "score": 35,
+      "source": "jsr"
+    },
+    {
+      "name": "@akamas/akamas",
+      "spec": "jsr:@akamas/akamas",
+      "version": "0.1.1",
+      "score": 35,
+      "source": "jsr"
+    },
+    {
+      "name": "@ridge-ui/angle-slider",
+      "spec": "jsr:@ridge-ui/angle-slider",
+      "version": "0.1.0",
+      "score": 35,
+      "source": "jsr"
+    },
+    {
+      "name": "@azuja/angwebsocket",
+      "spec": "jsr:@azuja/angwebsocket",
+      "version": "0.1.0",
+      "score": 35,
+      "source": "jsr"
+    },
+    {
+      "name": "@satlantis/api-client",
+      "spec": "jsr:@satlantis/api-client",
+      "version": "0.0.46",
+      "score": 35,
+      "source": "jsr"
+    },
+    {
+      "name": "@aoc/2025-solutions",
+      "spec": "jsr:@aoc/2025-solutions",
+      "version": "0.0.1",
+      "score": 29,
+      "source": "jsr"
+    },
+    {
+      "name": "@2md/2md",
+      "spec": "jsr:@2md/2md",
+      "version": "0.0.0",
+      "score": 29,
+      "source": "jsr"
+    },
+    {
+      "name": "@testpackagefor-await/4354",
+      "spec": "jsr:@testpackagefor-await/4354",
+      "version": "0.1.1",
+      "score": 29,
+      "source": "jsr"
+    },
+    {
+      "name": "@joinu14/absolutely-useless",
+      "spec": "jsr:@joinu14/absolutely-useless",
+      "version": "1.0.2",
+      "score": 29,
+      "source": "jsr"
+    },
+    {
+      "name": "@marketeer/actionables",
+      "spec": "jsr:@marketeer/actionables",
+      "version": "0.1.0",
+      "score": 29,
+      "source": "jsr"
+    },
+    {
+      "name": "@marketeer/actions",
+      "spec": "jsr:@marketeer/actions",
+      "version": "0.1.0",
+      "score": 29,
+      "source": "jsr"
+    },
+    {
+      "name": "@zeppet/actions",
+      "spec": "jsr:@zeppet/actions",
+      "version": "2.1.3",
+      "score": 29,
+      "source": "jsr"
+    },
+    {
+      "name": "@marketeer/adapters",
+      "spec": "jsr:@marketeer/adapters",
+      "version": "0.1.0",
+      "score": 29,
+      "source": "jsr"
+    },
+    {
+      "name": "@openelement/adapter-vite",
+      "spec": "jsr:@openelement/adapter-vite",
+      "version": "0.40.6",
+      "score": 29,
+      "source": "jsr"
+    },
+    {
+      "name": "@codsen/add",
+      "spec": "jsr:@codsen/add",
+      "version": "1.0.0",
+      "score": 29,
+      "source": "jsr"
+    },
+    {
+      "name": "@constneo/add",
+      "spec": "jsr:@constneo/add",
+      "version": "0.1.2",
+      "score": 29,
+      "source": "jsr"
+    },
+    {
+      "name": "@edel020/add",
+      "spec": "jsr:@edel020/add",
+      "version": "0.2.0",
+      "score": 29,
+      "source": "jsr"
+    },
+    {
+      "name": "@jdkit/add",
+      "spec": "jsr:@jdkit/add",
+      "version": "0.1.0",
+      "score": 29,
+      "source": "jsr"
+    },
+    {
+      "name": "@learning/add",
+      "spec": "jsr:@learning/add",
+      "version": "0.1.0",
+      "score": 29,
+      "source": "jsr"
+    },
+    {
+      "name": "@nus3/add",
+      "spec": "jsr:@nus3/add",
+      "version": "0.1.0",
+      "score": 29,
+      "source": "jsr"
+    },
+    {
+      "name": "@palmeida/add",
+      "spec": "jsr:@palmeida/add",
+      "version": "0.1.0",
+      "score": 29,
+      "source": "jsr"
+    },
+    {
+      "name": "@conan/add-num",
+      "spec": "jsr:@conan/add-num",
+      "version": "0.1.0",
+      "score": 29,
+      "source": "jsr"
+    },
+    {
+      "name": "@agentruntime/agentruntime",
+      "spec": "jsr:@agentruntime/agentruntime",
+      "version": "0.1.0",
+      "score": 29,
+      "source": "jsr"
+    },
+    {
+      "name": "@grind-t/agents-as-ui",
+      "spec": "jsr:@grind-t/agents-as-ui",
+      "version": "0.1.2",
+      "score": 29,
+      "source": "jsr"
+    },
+    {
+      "name": "@codeandmoney/aldar",
+      "spec": "jsr:@codeandmoney/aldar",
+      "version": "0.0.0",
+      "score": 29,
+      "source": "jsr"
+    },
+    {
+      "name": "@bun-s3-compats/alfresco",
+      "spec": "jsr:@bun-s3-compats/alfresco",
+      "version": "1.0.3",
+      "score": 29,
+      "source": "jsr"
+    },
+    {
+      "name": "@eric/algorithms",
+      "spec": "jsr:@eric/algorithms",
+      "version": "0.0.1",
+      "score": 29,
+      "source": "jsr"
+    },
+    {
+      "name": "@pack/algorithms",
+      "spec": "jsr:@pack/algorithms",
+      "version": "0.0.1",
+      "score": 29,
+      "source": "jsr"
+    },
+    {
+      "name": "@primer/algorithms",
+      "spec": "jsr:@primer/algorithms",
+      "version": "0.0.1",
+      "score": 29,
+      "source": "jsr"
+    },
+    {
+      "name": "@work/algorithms",
+      "spec": "jsr:@work/algorithms",
+      "version": "0.0.1",
+      "score": 29,
+      "source": "jsr"
+    },
+    {
+      "name": "@chuphucben/alo",
+      "spec": "jsr:@chuphucben/alo",
+      "version": "1.0.0",
+      "score": 29,
+      "source": "jsr"
+    },
+    {
+      "name": "@bureaudouble/analytique",
+      "spec": "jsr:@bureaudouble/analytique",
+      "version": "0.0.0-alpha.51",
+      "score": 29,
+      "source": "jsr"
+    },
+    {
+      "name": "@domino/analyzer",
+      "spec": "jsr:@domino/analyzer",
+      "version": "0.1.0",
+      "score": 29,
+      "source": "jsr"
+    },
+    {
+      "name": "@bureaudouble/anti-automation",
+      "spec": "jsr:@bureaudouble/anti-automation",
+      "version": "0.0.1",
+      "score": 29,
+      "source": "jsr"
+    },
+    {
+      "name": "@statevoid/aperture-ui",
+      "spec": "jsr:@statevoid/aperture-ui",
+      "version": "0.1.0",
+      "score": 29,
+      "source": "jsr"
+    },
+    {
+      "name": "@atri-build/api",
+      "spec": "jsr:@atri-build/api",
+      "version": "0.0.2",
+      "score": 29,
+      "source": "jsr"
+    },
+    {
+      "name": "@axeth/api",
+      "spec": "jsr:@axeth/api",
+      "version": "0.0.4",
+      "score": 29,
+      "source": "jsr"
+    },
+    {
+      "name": "@inksoft/api",
+      "spec": "jsr:@inksoft/api",
+      "version": "0.1.0",
+      "score": 29,
+      "source": "jsr"
+    },
+    {
+      "name": "@kunkun/api",
+      "spec": "jsr:@kunkun/api",
+      "version": "0.1.7",
+      "score": 29,
+      "source": "jsr"
+    },
+    {
+      "name": "@tiksave/api",
+      "spec": "jsr:@tiksave/api",
+      "version": "0.2.0",
+      "score": 29,
+      "source": "jsr"
+    },
+    {
+      "name": "@anygas/agent-kit",
+      "spec": "jsr:@anygas/agent-kit",
+      "version": "1.0.4",
+      "score": 23,
+      "source": "jsr"
+    },
+    {
+      "name": "@robyn/agent-kit",
+      "spec": "jsr:@robyn/agent-kit",
+      "version": "1.0.1",
+      "score": 23,
+      "source": "jsr"
+    },
+    {
+      "name": "@combs/agents",
+      "spec": "jsr:@combs/agents",
+      "version": "0.2.3",
+      "score": 23,
+      "source": "jsr"
+    },
+    {
+      "name": "@subql/ai-app-framework",
+      "spec": "jsr:@subql/ai-app-framework",
+      "version": "0.1.2",
+      "score": 23,
+      "source": "jsr"
+    },
+    {
+      "name": "@taisan11/2ch-trip",
+      "spec": "jsr:@taisan11/2ch-trip",
+      "version": "0.2.0",
+      "score": 17,
+      "source": "jsr"
+    },
+    {
+      "name": "@anygas/adapters",
+      "spec": "jsr:@anygas/adapters",
+      "version": "1.0.4",
+      "score": 17,
+      "source": "jsr"
+    },
+    {
+      "name": "@robyn/adapters",
+      "spec": "jsr:@robyn/adapters",
+      "version": "1.0.1",
+      "score": 17,
+      "source": "jsr"
+    },
+    {
+      "name": "@mizchi/ai-toolkit",
+      "spec": "jsr:@mizchi/ai-toolkit",
+      "version": "0.0.2",
+      "score": 17,
+      "source": "jsr"
+    },
+    {
+      "name": "@trok/aliflow",
+      "spec": "jsr:@trok/aliflow",
+      "version": "0.1.24",
+      "score": 17,
+      "source": "jsr"
+    },
+    {
+      "name": "@qqq/agent-function-contracts",
+      "spec": "jsr:@qqq/agent-function-contracts",
+      "version": "0.1.0",
+      "score": 11,
+      "source": "jsr"
+    },
+    {
+      "name": "@kotan-kndev/ap7-svelte-task-item-create",
+      "spec": "jsr:@kotan-kndev/ap7-svelte-task-item-create",
+      "version": "0.9.1",
+      "score": 11,
+      "source": "jsr"
+    },
+    {
+      "name": "@kotan-kndev/ap7-svelte-task-item-edit",
+      "spec": "jsr:@kotan-kndev/ap7-svelte-task-item-edit",
+      "version": "0.9.1",
+      "score": 11,
+      "source": "jsr"
+    },
+    {
+      "name": "@kotan-kndev/ap7-sv-project-export",
+      "spec": "jsr:@kotan-kndev/ap7-sv-project-export",
+      "version": "0.9.1",
+      "score": 11,
+      "source": "jsr"
+    },
+    {
+      "name": "@kotan-kndev/ap7-sv-project-show",
+      "spec": "jsr:@kotan-kndev/ap7-sv-project-show",
+      "version": "0.9.1",
+      "score": 11,
+      "source": "jsr"
+    },
+    {
+      "name": "@hey-bible/api-bible",
+      "spec": "jsr:@hey-bible/api-bible",
+      "version": "1.6.3",
+      "score": 11,
+      "source": "jsr"
+    },
+    {
+      "name": "@mjr/apex",
+      "spec": "jsr:@mjr/apex",
+      "version": "1.0.2",
+      "score": 5,
+      "source": "jsr"
+    },
+    {
+      "name": "@24wings/admin",
+      "spec": "jsr:@24wings/admin",
+      "version": "0.2.1",
+      "score": 0,
+      "source": "jsr"
+    },
+    {
+      "name": "@elwood-video/agent",
+      "spec": "jsr:@elwood-video/agent",
+      "version": "0.1.0",
+      "score": 0,
+      "source": "jsr"
+    },
+    {
+      "name": "@airadar/airadar",
+      "spec": "jsr:@airadar/airadar",
+      "version": "0.1.4",
+      "score": 0,
+      "source": "jsr"
+    },
+    {
+      "name": "@harbor/api",
+      "spec": "jsr:@harbor/api",
+      "version": "0.0.6",
+      "score": 0,
+      "source": "jsr"
+    }
+  ]
+}

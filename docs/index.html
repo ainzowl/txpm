@@ -1,0 +1,923 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>txpm, package manager for txiki.js</title>
+  <meta name="description" content="txpm checks npm, JSR, and esm.sh packages for QuickJS-ng compatibility before installing. Lazy Node shims, multi-registry installs, and single-binary compilation for txiki.js.">
+  <meta name="theme-color" content="#0d0f12">
+  <link rel="canonical" href="https://txpm.js.org/">
+  <meta property="og:title" content="txpm, package manager for txiki.js">
+  <meta property="og:description" content="Checks npm, JSR, and esm.sh packages for QuickJS-ng compatibility before installing. Includes lazy Node shims and single-binary compilation.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://txpm.js.org/">
+  <meta property="og:site_name" content="txpm">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("txpm-theme");
+        if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#/" data-goto="home" aria-label="txpm home">
+        <span class="brand-mark" aria-hidden="true">tx</span>
+        <span>txpm</span>
+      </a>
+      <span class="version-badge" title="txpm version">v0.1.0</span>
+
+      <div class="nav-search" role="search">
+        <div class="search-shell" data-search-shell>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
+          <input type="search" id="navSearch" data-search-input placeholder="Search packages or check npm, jsr:, esm:…" autocomplete="off" spellcheck="false" aria-label="Search packages" aria-controls="navSearchPop" aria-expanded="false">
+          <button class="search-clear" type="button" data-search-clear aria-label="Clear search">&times;</button>
+          <span class="kbd" aria-hidden="true">/</span>
+        </div>
+        <div class="search-pop" id="navSearchPop" data-search-pop role="listbox" aria-label="Search results"></div>
+      </div>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a class="nav-link" href="#/" data-nav="home" data-goto="home" aria-current="page"><span class="nav-link-label">Home</span></a>
+        <a class="nav-link" href="#/registry" data-nav="registry" data-goto="registry"><span class="nav-link-label">Registry</span></a>
+        <a class="nav-link" href="#/benchmarks" data-nav="benchmarks" data-goto="benchmarks"><span class="nav-link-label">Benchmarks</span></a>
+        <a class="nav-link" href="#/docs" data-nav="docs" data-goto="docs"><span class="nav-link-label">Docs</span></a>
+        <a class="nav-link" href="skill.md" aria-label="AI agent skill guide (skill.md)"><span class="nav-link-label">AI Skill</span><span class="ext" aria-hidden="true">.md</span></a>
+        <a class="nav-link" href="https://github.com/ainzowl/txpm" target="_blank" rel="noopener noreferrer" aria-label="txpm on GitHub"><span class="nav-link-label">GitHub</span><span class="ext" aria-hidden="true">↗</span></a>
+        <button class="icon-btn" type="button" id="themeToggle" aria-label="Toggle color theme" title="Toggle theme">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
+        </button>
+      </nav>
+
+      <button class="icon-btn nav-toggle" type="button" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <div class="mobile-search" role="search">
+        <div class="search-shell" data-search-shell>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
+          <input type="search" id="mobileSearch" data-search-input placeholder="Search packages or check npm, jsr:, esm:…" autocomplete="off" spellcheck="false" aria-label="Search packages" aria-controls="mobileSearchPop" aria-expanded="false">
+          <button class="search-clear" type="button" data-search-clear aria-label="Clear search">&times;</button>
+        </div>
+        <div class="search-pop" id="mobileSearchPop" data-search-pop role="listbox" aria-label="Search results"></div>
+      </div>
+      <nav class="mobile-links" aria-label="Mobile">
+        <a href="#/" data-nav="home" data-goto="home">Home <span aria-hidden="true">→</span></a>
+        <a href="#/registry" data-nav="registry" data-goto="registry">Registry <span aria-hidden="true">→</span></a>
+        <a href="#/benchmarks" data-nav="benchmarks" data-goto="benchmarks">Benchmarks <span aria-hidden="true">→</span></a>
+        <a href="#/docs" data-nav="docs" data-goto="docs">Docs <span aria-hidden="true">→</span></a>
+        <a href="skill.md">AI Skill (.md) <span aria-hidden="true">→</span></a>
+        <a href="https://github.com/ainzowl/txpm" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============================================================ HOME -->
+    <div class="view active" id="view-home">
+      <section class="hero">
+        <div class="container">
+          <div class="hero-inner">
+            <h1>txpm</h1>
+            <p class="hero-sub">Package manager for txiki.js (QuickJS-ng). Checks npm, JSR, and esm.sh packages before installing, adds lazy Node shims, and compiles single binaries.</p>
+
+            <div class="hero-search" role="search">
+              <div class="search-shell" data-search-shell>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
+                <input type="search" id="heroSearch" data-search-input placeholder="Search npm packages, or enter jsr:@scope/pkg / esm:pkg" autocomplete="off" spellcheck="false" aria-label="Search packages or enter a package spec" aria-controls="heroSearchPop" aria-expanded="false">
+                <button class="search-clear" type="button" data-search-clear aria-label="Clear search">&times;</button>
+                <span class="kbd" aria-hidden="true">/</span>
+              </div>
+              <div class="search-pop" id="heroSearchPop" data-search-pop role="listbox" aria-label="Search results"></div>
+            </div>
+            <div class="hero-hint">
+              <span>Examples</span>
+              <a class="example-chip" href="#/pkg/chalk" data-search-example="chalk">chalk</a>
+              <a class="example-chip" href="#/pkg/commander" data-search-example="commander">commander</a>
+              <a class="example-chip" href="#/pkg/yargs" data-search-example="yargs">yargs</a>
+              <a class="example-chip" href="#/pkg/tsx" data-search-example="tsx">tsx</a>
+              <a class="example-chip" href="#/pkg/jsr%3A%40std%2Fpath" data-search-example="jsr:@std/path">jsr:@std/path</a>
+              <a class="example-chip" href="#/pkg/esm%3Achalk" data-search-example="esm:chalk">esm:chalk</a>
+            </div>
+
+            <div class="install-card" id="install">
+              <div class="install-tabs" role="tablist" aria-label="Install platform">
+                <button class="install-tab" type="button" role="tab" id="tab-windows" aria-controls="panel-windows" aria-selected="true" data-os-tab="windows">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5l7.5-1v7H3v-6zm8.5-1.1L21 3v8.5h-9.5V4.4zM3 12.5h7.5v7L3 18.5v-6zm8.5 0H21V21l-9.5-1.3v-7.2z"></path></svg>
+                  Windows
+                </button>
+                <button class="install-tab" type="button" role="tab" id="tab-macos" aria-controls="panel-macos" aria-selected="false" data-os-tab="macos" tabindex="-1">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 17l6-5-6-5M12 19h8"></path></svg>
+                  macOS
+                </button>
+                <button class="install-tab" type="button" role="tab" id="tab-linux" aria-controls="panel-linux" aria-selected="false" data-os-tab="linux" tabindex="-1">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 17l6-5-6-5M12 19h8"></path></svg>
+                  Linux
+                </button>
+                <span class="detected-tag" id="detectedTag" hidden></span>
+              </div>
+
+              <div class="install-panel active" id="panel-windows" role="tabpanel" aria-labelledby="tab-windows">
+                <div class="code-block">
+                  <pre><code>irm https://raw.githubusercontent.com/ainzowl/txpm/main/install.ps1 | iex</code></pre>
+                  <button class="copy-btn" type="button" data-copy aria-label="Copy Windows install command">Copy</button>
+                </div>
+              </div>
+
+              <div class="install-panel" id="panel-macos" role="tabpanel" aria-labelledby="tab-macos">
+                <div class="code-block">
+                  <pre><code>curl -fsSL https://raw.githubusercontent.com/ainzowl/txpm/main/install.sh | sh</code></pre>
+                  <button class="copy-btn" type="button" data-copy aria-label="Copy macOS install command">Copy</button>
+                </div>
+              </div>
+
+              <div class="install-panel" id="panel-linux" role="tabpanel" aria-labelledby="tab-linux">
+                <div class="code-block">
+                  <pre><code>curl -fsSL https://raw.githubusercontent.com/ainzowl/txpm/main/install.sh | sh</code></pre>
+                  <button class="copy-btn" type="button" data-copy aria-label="Copy Linux install command">Copy</button>
+                </div>
+              </div>
+
+              <div class="install-note" style="padding:0 12px 10px; margin:0">
+                Installs <code>tjs</code> and <code>txpm</code> to <code>~/.txpm/bin</code> (<code>%USERPROFILE%\.txpm\bin</code> on Windows) and updates <code>PATH</code>. <a href="https://github.com/ainzowl/txpm/releases" target="_blank" rel="noopener noreferrer">Download binaries manually ↗</a>
+              </div>
+            </div>
+
+            <div class="after-install">
+              <span>Then</span>
+              <span class="code-chip">txpm --version</span>
+              <span class="code-chip">txpm check nanoid</span>
+              <span class="code-chip">txpm add zod</span>
+              <span class="code-chip">txpm build</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- WHAT -->
+      <section class="section" id="why">
+        <div class="container">
+          <div class="section-head">
+            <h2>What txpm does</h2>
+            <p>txiki.js has no Node.js compatibility layer. txpm adds static checks, checked installs, lazy shims, and builds.</p>
+          </div>
+
+          <div class="grid-3">
+            <article class="card">
+              <h3>Static compatibility check</h3>
+              <p>Downloads the tarball in memory, parses imports and globals, and returns <span class="verdict verdict-native">NATIVE</span>, <span class="verdict verdict-shim">NEEDS_SHIM</span>, or <span class="verdict verdict-bad">INCOMPATIBLE</span>.</p>
+            </article>
+            <article class="card">
+              <h3>Alternatives for blocked packages</h3>
+              <p>An <span class="verdict verdict-bad">INCOMPATIBLE</span> package gets a suggested replacement where one exists: <code>sharp</code> → WASM codecs, <code>better-sqlite3</code> → <code>tjs:sqlite</code>, <code>express</code> → <code>hono</code>.</p>
+            </article>
+            <article class="card">
+              <h3>npm, JSR, and esm.sh</h3>
+              <p>Install npm packages, pure-ESM packages with <code>jsr:@scope/pkg</code>, and esm.sh bundles with <code>esm:pkg</code>.</p>
+            </article>
+            <article class="card">
+              <h3>Lazy shims</h3>
+              <p>Web-Standards projects load no shims. Node built-ins and globals are mapped only for what the import graph uses.</p>
+            </article>
+            <article class="card">
+              <h3>Single-binary builds</h3>
+              <p><code>txpm build</code> bundles once with <code>tjs bundle</code> and embeds bytecode onto the txiki.js runtime for each target.</p>
+            </article>
+            <article class="card">
+              <h3>Local cache</h3>
+              <p>Tarball store, 24-hour check cache, and a local registry index. Checks and installs reuse packages scanned in other projects.</p>
+            </article>
+          </div>
+
+          <div class="strip" style="margin-top:12px">
+            <div>
+              <h3>What is txiki.js?</h3>
+              <p>A JavaScript runtime built on <strong>QuickJS-ng</strong> and <strong>libuv</strong>. <code>fetch</code>, Web Streams, <code>DecompressionStream</code>, WebCrypto, and <code>EventTarget</code> are globals; <code>tjs:*</code> modules cover the rest. Plain Web-Standards packages need no shims.</p>
+            </div>
+            <ul class="feature-list">
+              <li>fetch</li>
+              <li>Web Streams</li>
+              <li>DecompressionStream</li>
+              <li>crypto.subtle</li>
+              <li>tjs:sqlite</li>
+              <li>tjs:ffi</li>
+              <li>tjs:path</li>
+              <li>tjs.spawn</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- POWERS & LIMITS -->
+      <section class="section" id="powers">
+        <div class="container">
+          <div class="section-head">
+            <h2>Powers &amp; limitations</h2>
+            <p>What works on txiki.js, and what does not.</p>
+          </div>
+
+          <div class="compare">
+            <div class="compare-col good">
+              <h3>Powers</h3>
+              <ul class="check-list good">
+                <li><strong>Small single-file binaries</strong>: roughly 2–6 MB; embedded bytecode on QuickJS-ng.</li>
+                <li><strong>Fast cold start</strong>: no V8 warm-up or module resolution at boot.</li>
+                <li><strong>Web Standards built in</strong>: <code>fetch</code>, Web Streams, <code>DecompressionStream</code>, WebCrypto, <code>EventTarget</code>.</li>
+                <li><strong>No Node.js dependency</strong>: txpm runs on <code>tjs</code>, using only <code>tjs.*</code> and Web APIs.</li>
+                <li><strong>Cross-platform builds</strong>: <code>win32-x64</code>, <code>linux-x64</code>, <code>linux-arm64</code>, <code>darwin-x64</code>, <code>darwin-arm64</code>.</li>
+                <li><strong>Multi-registry</strong>: npm, <code>jsr:</code>, and <code>esm:</code> share one analyzer and cache.</li>
+                <li><strong>Alternatives</strong>: curated replacements and hints for <span class="verdict verdict-bad">INCOMPATIBLE</span> packages.</li>
+                <li><strong>Lazy shims</strong>: 21 built-in modules plus globals, injected only when imported.</li>
+                <li><strong>npm / pnpm / yarn interop</strong>: detects their lockfiles, never modifies them.</li>
+              </ul>
+              <div class="shim-cloud" aria-label="Built-in shim modules">
+                <span>fs</span><span>path</span><span>os</span><span>process</span><span>buffer</span><span>events</span><span>util</span><span>crypto</span><span>url</span><span>querystring</span><span>assert</span><span>timers</span><span>timers/promises</span><span>string_decoder</span><span>zlib</span><span>stream</span><span>child_process</span><span>tty</span><span>readline</span><span>setImmediate</span><span>Buffer</span>
+              </div>
+            </div>
+
+            <div class="compare-col limit">
+              <h3>Limitations</h3>
+              <ul class="check-list limit">
+                <li><strong>No native C++ addons.</strong> Packages shipping <code>binding.gyp</code>, prebuilt <code>.node</code> binaries, or platform packages, <code>sharp</code>, <code>better-sqlite3</code>, <code>bcrypt</code>, <code>esbuild</code>, are <span class="verdict verdict-bad">INCOMPATIBLE</span>.</li>
+                <li><strong>No full Node <code>http</code>/<code>https</code> server parity.</strong> Code built on <code>http.createServer</code> (Express, Koa, Fastify) is flagged. Use Web <code>Request</code>/<code>Response</code> handlers (<code>hono</code>).</li>
+                <li><strong>No <code>net</code>, <code>tls</code>, or <code>dgram</code> socket parity.</strong> Use global <code>WebSocket</code> and <code>fetch</code>.</li>
+                <li><strong>No <code>worker_threads</code>, <code>vm</code>, <code>cluster</code>, or <code>v8</code>.</strong> Packages importing these are <span class="verdict verdict-bad">INCOMPATIBLE</span>.</li>
+                <li><strong>Static analysis.</strong> A package can pass the check and fail at runtime on behavior the scanner cannot see.</li>
+                <li><strong>Official runtime archives</strong> target Windows x64 and macOS x64/arm64. Linux builds need a runtime via <code>--runtime</code> or <code>txpm.build.json#runtimes</code>.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- QUICK LINKS CTA -->
+      <section class="section" id="explore">
+        <div class="container">
+          <div class="cta">
+            <div>
+              <h2>Docs &amp; AI skill</h2>
+              <p>CLI reference, checker details, shims, builds, caching. <a href="skill.md">skill.md</a> is a single-file guide for AI coding agents.</p>
+            </div>
+            <div class="btn-row">
+              <a class="btn btn-primary" href="#/docs">Open docs <span aria-hidden="true">→</span></a>
+              <a class="btn" href="skill.md">skill.md</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ========================================================== REGISTRY -->
+    <div class="view" id="view-registry">
+      <div class="container page-wrap">
+        <div class="page-head">
+          <h1>Registry</h1>
+          <p class="page-lead">Packages txpm checked and found compatible (<span class="verdict verdict-native">NATIVE</span> or <span class="verdict verdict-shim">NEEDS_SHIM</span>). <span class="verdict verdict-bad">INCOMPATIBLE</span> packages are hidden; search for one by exact name to open its page. Search also queries the npm registry, results outside the index are marked <code>unchecked</code>.</p>
+        </div>
+
+        <div class="registry-toolbar">
+          <div class="search-shell registry-search-shell" data-search-shell>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
+            <input type="search" id="registrySearch" placeholder="Filter compatible packages…" autocomplete="off" spellcheck="false" aria-label="Filter registry">
+          </div>
+          <div class="filter-group" role="group" aria-label="Filter by verdict">
+            <button class="filter-btn active" type="button" data-verdict-filter="ALL">All</button>
+            <button class="filter-btn" type="button" data-verdict-filter="NATIVE">NATIVE</button>
+            <button class="filter-btn" type="button" data-verdict-filter="NEEDS_SHIM">NEEDS_SHIM</button>
+          </div>
+          <span class="registry-count" id="registryCount">Loading registry…</span>
+        </div>
+
+        <div class="reg-notice-slot" id="registryNotice"></div>
+
+        <div class="pkg-table-wrap" id="registryTableWrap">
+          <table class="pkg-table" aria-label="Compatible packages">
+            <thead>
+              <tr>
+                <th scope="col">Package</th>
+                <th scope="col">Version</th>
+                <th scope="col">Verdict</th>
+                <th scope="col">Links</th>
+              </tr>
+            </thead>
+            <tbody id="registryBody">
+              <tr><td colspan="4"><div class="pkg-notes">Loading <code>data/packages.json</code>…</div></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="empty-state" id="registryEmpty">
+          <h3>No compatible packages match</h3>
+          <p>Try a different filter or search term. To inspect an incompatible package, use the search box above; its page shows the block reasons and alternatives.</p>
+          <div class="btn-row" style="justify-content:center">
+            <button class="btn btn-sm" type="button" data-verdict-filter="ALL">Show all compatible</button>
+            <a class="btn btn-sm btn-primary" href="#/">Search from home</a>
+          </div>
+        </div>
+
+        <p class="registry-foot" id="registryFoot">Verdicts are static analysis of the published tarball. Always re-run <code>txpm check &lt;pkg&gt;</code> for the latest release.</p>
+      </div>
+    </div>
+
+    <!-- ======================================================== BENCHMARKS -->
+    <div class="view" id="view-benchmarks">
+      <div class="container page-wrap">
+        <div class="page-head">
+          <h1>Benchmarks</h1>
+          <p class="page-lead">Test data from <code>bench/scan.js</code>: <code>txpm check</code> run against a sample of npm, JSR, and esm.sh packages. Not the registry.</p>
+        </div>
+        <div id="benchmarksBody">
+          <div class="pkg-notes loading-dots">Loading benchmark data</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- =========================================================== PACKAGE -->
+    <div class="view" id="view-package">
+      <div class="container page-wrap">
+        <div id="packageBody"></div>
+      </div>
+    </div>
+
+    <!-- ============================================================ DOCS -->
+    <div class="view" id="view-docs">
+      <div class="container docs-layout">
+        <aside class="docs-sidebar" aria-label="Documentation sections">
+          <a class="sidebar-back" href="#/">← Back to home</a>
+          <p class="sidebar-label">Documentation</p>
+          <nav class="sidebar-nav" id="docsNav">
+            <a class="sidebar-link" href="#/docs/getting-started" data-doc-link="getting-started">Getting Started</a>
+            <a class="sidebar-link" href="#/docs/cli" data-doc-link="cli">CLI Reference</a>
+            <a class="sidebar-link" href="#/docs/checker" data-doc-link="checker">Checker &amp; Alternatives</a>
+            <a class="sidebar-link" href="#/docs/registries" data-doc-link="registries">Multi-Registry Support</a>
+            <a class="sidebar-link" href="#/docs/shims" data-doc-link="shims">Lazy &amp; Custom Shims</a>
+            <a class="sidebar-link" href="#/docs/build" data-doc-link="build">Building Binaries</a>
+            <a class="sidebar-link" href="#/docs/interop" data-doc-link="interop">npm / pnpm / yarn</a>
+            <a class="sidebar-link" href="#/docs/caching" data-doc-link="caching">Caching &amp; Local Registry</a>
+          </nav>
+          <div class="sidebar-extra">
+            <p class="sidebar-label" style="padding:0 8px; margin-bottom:2px">For AI agents</p>
+            <a href="skill.md">skill.md</a>
+          </div>
+        </aside>
+
+        <div class="docs-main" id="docsMain">
+          <div class="docs-hero">
+            <h1>Documentation</h1>
+            <p>txpm 0.1.0 for txiki.js (QuickJS-ng). <a href="skill.md">skill.md</a> is a compact version for AI coding agents.</p>
+          </div>
+
+          <!-- 01 -->
+          <article class="docs-section" id="doc-getting-started" data-doc="getting-started">
+            <h2>Getting Started</h2>
+            <p>txpm ships as a standalone executable and also runs from source with <code>tjs</code>. Either way it needs a txiki.js runtime, which the installers fetch from the official <a href="https://github.com/saghul/txiki.js/releases" target="_blank" rel="noopener noreferrer">saghul/txiki.js</a> releases.</p>
+
+            <h3>Windows (PowerShell 5.1+)</h3>
+            <div class="code-block">
+              <pre><code>irm https://raw.githubusercontent.com/ainzowl/txpm/main/install.ps1 | iex</code></pre>
+              <button class="copy-btn" type="button" data-copy aria-label="Copy Windows install command">Copy</button>
+            </div>
+            <p>The script detects <code>x86_64</code>, downloads <code>txiki-windows-x86_64.zip</code>, extracts <code>tjs.exe</code> into <code>%USERPROFILE%\.txpm\bin</code>, installs the compiled <code>txpm.exe</code> from <a href="https://github.com/ainzowl/txpm/releases" target="_blank" rel="noopener noreferrer">GitHub Releases</a> when available, and adds the folder to your user <code>PATH</code>. Open a new terminal afterwards. Options are available when the script is run locally: <code>-Version &lt;tag&gt;</code>, <code>-InstallDir &lt;dir&gt;</code>, <code>-NoPath</code>, <code>-NoTxpm</code>.</p>
+
+            <h3>macOS and Linux (POSIX <code>sh</code>)</h3>
+            <div class="code-block">
+              <pre><code>curl -fsSL https://raw.githubusercontent.com/ainzowl/txpm/main/install.sh | sh</code></pre>
+              <button class="copy-btn" type="button" data-copy aria-label="Copy shell install command">Copy</button>
+            </div>
+            <p>Installs into <code>${TXPM_INSTALL_DIR:-$HOME/.txpm/bin}</code>, prefers the compiled <code>txpm</code> binary from <a href="https://github.com/ainzowl/txpm/releases" target="_blank" rel="noopener noreferrer">GitHub Releases</a>, otherwise writes a wrapper that runs <code>src/cli.js</code>, and appends the folder to your <code>.profile</code>, <code>.bashrc</code>, and <code>.zshrc</code>. Local flags: <code>--version &lt;tag&gt;</code>, <code>--no-path</code>, <code>--no-txpm</code>.</p>
+            <div class="doc-callout warn">
+              <p><strong>Linux note.</strong> Official txiki.js releases currently publish Windows and macOS archives. On Linux the installer expects an official <code>txiki-linux-x86_64.zip</code> / <code>txiki-linux-arm64.zip</code> asset; if none is published, build <code>tjs</code> from source and put it on your <code>PATH</code> (or in <code>~/.txpm/bin</code>).</p>
+            </div>
+
+            <h3>Keeping the runtime fresh</h3>
+            <div class="code-block">
+              <pre><code>txpm self-update</code></pre>
+              <button class="copy-btn" type="button" data-copy aria-label="Copy self-update command">Copy</button>
+            </div>
+            <p><code>self-update</code> re-downloads the latest txiki.js runtime for your OS and architecture into <code>~/.txpm/bin</code>. Other commands also check for a runtime and download it if missing.</p>
+
+            <h3>Quick start</h3>
+            <div class="code-block">
+              <pre><code># 1. Verify the install
+txpm --version
+
+# 2. Check a package before depending on it
+txpm check nanoid
+
+# 3. Add it to the current project
+txpm add nanoid
+
+# 4. Run your script with lazy shims
+txpm run start</code></pre>
+              <button class="copy-btn" type="button" data-copy aria-label="Copy quick start commands">Copy</button>
+            </div>
+            <p>Working from a checkout without installing: <code>tjs run src/cli.js &lt;command&gt;</code>. Building the binary yourself: <code>powershell -File build.ps1</code> on Windows or <code>sh build.sh</code> on POSIX, both run <code>tjs bundle</code> and <code>tjs compile</code> into <code>dist/</code>.</p>
+          </article>
+
+          <!-- 02 -->
+          <article class="docs-section" id="doc-cli" data-doc="cli" hidden>
+            <h2>CLI Reference</h2>
+            <p>Run <code>txpm --help</code> or <code>txpm --version</code> at any time. Commands exit with <code>0</code> on success, <code>2</code> when an <span class="verdict verdict-bad">INCOMPATIBLE</span> verdict is the result of a check, and <code>1</code> on usage or runtime errors.</p>
+
+            <h3>Commands</h3>
+            <div class="doc-table-wrap">
+              <table class="doc-table">
+                <thead><tr><th>Command</th><th>What it does</th></tr></thead>
+                <tbody>
+                  <tr><td class="cmd">txpm check</td><td>No arguments: scans the project's own source files plus <code>dependencies</code> and <code>optionalDependencies</code>, prints a source report and a dependency verdict table. Alias: <code>txpm c</code>.</td></tr>
+                  <tr><td class="cmd">txpm check &lt;pkg&gt;[@version]</td><td>Checks a single spec (npm, <code>jsr:@scope/pkg</code>, or <code>esm:pkg</code>). Prints the manifest summary, imports, globals, verdict, and alternatives.</td></tr>
+                  <tr><td class="cmd">txpm add &lt;pkg&gt;[@version]</td><td>Checks first, refuses <span class="verdict verdict-bad">INCOMPATIBLE</span> packages unless <code>--force</code>, then installs into <code>./node_modules</code> and updates <code>package.json</code> + <code>txpm.lock</code>. Alias: <code>txpm i</code>. Also accepts <code>jsr:</code> and <code>esm:</code> specs.</td></tr>
+                  <tr><td class="cmd">txpm install</td><td>Installs every dependency from <code>package.json</code> that is not already present at a satisfying version. Skips work already done by another package manager's lockfile.</td></tr>
+                  <tr><td class="cmd">txpm run &lt;script&gt; [args...]</td><td>Runs a <code>package.json</code> script with <code>node_modules/.bin</code> prepended to <code>PATH</code>. Rewrites <code>node &lt;file&gt;</code> to <code>tjs run</code>; a direct <code>node/tsx/ts-node script.js</code> script runs through the lazy shim runner.</td></tr>
+                  <tr><td class="cmd">txpm start [args...]</td><td>Shortcut for <code>txpm run start</code>.</td></tr>
+                  <tr><td class="cmd">txpm exec &lt;file.js&gt; [args...]</td><td>Runs any script file with <code>tjs</code> and lazy shims, without needing a <code>package.json</code> script. Alias: <code>run-file</code>.</td></tr>
+                  <tr><td class="cmd">txpm dlx &lt;pkg&gt;[@version] [args...]</td><td>One-off CLI execution (npx-style): checks the package, caches it under <code>~/.txpm/dlx/&lt;pkg&gt;@&lt;ver&gt;</code>, resolves its <code>bin</code>, and runs it with lazy shims. Alias: <code>txpm x</code>. Supports npm and <code>jsr:</code> specs.</td></tr>
+                  <tr><td class="cmd">txpm use &lt;npm|pnpm|yarn&gt;</td><td>Records your preferred package manager in <code>package.json#txpm.packageManager</code> and warns if a foreign lockfile is present.</td></tr>
+                  <tr><td class="cmd">txpm build [entry.js]</td><td>Bundles once and compiles a standalone executable per target. See <a href="#/docs/build">Building Standalone Binaries</a>.</td></tr>
+                  <tr><td class="cmd">txpm cache ls</td><td>Shows check/meta/store sizes, tracked projects, and local registry package count. Alias: <code>list</code>, or just <code>txpm cache</code>.</td></tr>
+                  <tr><td class="cmd">txpm cache clean</td><td>Deletes <code>~/.txpm/cache</code> and <code>~/.txpm/store</code> and prunes stale entries from <code>~/.txpm/registry.json</code>. Aliases: <code>clear</code>, <code>prune</code>.</td></tr>
+                  <tr><td class="cmd">txpm self-update</td><td>Re-downloads the latest txiki.js runtime into <code>~/.txpm/bin</code>. Alias: <code>selfupdate</code>.</td></tr>
+                  <tr><td class="cmd">txpm --help · --version</td><td>Print usage or <code>txpm &lt;version&gt; (txiki.js &lt;version&gt;)</code>.</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h3>Global flags</h3>
+            <div class="doc-table-wrap">
+              <table class="doc-table">
+                <thead><tr><th>Flag</th><th>Applies to</th><th>Effect</th></tr></thead>
+                <tbody>
+                  <tr><td class="mono">--force</td><td><code>add</code>, <code>dlx</code></td><td>Install or run an <span class="verdict verdict-bad">INCOMPATIBLE</span> package anyway. The check report is still printed.</td></tr>
+                  <tr><td class="mono">--json</td><td><code>check</code></td><td>Machine-readable output. Single-package check emits name, version, verdict, source, native reasons, imports, globals, CJS/ESM flags, scanned files, alternatives, and hints. Project check emits <code>project</code>, <code>dependencies</code>, and <code>skippedDev</code>.</td></tr>
+                  <tr><td class="mono">--dev</td><td><code>check</code> (project scan)</td><td>Include <code>devDependencies</code>. Alias: <code>--all</code>. Without it, dev dependencies are counted and skipped with a hint.</td></tr>
+                  <tr><td class="mono">--no-cache</td><td>Global</td><td>Bypass reads and writes for the check cache, metadata cache, tarball store, and local registry. For <code>dlx</code> it also removes the downloaded package afterwards.</td></tr>
+                  <tr><td class="mono">--pm &lt;tool&gt;</td><td><code>add</code>, <code>install</code></td><td>After txpm's compatibility gate, delegate to <code>npm</code>, <code>pnpm</code>, or <code>yarn</code> (alias <code>-p</code>). Not available on <code>jsr:</code> / <code>esm:</code> adds.</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h3>Environment</h3>
+            <div class="doc-table-wrap">
+              <table class="doc-table">
+                <thead><tr><th>Variable</th><th>Effect</th></tr></thead>
+                <tbody>
+                  <tr><td class="mono">TXPM_REGISTRY</td><td>Override the npm registry base URL (default <code>https://registry.npmjs.org</code>). Tarball URLs pointing at the default registry are rewritten to the mirror. <code>npm_config_registry</code> is honored as a fallback.</td></tr>
+                  <tr><td class="mono">NO_COLOR / FORCE_COLOR</td><td>Disable or force ANSI colors in command output. TTY detection is automatic.</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+
+          <!-- 03 -->
+          <article class="docs-section" id="doc-checker" data-doc="checker" hidden>
+            <h2>Compatibility Checker &amp; Alternatives</h2>
+            <p>The checker is fully static. Metadata comes from the registry, the tarball is decompressed in memory with <code>DecompressionStream("gzip")</code>, parsed by txpm's own tar reader, and scanned by a small JavaScript lexer that strips comments while preserving strings. Nothing is executed.</p>
+
+            <h3>The three verdicts</h3>
+            <div class="doc-table-wrap">
+              <table class="doc-table">
+                <thead><tr><th>Verdict</th><th>Meaning</th><th>Typical signals</th></tr></thead>
+                <tbody>
+                  <tr><td><span class="verdict verdict-native">NATIVE</span></td><td>Pure ESM that only needs Web Standards. Runs on txiki.js as-is, with no shims.</td><td>ESM entry, no <code>node:*</code> imports, no Node-only globals, no native signals.</td></tr>
+                  <tr><td><span class="verdict verdict-shim">NEEDS_SHIM</span></td><td>Works once Node built-ins, Node globals, or CJS interop are mapped to the lazy shims.</td><td><code>require()</code>/<code>module.exports</code>, <code>process</code>, <code>Buffer</code>, <code>fs</code>, <code>path</code>, <code>events</code>, <code>stream</code>, <code>zlib</code>, …</td></tr>
+                  <tr><td><span class="verdict verdict-bad">INCOMPATIBLE</span></td><td>Needs a native C++ addon or a Node-only API that txiki.js cannot provide.</td><td><code>binding.gyp</code>, C/C++ sources, <code>.node</code> loads, <code>node-gyp</code> scripts, platform binary packages, hard built-ins.</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h3>How a package is scanned</h3>
+            <ol class="doc-steps">
+              <li><strong>Entry resolution.</strong> The analyzer reads <code>exports</code> (picking <code>import</code>/<code>module</code>/<code>browser</code>/<code>default</code> targets first, <code>require</code> separately), <code>module</code>, and <code>main</code>. Relative imports are followed breadth-first, up to 400 files.</li>
+              <li><strong>Built-in imports.</strong> Each specifier, bare or <code>node:</code>-prefixed, is sorted into <em>shimmable</em> or <em>hard</em>. Shimmable: <code>assert</code>, <code>buffer</code>, <code>child_process</code>, <code>console</code>, <code>constants</code>, <code>crypto</code>, <code>dgram</code>, <code>dns</code>, <code>events</code>, <code>fs</code>, <code>http</code>, <code>http2</code>, <code>https</code>, <code>net</code>, <code>os</code>, <code>path</code>, <code>process</code>, <code>querystring</code>, <code>readline</code>, <code>stream</code>, <code>string_decoder</code>, <code>sys</code>, <code>timers</code>, <code>tls</code>, <code>url</code>, <code>util</code>, <code>zlib</code>. Hard: <code>async_hooks</code>, <code>cluster</code>, <code>diagnostics_channel</code>, <code>domain</code>, <code>inspector</code>, <code>module</code>, <code>perf_hooks</code>, <code>punycode</code>, <code>repl</code>, <code>sea</code>, <code>sqlite</code>, <code>test</code>, <code>trace_events</code>, <code>tty</code>, <code>v8</code>, <code>vm</code>, <code>wasi</code>, <code>worker_threads</code>.</li>
+              <li><strong>Node-only globals.</strong> Identifier counts for <code>process</code>, <code>Buffer</code>, <code>__dirname</code>, <code>__filename</code>, <code>require</code>, <code>module</code>, <code>exports</code>, <code>global</code>, and <code>setImmediate</code>, ignoring declarations, property accesses, and import aliases.</li>
+              <li><strong>CJS detection.</strong> <code>require()</code> imports or <code>module.exports</code>/<code>exports.x =</code> mark the package as CommonJS, which requires the shim host.</li>
+              <li><strong>Native signals.</strong> <code>gypfile: true</code>, a shipped <code>binding.gyp</code> or C/C++ source, dependencies on <code>node-gyp</code>, <code>node-pre-gyp</code>, <code>@mapbox/node-pre-gyp</code>, <code>cmake-js</code>, or <code>prebuild-install</code>, install scripts invoking gyp/cmake/prebuild, a <code>binary</code> field, platform-specific optional dependencies (<code>@img/sharp-win32-x64</code>, <code>@esbuild/linux-x64</code>, …), and <code>.node</code>/<code>process.dlopen</code> usage.</li>
+              <li><strong>Verdict.</strong> Any native signal or hard import → <span class="verdict verdict-bad">INCOMPATIBLE</span>. Otherwise any shim import, Node global, CJS, or non-ESM package → <span class="verdict verdict-shim">NEEDS_SHIM</span>. Otherwise <span class="verdict verdict-native">NATIVE</span>.</li>
+            </ol>
+            <p>Type-only packages (<code>@types/*</code>, names ending in <code>-types</code>, and <code>types</code>) short-circuit to <span class="verdict verdict-native">NATIVE</span> with the note “types only, skipped” and are never downloaded.</p>
+
+            <h3>Project source scanning</h3>
+            <p><code>txpm check</code> with no arguments also scans <em>your</em> code, not just dependencies. It walks root-level JS/TS files plus <code>src/</code> and <code>lib/</code>, follows <code>package.json</code> entry points (<code>main</code>, <code>module</code>, <code>bin</code>, <code>exports</code>), and skips <code>node_modules</code>, <code>dist</code>, <code>build</code>, <code>.git</code>, <code>.txpm</code>, <code>.tmp</code>, <code>coverage</code>, <code>out</code>, and <code>*.d.ts</code> declaration files. Reported findings:</p>
+            <ul>
+              <li><strong>Bun-only</strong> → <span class="verdict verdict-bad">INCOMPATIBLE</span>: <code>bun</code>, <code>bun:*</code> imports, and the <code>Bun</code> global.</li>
+              <li><strong>Deno-only</strong> → <span class="verdict verdict-bad">INCOMPATIBLE</span>: <code>jsr:</code>, <code>npm:</code>, <code>deno:</code> specifiers and the <code>Deno</code> global.</li>
+              <li><strong>Browser DOM</strong> → <span class="verdict verdict-bad">INCOMPATIBLE</span>: <code>document</code>, <code>window</code>, <code>localStorage</code>, <code>sessionStorage</code>, <code>indexedDB</code>, <code>HTMLElement</code>, <code>navigator.serviceWorker</code>.</li>
+              <li><strong>Hard Node</strong> → <span class="verdict verdict-bad">INCOMPATIBLE</span>: e.g. <code>node:net</code>, <code>node:tls</code>, <code>node:dgram</code>, <code>node:http2</code>, <code>node:worker_threads</code>, <code>node:vm</code>, or <code>process.dlopen</code>.</li>
+              <li><strong>Shim-able Node</strong> → <span class="verdict verdict-shim">NEEDS_SHIM</span>: <code>node:fs</code>, <code>node:path</code>, <code>node:crypto</code>, <code>node:stream</code>, <code>node:zlib</code>, <code>node:child_process</code>, <code>node:readline</code>, and the <code>process</code>, <code>Buffer</code>, <code>require</code>, <code>__dirname</code>, <code>__filename</code>, <code>setImmediate</code> globals.</li>
+            </ul>
+            <p>Each finding is printed with file path, line number, category, symbol, and reason. The overall project verdict is the worst finding found.</p>
+
+            <h3>Alternative suggestions</h3>
+            <p>When a check ends <span class="verdict verdict-bad">INCOMPATIBLE</span>, txpm attaches curated alternatives plus contextual hints (a native-build hint whenever native evidence was found, and a socket-parity hint when hard imports include <code>net</code>, <code>tls</code>, or <code>dgram</code>). Suggestions appear in the terminal report and in <code>--json</code> under <code>alternatives</code> and <code>hints</code>. Because suggestions are only attached to <span class="verdict verdict-bad">INCOMPATIBLE</span> verdicts, a package that currently checks as <span class="verdict verdict-shim">NEEDS_SHIM</span>, for example <code>express</code>, <code>ws</code>, or <code>node-fetch</code>, will not show its entry unless it is flagged incompatible.</p>
+            <div class="doc-table-wrap">
+              <table class="doc-table">
+                <thead><tr><th>Package(s)</th><th>Suggested alternative</th><th>Why</th></tr></thead>
+                <tbody>
+                  <tr><td class="mono">sharp, canvas, jimp, gm, node-canvas, skia-canvas</td><td><code>@jsquash/webp</code>, <code>@jsquash/png</code>, <code>imagescript</code></td><td>No libvips/native C++ bindings, use WASM image codecs or pure JS.</td></tr>
+                  <tr><td class="mono">better-sqlite3, sqlite3, sql.js, node-sqlite3</td><td><code>tjs:sqlite</code></td><td>SQLite is built into txiki.js natively.</td></tr>
+                  <tr><td class="mono">bcrypt, bcryptjs, argon2, scrypt</td><td><code>crypto.subtle</code>, <code>jose</code>, pure-JS hash libs</td><td>No native addons, use WebCrypto subtle or pure JS.</td></tr>
+                  <tr><td class="mono">express, fastify, koa, restify, hapi, @hapi/hapi</td><td><code>hono</code>, <code>itty-router</code></td><td>Built on Web <code>Request</code>/<code>Response</code> (fetch-style handlers).</td></tr>
+                  <tr><td class="mono">ws</td><td>global <code>WebSocket</code></td><td>WebSocket is built into txiki.js.</td></tr>
+                  <tr><td class="mono">node-fetch, got, superagent, request, axios, undici, cross-fetch</td><td>global <code>fetch</code></td><td>fetch is built into txiki.js.</td></tr>
+                  <tr><td class="mono">dotenv, dotenv-expand</td><td><code>tjs.env</code>, a tiny parser</td><td><code>tjs.env</code> is built in.</td></tr>
+                  <tr><td class="mono">chalk, ora, kleur, ansi-colors</td><td><code>picocolors</code>, raw ANSI escapes</td><td>Zero dependencies, pure JS.</td></tr>
+                  <tr><td class="mono">puppeteer, puppeteer-core, playwright, playwright-core</td><td>native CDP over <code>WebSocket</code></td><td>Drive the browser through the DevTools Protocol.</td></tr>
+                  <tr><td class="mono">bcrypt-nodejs, node-gyp-build</td><td>pure-JS or WASM alternatives</td><td>Avoid native build tooling.</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h3>Example output</h3>
+            <div class="code-block">
+              <pre><code>$ txpm check better-sqlite3
+better-sqlite3@11.0.0
+  manifest : type=commonjs, ESM=no, native=yes
+             ✗ ships C/C++ sources
+  imports  : hard Node-only module(1)
+  globals  : no Node-only globals
+  scanned  : 5 file(s), CJS detected
+  verdict  : INCOMPATIBLE — native C++ addon or hard Node-only APIs
+  Alternatives:
+    · tjs:sqlite — built into txiki.js natively (tjs:sqlite)
+    · hint: native build detected — look for a pure-JS or WASM alternative</code></pre>
+              <button class="copy-btn" type="button" data-copy aria-label="Copy example output">Copy</button>
+            </div>
+          </article>
+
+          <!-- 04 -->
+          <article class="docs-section" id="doc-registries" data-doc="registries" hidden>
+            <h2>Multi-Registry Support (npm, JSR, esm.sh)</h2>
+            <p>One spec syntax selects the source. Regardless of where a package comes from, it goes through the same static analyzer, the same check cache, and the same lazy shim host.</p>
+            <div class="doc-table-wrap">
+              <table class="doc-table">
+                <thead><tr><th>Spec</th><th>Source</th><th>Supported by</th></tr></thead>
+                <tbody>
+                  <tr><td class="cmd">pkg[@version]</td><td>npm, <code>registry.npmjs.org</code> or <code>TXPM_REGISTRY</code></td><td><code>check</code>, <code>add</code>, <code>install</code>, <code>dlx</code></td></tr>
+                  <tr><td class="cmd">jsr:@scope/pkg[@version]</td><td>JSR via <code>jsr.io</code> metadata and the npm-compatible <code>npm.jsr.io</code> tarballs</td><td><code>check</code>, <code>add</code>, <code>dlx</code></td></tr>
+                  <tr><td class="cmd">esm:pkg[@version]</td><td>esm.sh ESM bundle (also accepts <code>https://esm.sh/&lt;pkg&gt;</code>)</td><td><code>check</code>, <code>add</code></td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h3>npm</h3>
+            <div class="code-block">
+              <pre><code>txpm check nanoid
+txpm check zod@^4
+txpm add nanoid@5.0.7</code></pre>
+              <button class="copy-btn" type="button" data-copy aria-label="Copy npm examples">Copy</button>
+            </div>
+            <p>Dist-tags (<code>latest</code>, <code>next</code>, …) and semver ranges (<code>^</code>, <code>~</code>, <code>&gt;=</code>, <code>||</code>, hyphen ranges, <code>1.x</code>) are resolved with txpm's built-in semver matcher. Exact versions hit <code>/&lt;pkg&gt;/&lt;version&gt;</code> directly; ranges use the abbreviated packument. Tarballs are verified against the registry's SRI <code>integrity</code> before use.</p>
+
+            <h3>JSR, <code>jsr:@scope/pkg</code></h3>
+            <div class="code-block">
+              <pre><code>txpm check jsr:@std/path
+txpm add jsr:@std/path@^1.0.5</code></pre>
+              <button class="copy-btn" type="button" data-copy aria-label="Copy JSR examples">Copy</button>
+            </div>
+            <p>JSR packages are pure ESM by design, which makes them a strong fit for txiki.js. txpm resolves versions from <code>https://jsr.io/@scope/name/meta.json</code>, downloads the tarball published under <code>@jsr/&lt;scope&gt;__&lt;name&gt;</code> on <code>npm.jsr.io</code>, scans it like any other package, and reports <code>(jsr)</code> in the output. <code>txpm add jsr:@std/path</code> extracts into <code>node_modules/@std/path</code> and records <code>"@std/path": "jsr:^1.0.5"</code> in <code>package.json#dependencies</code>.</p>
+
+            <h3>esm.sh, <code>esm:pkg</code></h3>
+            <div class="code-block">
+              <pre><code>txpm check esm:nanoid
+txpm check https://esm.sh/nanoid@5
+txpm add esm:nanoid</code></pre>
+              <button class="copy-btn" type="button" data-copy aria-label="Copy esm.sh examples">Copy</button>
+            </div>
+            <p>esm.sh serves pre-bundled ESM, but the bundle is <strong>not guaranteed to be txiki.js-compatible</strong>: it may still import Node built-ins or rely on globals. txpm therefore fetches the bundle, follows the redirect to the pinned version, and runs the full static analyzer over the returned JavaScript. <code>txpm add esm:nanoid</code> writes the bundle to <code>node_modules/&lt;pkg&gt;/index.js</code> with a generated <code>package.json</code> (<code>"type": "module"</code>) and records <code>"nanoid": "esm:nanoid"</code>.</p>
+
+            <div class="doc-callout">
+              <p><strong>Restoring dependencies.</strong> <code>txpm install</code> currently walks <code>package.json#dependencies</code> through the npm registry. For a project containing <code>jsr:</code> or <code>esm:</code> entries, re-run the matching <code>txpm add</code> command to restore those packages (they are also found in <code>node_modules</code> without any network by <code>txpm check</code>).</p>
+            </div>
+            <div class="doc-callout">
+              <p><strong>Specs and the project checker.</strong> A project source file that imports <code>"jsr:..."</code> or <code>"npm:..."</code> directly is Deno-style and flagged <span class="verdict verdict-bad">INCOMPATIBLE</span> by the source scanner. Install JSR packages with <code>txpm add jsr:@scope/pkg</code> and import them under their normal name (<code>@std/path</code>) instead.</p>
+            </div>
+          </article>
+
+          <!-- 05 -->
+          <article class="docs-section" id="doc-shims" data-doc="shims" hidden>
+            <h2>Lazy Shims &amp; Custom Shims</h2>
+            <p>txpm does not patch the runtime or preload a Node compatibility layer. It crawls the import graph of the file it is about to run or bundle, and injects only the aliases and globals that graph actually uses. If nothing needs a shim, nothing is injected, a pure-JS project pays zero cost.</p>
+
+            <h3>How lazy injection works</h3>
+            <ul>
+              <li><strong>At run time</strong> (<code>run</code>, <code>start</code>, <code>exec</code>, <code>dlx</code>, <code>.bin</code> wrappers): the import graph is scanned and a minimal import map is passed to the shim runner via <code>TXPM_RUN_CONFIG</code>. With no matches, txpm execs <code>tjs run &lt;file&gt;</code> directly, with no runner at all.</li>
+              <li><strong>At build time</strong> (<code>txpm build</code>): detected modules become esbuild <code>--alias:node:&lt;mod&gt;=&lt;shim&gt;</code> flags, and detected globals become a generated <code>--inject</code> file that exports them as <code>globalThis</code> properties.</li>
+              <li><strong>Shim source location</strong>: <code>~/.txpm/shims/</code> is rewritten from the embedded sources each time txpm runs, so the shims always match the txpm version.</li>
+              <li><strong>Bare and <code>node:</code>-prefixed</strong> specifiers are both mapped, as are the subpath modules <code>timers/promises</code> and <code>stream/promises</code>.</li>
+            </ul>
+
+            <h3>The 21 built-in shims</h3>
+            <div class="shim-grid">
+              <code>fs</code><code>path</code><code>os</code><code>process</code><code>buffer</code><code>events</code><code>util</code><code>crypto</code><code>url</code><code>querystring</code><code>assert</code><code>timers</code><code>timers/promises</code><code>string_decoder</code><code>zlib</code><code>stream</code><code>child_process</code><code>tty</code><code>readline</code><code>setImmediate</code><code>Buffer</code>
+            </div>
+            <div class="doc-table-wrap">
+              <table class="doc-table">
+                <thead><tr><th>Shim</th><th>Highlights</th></tr></thead>
+                <tbody>
+                  <tr><td class="mono">fs</td><td>Promise-based <code>readFile</code>, <code>writeFile</code>, <code>stat</code>, <code>mkdir</code>, <code>readdir</code>, <code>rm</code>, <code>copyFile</code>, <code>mkdtemp</code>, … over <code>tjs.*</code>, plus sync variants backed by libc through <code>tjs:ffi</code>. Exposes <code>fs.promises</code> and <code>fs.constants</code>.</td></tr>
+                  <tr><td class="mono">path</td><td>Re-exports <code>tjs:path</code>: <code>join</code>, <code>resolve</code>, <code>dirname</code>, <code>basename</code>, <code>extname</code>, <code>relative</code>, <code>parse</code>, <code>format</code>, <code>sep</code>, <code>posix</code>, <code>win32</code>, …</td></tr>
+                  <tr><td class="mono">os</td><td><code>platform</code>, <code>arch</code>, <code>homedir</code>, <code>tmpdir</code>, <code>EOL</code>, <code>cpus</code>, <code>uptime</code>, <code>hostname</code>, <code>userInfo</code>, <code>networkInterfaces</code>.</td></tr>
+                  <tr><td class="mono">process</td><td>Node-style <code>process</code> over <code>tjs.env</code>/<code>tjs.args</code>: <code>env</code>, <code>argv</code>, <code>cwd</code>, <code>platform</code>, <code>arch</code>, <code>stdout</code>/<code>stderr</code>, <code>nextTick</code>, <code>exit</code>.</td></tr>
+                  <tr><td class="mono">buffer</td><td><code>Buffer</code> extends <code>Uint8Array</code> with <code>from</code>, <code>alloc</code>, <code>allocUnsafe</code>, <code>isBuffer</code>, <code>concat</code>, <code>byteLength</code>, and utf8/base64/hex/latin1 encoding.</td></tr>
+                  <tr><td class="mono">events</td><td><code>EventEmitter</code>: <code>on</code>, <code>off</code>, <code>once</code>, <code>emit</code>, <code>prependListener</code>, <code>removeAllListeners</code>, <code>listeners</code>, <code>listenerCount</code>, <code>eventNames</code>.</td></tr>
+                  <tr><td class="mono">util</td><td><code>promisify</code>, <code>callbackify</code>, <code>inherits</code>, <code>format</code>, <code>inspect</code>, <code>isDeepStrictEqual</code>, <code>deprecate</code>.</td></tr>
+                  <tr><td class="mono">crypto</td><td><code>randomBytes</code>, <code>randomUUID</code>, <code>randomInt</code>, <code>randomFillSync</code>, <code>createHash</code>, <code>createHmac</code>, <code>pbkdf2Sync</code>, <code>timingSafeEqual</code>, and WebCrypto <code>subtle</code>/<code>webcrypto</code>.</td></tr>
+                  <tr><td class="mono">url</td><td>Web <code>URL</code>/<code>URLSearchParams</code>, <code>fileURLToPath</code>, <code>pathToFileURL</code>, legacy <code>parse</code>/<code>format</code>/<code>resolve</code>.</td></tr>
+                  <tr><td class="mono">querystring</td><td><code>parse</code>, <code>stringify</code>, <code>encode</code>, <code>decode</code>, <code>escape</code>, <code>unescape</code>.</td></tr>
+                  <tr><td class="mono">assert</td><td><code>ok</code>, <code>equal</code>, <code>strictEqual</code>, <code>deepStrictEqual</code>, <code>throws</code>, <code>rejects</code>, <code>doesNotThrow</code>, <code>fail</code>, <code>AssertionError</code>.</td></tr>
+                  <tr><td class="mono">timers / timers/promises</td><td><code>Timeout</code> handles, <code>setTimeout</code>/<code>setInterval</code>/<code>setImmediate</code> and promise variants.</td></tr>
+                  <tr><td class="mono">string_decoder</td><td><code>StringDecoder</code> for utf8, utf16le, latin1, ascii, hex, and base64 streaming.</td></tr>
+                  <tr><td class="mono">zlib</td><td><code>gzip</code>, <code>gunzip</code>, <code>deflate</code>, <code>inflate</code>, raw variants, and sync forms over Web <code>CompressionStream</code>/<code>DecompressionStream</code>.</td></tr>
+                  <tr><td class="mono">stream</td><td><code>Readable</code>, <code>Writable</code>, <code>Transform</code>, <code>PassThrough</code>, <code>pipeline</code>, <code>finished</code> bridging <code>EventEmitter</code> and Web Streams.</td></tr>
+                  <tr><td class="mono">child_process</td><td><code>spawn</code>, <code>execFile</code>, <code>exec</code>, <code>execFileSync</code> over <code>tjs.spawn</code>.</td></tr>
+                  <tr><td class="mono">tty</td><td><code>isatty(fd)</code>, <code>ReadStream</code>, <code>WriteStream</code> with terminal dimensions.</td></tr>
+                  <tr><td class="mono">readline</td><td><code>createInterface</code>, <code>question</code>, async line iteration over <code>tjs.stdin</code>.</td></tr>
+                  <tr><td class="mono">setImmediate · Buffer</td><td>Global shims used by <code>--inject</code> during builds so bare <code>setImmediate</code> and <code>Buffer</code> references resolve.</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h3>Custom and override shims</h3>
+            <p>Override a built-in shim or add one for a module txpm does not ship. Map a module name to a file path (relative to the project root) or a URL, in <code>txpm.build.json</code> or <code>package.json</code>. Keys may be bare (<code>fs</code>) or prefixed (<code>node:fs</code>); custom shims win over built-ins.</p>
+            <div class="code-block">
+              <pre><code>{
+  "shims": {
+    "fs": "./shims/my-fs.js",
+    "pg-native": "./shims/pg-native.js",
+    "node:timers": "https://example.com/timers-shim.js"
+  }
+}</code></pre>
+              <button class="copy-btn" type="button" data-copy aria-label="Copy txpm.build.json shims example">Copy</button>
+            </div>
+            <div class="code-block">
+              <pre><code>{
+  "name": "my-app",
+  "txpm": {
+    "shims": {
+      "net": "./shims/net-lite.js"
+    }
+  }
+}</code></pre>
+              <button class="copy-btn" type="button" data-copy aria-label="Copy package.json shims example">Copy</button>
+            </div>
+            <ul>
+              <li>A relative path that does not exist fails with a clear error naming the entry (<code>txpm.build.json#shims: custom shim for "net" not found: …</code>).</li>
+              <li>Both files are read when present; <code>package.json#txpm.shims</code> is applied first and <code>txpm.build.json#shims</code> second, so the build config wins on conflicts.</li>
+              <li>Custom shims participate in the same lazy detection as built-ins for <code>run</code>, <code>exec</code>, <code>dlx</code>, and <code>build</code>.</li>
+            </ul>
+          </article>
+
+          <!-- 06 -->
+          <article class="docs-section" id="doc-build" data-doc="build" hidden>
+            <h2>Building Standalone Binaries (<code>txpm build</code>)</h2>
+            <p><code>txpm build</code> produces one self-contained executable per target. It bundles your entry <strong>once</strong> with <code>tjs bundle</code> (esbuild), embeds the bundle as QuickJS-ng bytecode at the end of a txiki.js runtime binary, and writes a trailer so the runtime finds it at startup. The result needs no Node.js and no installed runtime.</p>
+
+            <div class="code-block">
+              <pre><code>txpm build                       # entry from package.json#main/bin, target = this host
+txpm build src/index.js          # explicit entry
+txpm build --target linux-x64    # cross-compile one target
+txpm build --all                 # every official target</code></pre>
+              <button class="copy-btn" type="button" data-copy aria-label="Copy build examples">Copy</button>
+            </div>
+
+            <h3>How the pipeline runs</h3>
+            <ol class="doc-steps">
+              <li><strong>Resolve config and entry.</strong> Load <code>txpm.build.json</code> (or <code>--config &lt;file&gt;</code>), resolve the entry from <code>--entry</code>, positional argument, config <code>entry</code>, <code>package.json#main</code>, then <code>package.json#bin</code>.</li>
+              <li><strong>Detect lazy shims.</strong> Crawl the entry graph and collect the node built-ins and globals actually used.</li>
+              <li><strong>Bundle once.</strong> Run <code>tjs bundle</code> with <code>--alias:node:&lt;mod&gt;=&lt;shim&gt;</code> flags and, if needed, a generated <code>--inject</code> file, into <code>&lt;outDir&gt;/.tmp/&lt;name&gt;.bundle.js</code>.</li>
+              <li><strong>Compile per target.</strong> Resolve the target runtime, compile the bundle with <code>tjs.engine.compile</code>/<code>serialize</code>, append bytecode plus the <code>tx1k1.js</code> trailer, chmod <code>755</code> on POSIX. A failure on one target does not stop the others.</li>
+              <li><strong>Report.</strong> A summary table lists every output path, target, size, and runtime source; failures are listed with reasons, and exit code is <code>2</code> for partial success, <code>1</code> if nothing built.</li>
+            </ol>
+
+            <h3>Targets</h3>
+            <p>Official target names are strict and lowercase:</p>
+            <div class="doc-table-wrap">
+              <table class="doc-table">
+                <thead><tr><th>Official target</th><th>CLI aliases</th><th>Output name (host-only build)</th><th>Output name (multi/non-host)</th></tr></thead>
+                <tbody>
+                  <tr><td class="mono">win32-x64</td><td><code>windows</code>, <code>win</code>, <code>win32</code></td><td><code>&lt;name&gt;.exe</code></td><td><code>&lt;name&gt;-win32-x64.exe</code></td></tr>
+                  <tr><td class="mono">linux-x64</td><td><code>linux</code></td><td><code>&lt;name&gt;</code></td><td><code>&lt;name&gt;-linux-x64</code></td></tr>
+                  <tr><td class="mono">linux-arm64</td><td><code>linux-arm</code>, <code>linuxarm</code></td><td><code>&lt;name&gt;</code></td><td><code>&lt;name&gt;-linux-arm64</code></td></tr>
+                  <tr><td class="mono">darwin-x64</td><td><code>macos-x64</code>, <code>darwin-intel</code>, <code>darwinintel</code></td><td><code>&lt;name&gt;</code></td><td><code>&lt;name&gt;-darwin-x64</code></td></tr>
+                  <tr><td class="mono">darwin-arm64</td><td><code>macos</code>, <code>mac</code>, <code>darwin</code>, <code>macos-arm64</code></td><td><code>&lt;name&gt;</code></td><td><code>&lt;name&gt;-darwin-arm64</code></td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p><code>--all</code> builds <code>win32-x64, linux-x64, linux-arm64, darwin-x64, darwin-arm64</code>. <code>--target</code> is comma-separated and repeatable. Aliases are accepted only on the CLI, <code>txpm.build.json</code> rejects them with a “did you mean …” hint. If no target is given, the build targets the current host.</p>
+
+            <h3>Runtime resolution order</h3>
+            <ol class="doc-steps">
+              <li><code>--runtime &lt;path|url&gt;</code> (single-target builds only). Accepts a plain <code>tjs</code> binary or a <code>.zip</code> archive, local or <code>https://</code>.</li>
+              <li><code>txpm.build.json#runtimes["&lt;target&gt;"]</code> (or an inline <code>{ "target": "…", "runtime": "…" }</code> entry inside <code>targets</code>).</li>
+              <li>Cached runtime at <code>~/.txpm/targets/&lt;target&gt;/tjs(.exe)</code>.</li>
+              <li>The latest official <a href="https://github.com/saghul/txiki.js/releases" target="_blank" rel="noopener noreferrer">saghul/txiki.js</a> release asset: <code>txiki-windows-x86_64.zip</code>, <code>txiki-macos-x86_64.zip</code>, <code>txiki-macos-arm64.zip</code>. The downloaded runtime is cached for next time.</li>
+            </ol>
+            <div class="doc-callout warn">
+              <p><strong>Linux targets.</strong> txiki.js does not publish Linux archives today, so <code>--target linux-x64</code> or <code>--target linux-arm64</code> expects a runtime you supply via <code>--runtime</code> or <code>txpm.build.json#runtimes</code>. Otherwise the build fails for that target with a message naming the missing asset.</p>
+            </div>
+
+            <h3>Build flags</h3>
+            <div class="doc-table-wrap">
+              <table class="doc-table">
+                <thead><tr><th>Flag</th><th>Default</th><th>Effect</th></tr></thead>
+                <tbody>
+                  <tr><td class="mono">--all</td><td>off</td><td>Build every official target.</td></tr>
+                  <tr><td class="mono">-t, --target &lt;list&gt;</td><td>host</td><td>Comma-separated and/or repeated targets; official names or friendly aliases.</td></tr>
+                  <tr><td class="mono">-e, --entry &lt;file&gt;</td><td>auto</td><td>Entry module. A bare positional argument works too.</td></tr>
+                  <tr><td class="mono">-o, --out-dir &lt;dir&gt;</td><td><code>dist</code></td><td>Output directory (also settable via <code>outDir</code> in config).</td></tr>
+                  <tr><td class="mono">-n, --name &lt;name&gt;</td><td>package name / entry basename</td><td>Binary base name. Unsafe filename characters are replaced with <code>-</code>.</td></tr>
+                  <tr><td class="mono">-r, --runtime &lt;path|url&gt;</td><td>-</td><td>Override the runtime for a single-target build. Rejected when multiple targets are selected.</td></tr>
+                  <tr><td class="mono">-c, --config &lt;file&gt;</td><td><code>txpm.build.json</code></td><td>Alternate build config. A missing explicit config is an error.</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h3><code>txpm.build.json</code> schema</h3>
+            <div class="code-block">
+              <pre><code>{
+  "entry": "src/index.js",
+  "name": "my-app",
+  "outDir": "dist",
+  "targets": [
+    "win32-x64",
+    "darwin-arm64",
+    { "target": "linux-x64", "runtime": "./runtime/tjs-linux-x64" }
+  ],
+  "runtimes": {
+    "darwin-x64": "https://example.com/txiki-macos-x86_64.zip"
+  },
+  "shims": {
+    "fs": "./shims/my-fs.js"
+  }
+}</code></pre>
+              <button class="copy-btn" type="button" data-copy aria-label="Copy txpm.build.json example">Copy</button>
+            </div>
+            <div class="doc-table-wrap">
+              <table class="doc-table">
+                <thead><tr><th>Field</th><th>Type</th><th>Notes</th></tr></thead>
+                <tbody>
+                  <tr><td class="mono">entry</td><td>string</td><td>Entry module path. Optional; overridden by <code>--entry</code> or positional argument.</td></tr>
+                  <tr><td class="mono">name</td><td>string</td><td>Binary base name. Optional; overridden by <code>--name</code>.</td></tr>
+                  <tr><td class="mono">outDir</td><td>string</td><td>Output directory. Optional; overridden by <code>--out-dir</code>.</td></tr>
+                  <tr><td class="mono">targets</td><td>array</td><td>Strings or <code>{ target, runtime }</code> objects. <strong>Canonical names only</strong>, aliases are rejected.</td></tr>
+                  <tr><td class="mono">runtimes</td><td>object</td><td>Map of canonical target → path or <code>https://</code> URL of a runtime binary or <code>.zip</code>. Keys are validated strictly.</td></tr>
+                  <tr><td class="mono">shims</td><td>object</td><td>Map of module name (bare or <code>node:</code>-prefixed) → project-relative file path or URL. See <a href="#/docs/shims">Lazy &amp; Custom Shims</a>.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Entry resolution order: <code>--entry</code> (or a positional argument), then <code>txpm.build.json#entry</code>, then <code>package.json#main</code>, then the first <code>package.json#bin</code> target. With <code>.js</code>, <code>.mjs</code>, <code>.cjs</code>, and <code>/index.js</code> suffix probing. If nothing resolves, the build fails with a message pointing at those options. A single target equal to the host produces <code>&lt;name&gt;</code> / <code>&lt;name&gt;.exe</code>; everything else gets a <code>-&lt;target&gt;</code> suffix so cross-built files never overwrite the host binary.</p>
+          </article>
+
+          <!-- 07 -->
+          <article class="docs-section" id="doc-interop" data-doc="interop" hidden>
+            <h2>Using with <code>npm</code>, <code>pnpm</code>, and <code>yarn</code></h2>
+            <p>txpm sits beside the package manager you already use. It reads the same <code>package.json</code> and <code>node_modules/</code>, never rewrites another manager's lockfile, and can gate delegated installs behind the compatibility check.</p>
+
+            <h3>Check any existing project</h3>
+            <div class="code-block">
+              <pre><code>cd my-npm-project
+txpm check
+txpm check --dev
+txpm check --json &gt; report.json</code></pre>
+              <button class="copy-btn" type="button" data-copy aria-label="Copy project check commands">Copy</button>
+            </div>
+            <p>No configuration or install step. txpm scans your source files, inspects installed packages in <code>node_modules</code> first (no network when the installed version satisfies the declared range), and falls back to the registry for anything missing. When it finds <code>package-lock.json</code>, <code>pnpm-lock.yaml</code>, or <code>yarn.lock</code>, it prints a one-line note that it is scanning installed dependencies.</p>
+
+            <h3>Lockfile detection</h3>
+            <div class="doc-table-wrap">
+              <table class="doc-table">
+                <thead><tr><th>File found</th><th>Manager</th><th>txpm behavior</th></tr></thead>
+                <tbody>
+                  <tr><td class="mono">package-lock.json</td><td>npm</td><td rowspan="3">Reported as detected. Never modified or deleted. <code>txpm add</code> still writes <code>txpm.lock</code> alongside it and logs a note; <code>txpm install</code> respects an existing foreign lockfile and does not write <code>txpm.lock</code> if none exists yet.</td></tr>
+                  <tr><td class="mono">pnpm-lock.yaml</td><td>pnpm</td></tr>
+                  <tr><td class="mono">yarn.lock</td><td>yarn</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h3>Delegating installs with <code>--pm</code></h3>
+            <p><code>--pm &lt;npm|pnpm|yarn&gt;</code> keeps txpm as a safety gate. It runs the static check first, refuses <span class="verdict verdict-bad">INCOMPATIBLE</span> packages (unless <code>--force</code>), and only then runs <code>&lt;tool&gt; install &lt;pkg&gt;</code> in your project. <code>txpm install --pm pnpm</code> delegates restoration of all dependencies.</p>
+            <div class="code-block">
+              <pre><code>txpm add zod --pm pnpm
+txpm add nanoid --pm npm
+txpm install --pm yarn</code></pre>
+              <button class="copy-btn" type="button" data-copy aria-label="Copy delegation commands">Copy</button>
+            </div>
+
+            <h3>Recording a preferred manager: <code>txpm use</code></h3>
+            <div class="code-block">
+              <pre><code>txpm use pnpm</code></pre>
+              <button class="copy-btn" type="button" data-copy aria-label="Copy txpm use command">Copy</button>
+            </div>
+            <p><code>txpm use</code> writes <code>txpm.packageManager</code> into <code>package.json</code> (<code>"txpm": { "packageManager": "pnpm" }</code>) and warns if a foreign lockfile is present. It is a stored preference for tooling; pass <code>--pm &lt;tool&gt;</code> on <code>add</code>/<code>install</code> to actually delegate an install.</p>
+
+            <h3>Running scripts and single files</h3>
+            <div class="code-block">
+              <pre><code>txpm run start
+txpm exec src/script.js --flag value</code></pre>
+              <button class="copy-btn" type="button" data-copy aria-label="Copy run and exec examples">Copy</button>
+            </div>
+            <ul>
+              <li><code>txpm run &lt;script&gt;</code> prepends <code>node_modules/.bin</code> to <code>PATH</code> so CLIs installed by any package manager are found. The literal token <code>node</code> in a script is rewritten to <code>tjs run</code>.</li>
+              <li>A script whose command is exactly <code>node</code>, <code>tsx</code>, or <code>ts-node</code> followed by a file is run directly with the lazy shim runner, no shell, no Node.</li>
+              <li><code>txpm exec &lt;file.js&gt; [args...]</code> runs any standalone file with <code>tjs</code> and injects shims only for the built-ins and globals that file's import graph touches.</li>
+              <li><code>.bin</code> wrappers written by <code>txpm add</code> use <code>bin-exec.js</code>, which performs the same lazy detection for the target CLI.</li>
+            </ul>
+          </article>
+
+          <!-- 08 -->
+          <article class="docs-section" id="doc-caching" data-doc="caching" hidden>
+            <h2>Caching &amp; Local Registry</h2>
+            <p>txpm keeps everything under <code>~/.txpm</code> (on Windows, <code>%USERPROFILE%\.txpm</code>). Caching is what makes repeated checks and installs fast, and it is what lets a package installed in one project be reused by another without touching the network.</p>
+
+            <div class="doc-table-wrap">
+              <table class="doc-table">
+                <thead><tr><th>Path</th><th>Contents</th></tr></thead>
+                <tbody>
+                  <tr><td class="mono">~/.txpm/bin/</td><td>The <code>tjs</code> runtime downloaded by the installer or <code>self-update</code>, plus the installed <code>txpm</code>.</td></tr>
+                  <tr><td class="mono">~/.txpm/cache/checks/</td><td>Check results keyed by <code>&lt;pkg&gt;@&lt;range&gt;.json</code>. Pinned versions are immutable; ranges expire after 24 hours.</td></tr>
+                  <tr><td class="mono">~/.txpm/cache/meta/</td><td>Registry metadata keyed by concrete <code>name@version</code>, treated as immutable.</td></tr>
+                  <tr><td class="mono">~/.txpm/store/</td><td>Content-addressable tarball store: <code>&lt;integrity&gt;.tgz</code>, deduplicated by the registry's SRI hash.</td></tr>
+                  <tr><td class="mono">~/.txpm/registry.json</td><td>Global local registry index: tracked project paths and a map of <code>name@version</code> → installed path, integrity, and store file.</td></tr>
+                  <tr><td class="mono">~/.txpm/dlx/</td><td>One-off packages cached by <code>txpm dlx</code> as <code>&lt;pkg&gt;@&lt;version&gt;/node_modules</code>.</td></tr>
+                  <tr><td class="mono">~/.txpm/shims/</td><td>Generated lazy shims, the run-time shim runner, and <code>bin-exec.js</code>; rewritten on each run.</td></tr>
+                  <tr><td class="mono">~/.txpm/targets/</td><td>Cached runtimes used by <code>txpm build</code>, one folder per canonical target.</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h3>Lookup order</h3>
+            <p><code>txpm check</code> and <code>txpm add</code> resolve a package in this order, stopping at the first hit:</p>
+            <ol class="doc-steps">
+              <li><strong>Result cache</strong>, <code>~/.txpm/cache/checks/</code>. A fresh cached verdict is returned immediately.</li>
+              <li><strong>Local <code>node_modules/</code></strong>: if the package is already installed at a version matching the range, it is scanned from disk with no network.</li>
+              <li><strong>Local registry index</strong>, another project's installed copy matching the range is scanned (or reused for install) with zero network.</li>
+              <li><strong>Metadata cache</strong>, a concrete version's metadata comes from <code>~/.txpm/cache/meta/</code> (ranges first resolve a version from the abbreviated packument).</li>
+              <li><strong>Tarball store</strong>: if the registry's expected integrity is already in <code>~/.txpm/store/</code>, the download is skipped.</li>
+              <li><strong>Network</strong>, registry metadata and tarball, verified against the SRI integrity, then written back to the caches and the registry index.</li>
+            </ol>
+            <p>When installing, <code>txpm install</code> skips packages whose installed version already satisfies the declared range. <code>txpm add</code> reuses a matching copy from the local registry index when one exists, copying it into the project and recording it in <code>txpm.lock</code>.</p>
+
+            <h3>Inspecting and clearing the cache</h3>
+            <div class="code-block">
+              <pre><code>txpm cache ls
+txpm cache clean
+txpm check --no-cache sharp</code></pre>
+              <button class="copy-btn" type="button" data-copy aria-label="Copy cache commands">Copy</button>
+            </div>
+            <p><code>txpm cache ls</code> prints file counts and sizes for checks, metadata, the store, and the registry index, followed by every tracked project path and a total. <code>txpm cache clean</code> removes <code>cache/checks</code>, <code>cache/meta</code>, and <code>store/</code>, then prunes the registry: project paths that no longer exist and package entries whose installed path and store file are both gone are dropped. <code>dlx</code> caches are not removed by <code>cache clean</code>.</p>
+            <p><code>--no-cache</code> is global. It makes every cache, store, and registry read return a miss and every write a no-op. On <code>dlx</code> it also deletes the cached package directory after the CLI exits.</p>
+
+            <h3>Registry index hygiene</h3>
+            <p><code>~/.txpm/registry.json</code> is pruned automatically on load: entries are kept while the installed package directory still has a matching <code>package.json</code> or the content-addressable store still has the <code>.tgz</code>. That means moving or deleting a project never breaks reuse for the others, and an entry never points at a corrupt install.</p>
+          </article>
+
+          <nav class="docs-pager" aria-label="Documentation pager">
+            <button class="btn btn-sm" type="button" id="docsPrev">← <span>Previous</span></button>
+            <button class="btn btn-sm" type="button" id="docsNext"><span>Next</span> →</button>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">
+          <span class="brand-mark" aria-hidden="true" style="width:22px;height:22px;font-size:10px;border-radius:6px">tx</span>
+          txpm
+        </div>
+        <p class="footer-note">Package manager, compatibility checker, and compiler for txiki.js (QuickJS-ng). MIT licensed.</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="#/docs">Docs</a>
+        <a href="#/registry">Registry</a>
+        <a href="#/benchmarks">Benchmarks</a>
+        <a href="skill.md">skill.md</a>
+        <a href="https://github.com/ainzowl/txpm" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a href="https://www.npmjs.com" target="_blank" rel="noopener noreferrer">npm ↗</a>
+        <a href="https://jsr.io" target="_blank" rel="noopener noreferrer">JSR ↗</a>
+        <a href="https://txiki.js.org" target="_blank" rel="noopener noreferrer">txiki.js ↗</a>
+      </nav>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

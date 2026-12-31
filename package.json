@@ -1,0 +1,21 @@
+﻿{
+  "name": "txpm",
+  "version": "0.1.0",
+  "description": "Lightweight, zero-Node.js package manager and compatibility checker for txiki.js (QuickJS-ng)",
+  "type": "module",
+  "bin": {
+    "txpm": "src/cli.js"
+  },
+  "scripts": {
+    "build": "tjs run scripts/gen-shim-sources.js && tjs bundle src/cli.js dist/txpm.bundle.js && tjs compile dist/txpm.bundle.js dist/txpm",
+    "check": "tjs run src/cli.js check",
+    "bench": "tjs run bench/scan.js",
+    "start": "tjs run src/cli.js --help"
+  },
+  "dependencies": {},
+  "engines": {
+    "tjs": ">=26"
+  },
+  "license": "MIT",
+  "private": true
+}

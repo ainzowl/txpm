@@ -1,0 +1,195 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Tag to build (for workflow_dispatch). Leave empty to use the current ref."
+        required: false
+        type: string
+      txiki_ref:
+        description: "txiki.js ref (branch or tag) to build the runtime from."
+        required: false
+        default: "master"
+        type: string
+
+permissions:
+  contents: write
+
+env:
+  # txiki.js ref used to compile the runtime for each platform.
+  TJS_REF: ${{ inputs.txiki_ref || 'master' }}
+
+jobs:
+  # -------------------------------------------------------------------------
+  # Build txpm for all five official targets.
+  # Each job compiles a real tjs runtime on its native platform (official
+  # txiki.js archives do not cover Linux yet), then bundles src/cli.js once
+  # and compiles the standalone executable with that runtime.
+  # -------------------------------------------------------------------------
+  build:
+    name: build ${{ matrix.target }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - target: win32-x64
+            os: windows-latest
+            exe: .exe
+          - target: linux-x64
+            os: ubuntu-24.04
+            exe: ""
+          - target: linux-arm64
+            os: ubuntu-24.04-arm
+            exe: ""
+          - target: darwin-x64
+            os: macos-15-intel
+            exe: ""
+          - target: darwin-arm64
+            os: macos-15
+            exe: ""
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 60
+
+    steps:
+      - name: Checkout txpm
+        uses: actions/checkout@v4
+
+      - name: Checkout txiki.js
+        uses: actions/checkout@v4
+        with:
+          repository: saghul/txiki.js
+          path: .txiki
+          ref: ${{ env.TJS_REF }}
+          submodules: recursive
+
+      # ---------------------------- build tjs runtime -------------------------
+      - name: Install build dependencies (Linux)
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y build-essential cmake libffi-dev
+
+      - name: Build tjs (Linux / macOS)
+        if: runner.os != 'Windows'
+        working-directory: .txiki
+        run: |
+          make -j"$(getconf _NPROCESSORS_ONLN 2>/dev/null || sysctl -n hw.ncpu 2>/dev/null || echo 4)"
+          ls -la build/tjs
+          ./build/tjs --version
+
+      - name: Setup vcpkg (Windows)
+        if: runner.os == 'Windows'
+        uses: lukka/run-vcpkg@v11
+        with:
+          vcpkgGitCommitId: "66c0373dc7fca549e5803087b9487edfe3aca0a1"
+
+      - name: Install libffi (Windows)
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: vcpkg install libffi:x64-windows-static
+
+      - name: Build tjs (Windows)
+        if: runner.os == 'Windows'
+        working-directory: .txiki
+        shell: pwsh
+        run: |
+          cmake -B build -DCMAKE_TOOLCHAIN_FILE="${{ github.workspace }}/vcpkg/scripts/buildsystems/vcpkg.cmake" -DVCPKG_TARGET_TRIPLET=x64-windows-static
+          cmake --build build --config Release
+          .\build\Release\tjs.exe --version
+
+      # ---------------------------- build txpm -------------------------------
+      - name: Locate tjs and build txpm binary
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ "${{ runner.os }}" = "Windows" ]; then
+            TJS=".txiki/build/Release/tjs.exe"
+            EXT=".exe"
+          else
+            TJS=".txiki/build/tjs"
+            EXT=""
+          fi
+          chmod +x "$TJS" 2>/dev/null || true
+          "$TJS" --version
+
+          # Regenerate the embedded shim sources, bundle the CLI, compile the
+          # standalone txpm executable with the freshly built tjs.
+          mkdir -p dist out
+          "$TJS" run scripts/gen-shim-sources.js
+          "$TJS" bundle src/cli.js dist/txpm.bundle.js
+          "$TJS" compile dist/txpm.bundle.js "out/txpm-${{ matrix.target }}${EXT}"
+          ls -la out
+          "out/txpm-${{ matrix.target }}${EXT}" --version
+
+      - name: Upload binary artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: txpm-${{ matrix.target }}
+          path: out/txpm-${{ matrix.target }}${{ matrix.exe }}
+          if-no-files-found: error
+
+  # -------------------------------------------------------------------------
+  # Publish the release with all binaries, checksums, and the installers.
+  # -------------------------------------------------------------------------
+  release:
+    name: publish release
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Download binaries
+        uses: actions/download-artifact@v4
+        with:
+          path: release
+          pattern: txpm-*
+          merge-multiple: true
+
+      - name: Prepare release assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd release
+          ls -la
+          # Normalize permissions and generate SHA-256 checksums.
+          find . -type f ! -name '*.exe' -exec chmod +x {} \;
+          # checksums.txt must not include itself.
+          find . -type f ! -name 'checksums.txt' -printf '%P\n' | sort | xargs -r sha256sum > checksums.txt
+          cat checksums.txt
+          cp ../install.sh ../install.ps1 .
+          ls -la
+
+      - name: Resolve tag
+        id: tag
+        shell: bash
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ -n "${{ inputs.tag }}" ]; then
+            echo "tag=${{ inputs.tag }}" >> "$GITHUB_OUTPUT"
+          elif [ "${GITHUB_REF_TYPE}" = "tag" ]; then
+            echo "tag=${GITHUB_REF_NAME}" >> "$GITHUB_OUTPUT"
+          else
+            echo "tag=v0.0.0-${GITHUB_SHA::7}" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Publish GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.tag.outputs.tag }}
+          name: txpm ${{ steps.tag.outputs.tag }}
+          generate_release_notes: true
+          draft: false
+          prerelease: ${{ contains(steps.tag.outputs.tag, '-') }}
+          files: |
+            release/txpm-win32-x64.exe
+            release/txpm-linux-x64
+            release/txpm-linux-arm64
+            release/txpm-darwin-x64
+            release/txpm-darwin-arm64
+            release/checksums.txt
+            release/install.sh
+            release/install.ps1
