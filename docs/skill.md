@@ -2,7 +2,7 @@
 
 Attach this file to an agent working on a `txiki.js` project. Covers the runtime's limits, the `txpm` CLI, multi-registry specs, built-in shims, custom shim config, and compatible libraries.
 
-Canonical URL: https://txpm.js.org/skill.md
+Canonical URL: https://txpm.ainz.uk/skill.md
 
 ---
 

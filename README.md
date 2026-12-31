@@ -8,9 +8,9 @@
 
 Checks npm, JSR, and esm.sh packages for QuickJS-ng compatibility before installing. Includes lazy Node shims and single-binary compilation.
 
-**Site:** https://txpm.js.org · [Docs](https://txpm.js.org/#/docs) · [Registry](https://txpm.js.org/#/registry) · [Benchmarks](https://txpm.js.org/#/benchmarks) · [AI agent skill](https://txpm.js.org/skill.md)
+**Site:** https://txpm.ainz.uk · [Docs](https://txpm.ainz.uk/#/docs) · [Registry](https://txpm.ainz.uk/#/registry) · [Benchmarks](https://txpm.ainz.uk/#/benchmarks) · [AI agent skill](https://txpm.ainz.uk/skill.md)
 
-Every package has its own page at `https://txpm.js.org/#/pkg/<name>` (scoped names and `jsr:` / `esm:` specs work too): compatibility, alternatives when blocked, version history, and npm download stats.
+Every package has its own page at `https://txpm.ainz.uk/#/pkg/<name>` (scoped names and `jsr:` / `esm:` specs work too): compatibility, alternatives when blocked, version history, and npm download stats.
 
 ---
 
@@ -170,28 +170,28 @@ Pushing a tag (`v*`) or running **Actions → Release → Run workflow** builds 
 
 ## AI agents
 
-[`docs/skill.md`](docs/skill.md) (served at https://txpm.js.org/skill.md) is a single-file guide for AI coding agents: txiki.js limits, the txpm CLI cheat sheet, shim list, custom shim schema, and recommended libraries. Paste or attach it to Cursor, Claude, ChatGPT, Codex, etc.
+[`docs/skill.md`](docs/skill.md) (served at https://txpm.ainz.uk/skill.md) is a single-file guide for AI coding agents: txiki.js limits, the txpm CLI cheat sheet, shim list, custom shim schema, and recommended libraries. Paste or attach it to Cursor, Claude, ChatGPT, Codex, etc.
 
 ---
 
-## Custom domain (`txpm.js.org`)
+## Custom domain (`txpm.ainz.uk`)
 
-The site lives in `docs/` and is served by GitHub Pages with `docs/CNAME` set to `txpm.js.org`. DNS is managed by [js.org](https://js.org): open a PR against [`js-org/js.org`](https://github.com/js-org/js.org) adding an entry to `cnames_active.js`:
+The site lives in `docs/` and is served by GitHub Pages with `docs/CNAME` set to `txpm.ainz.uk`. DNS is managed by [js.org](https://js.org): open a PR against [`js-org/js.org`](https://github.com/js-org/js.org) adding an entry to `cnames_active.js`:
 
 ```js
 "txpm": "ainzowl.github.io/txpm",
 ```
 
-In the repo settings, set Pages → Source to `main` / `/docs` and Custom domain to `txpm.js.org`.
+In the repo settings, set Pages → Source to `main` / `/docs` and Custom domain to `txpm.ainz.uk`.
 
 ---
 
 ## Links
 
-- **Website & docs:** https://txpm.js.org
-- **Registry:** https://txpm.js.org/#/registry (compatible packages only; blocked packages open from search)
-- **Benchmarks & accuracy:** https://txpm.js.org/#/benchmarks (`bench/scan.js` output, test data, not the registry)
-- **AI agent skill:** https://txpm.js.org/skill.md
+- **Website & docs:** https://txpm.ainz.uk
+- **Registry:** https://txpm.ainz.uk/#/registry (compatible packages only; blocked packages open from search)
+- **Benchmarks & accuracy:** https://txpm.ainz.uk/#/benchmarks (`bench/scan.js` output, test data, not the registry)
+- **AI agent skill:** https://txpm.ainz.uk/skill.md
 - **txiki.js:** https://github.com/saghul/txiki.js
 - **Issue tracker:** https://github.com/ainzowl/txpm/issues
 
